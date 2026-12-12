@@ -823,6 +823,7 @@ svg text { font-family: var(--sans); }
   .origin-body p { margin-bottom: 1.65em; }
   .origin-body a { overflow-wrap: anywhere; text-decoration-thickness: 1px; text-underline-offset: .25em; }
   .origin-signature { margin: 2.25rem 0 0; font-size: 1.125rem; font-weight: 800; line-height: 2; letter-spacing: .12em; text-align: right; }
+  .site-credit a, .origin-signature a { display: inline-flex; align-items: center; min-height: 44px; color: inherit; text-decoration-thickness: 1px; text-underline-offset: .25em; }
   .origin-essay + .page-heading h2 { font-size: 1.75rem; line-height: 1.8; }
 }
 

@@ -28,10 +28,13 @@ assert.equal(pages.length, 7 + data.topics.length + data.practices.length + data
 assert.equal(new Set(pages.map(page => page.path)).size, pages.length, 'Static paths must be unique');
 
 let localReferences = 0;
-function checkLocal(value, relativePage) {
+function checkLocal(value, relativePage, isNavigation = false) {
   if (!value || value.startsWith('#') || /^(?:tel|mailto|data|blob):/.test(value)) return;
   const url = new URL(value, new URL(relativePage, baseUrl));
   if (url.origin !== base.origin) return;
+  // An absolute link may lead to another site hosted under the same GitHub Pages origin.
+  // Assets and relative links must still resolve inside this project's output.
+  if (isNavigation && /^https?:\/\//i.test(value) && !url.pathname.startsWith(siteRoot)) return;
   assert(url.pathname.startsWith(siteRoot), `Local reference leaves site root: ${value}`);
   let relative = decodeURIComponent(url.pathname.slice(siteRoot.length));
   if (!relative || relative.endsWith('/')) relative += 'index.html';
@@ -76,7 +79,11 @@ function verifyHtml(html, page, is404 = false) {
   const graph = JSON.parse(json[0][1])['@graph'];
   assert(graph.some(item => item['@type'] === 'Person' && item.name === 'MINA'));
   assert(graph.some(item => item['@type'] === 'WebPage' && item.url === canonical));
-  for (const match of html.matchAll(/\b(?:href|src)="([^"]*)"/g)) checkLocal(decode(match[1]), page.path);
+  for (const match of html.matchAll(/<([a-z][\w:-]*)\b[^>]*>/gi)) {
+    const tag = attrs(match[0]);
+    if (tag.href) checkLocal(tag.href, page.path, match[1].toLowerCase() === 'a');
+    if (tag.src) checkLocal(tag.src, page.path);
+  }
   if (!is404) {
     const htmlAttrs = attrs(html.match(/<html\b[^>]*>/i)[0]);
     assert.equal(htmlAttrs['data-initial-route'], page.route);

@@ -239,7 +239,7 @@ function originEssay() {
       <p>子どもには、行ってみたい場所や、やってみたいことが、これからも増えていきます。その世界が広がることを喜びながら、頼れる人や場所を一緒に増やしていく。家族だけで抱えず、先生や地域の人、相談先の力も借りながら。</p>
       <p>このサイトが、そんな会話のきっかけになればうれしいです。まずは一枚。「これ、どう思う？」と、隣にいる子どもに聞いてみるところから。</p>
     </div>
-    <p class="origin-signature">MINA</p>
+    <p class="origin-signature"><a href="https://djnaoyaman.github.io/" rel="author" aria-label="MINAのサイトへ">MINA</a></p>
   </article>`;
 }
 function aboutPage() {

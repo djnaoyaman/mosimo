@@ -1,0 +1,4923 @@
+{
+  "updatedAt": "2026-12-12",
+  "scopeNote": "子どもの安全を、場所・相手・手段・年齢の軸で広く学ぶための資料です。犯罪を完全に収集したものではありません。掲載数は発生率や危険の順位を示さず、各資料で確認できる捜査・裁判の段階を記しています。練習と事件を無理に結びつけず、公的な安全資料に基づく一般練習も含めています。",
+  "coverageGaps": [
+    "留守番中の住居侵入、配達や点検を装う接触について、未成年対象と事実関係を確認できる一次資料を追加調査します。",
+    "位置情報・写真の写り込み・公開予定から未成年の被害に至った経路を確認します。情報管理の不正を、子どもの投稿の責任には置き換えません。",
+    "地域、移動手段、時間帯、施設の違いに応じた助けの求め方を確認します。",
+    "障害、言語、発声・動作の難しさに応じた避難と相談の方法を専門機関の資料で補います。",
+    "乳幼児、小学生、中高生それぞれの資料を増やします。「少年」など年齢が不明な記録は、18歳未満の事例数に含めません。",
+    "家族・知人・指導者・同年代・ネットの相手を偏りなく確認し、大人と組織が負う安全管理の役割も記録します。",
+    "国や地域の制度差を明示します。海外事件の法制度や刑罰を、日本の相談方法と同一視しません。",
+    "実例と練習の場面・目的が合わない場合は対応づけません。迷子・無断課金・投稿前確認などは一般練習として区別します。",
+    "逮捕・検挙の資料だけで終わっている事件は、起訴・裁判結果の公表状況を別途確認します。出典の閲覧日だけで経過を更新したとは扱いません。"
+  ],
+  "categories": [
+    {
+      "id": "online",
+      "label": "ネットの相手",
+      "childLabel": "ネットの[相手|あいて]",
+      "description": "SNSやゲームでの接触、画像の要求、贈り物、面会、脅し。",
+      "gap": "音声・ライブ配信などの接触経路も、未成年被害を確認できる資料から追加します。"
+    },
+    {
+      "id": "information",
+      "label": "写真と情報",
+      "childLabel": "[写真|しゃしん]と[情報|じょうほう]",
+      "description": "写真の公開、アカウント、認証情報、個人情報の扱い。",
+      "gap": "位置情報や写真の写り込みが被害に直接結びついた事例は、未成年対象と経路の確認を続けます。"
+    },
+    {
+      "id": "money",
+      "label": "お金とゲーム",
+      "childLabel": "お[金|かね]とゲーム",
+      "description": "チケット詐欺とゲームの支払い。消費者トラブルは犯罪事例と分けます。",
+      "gap": "犯罪の捜査事例と一般の消費者相談を区別して収集します。無断課金は犯罪件数に含めません。"
+    },
+    {
+      "id": "outside",
+      "label": "外と帰り道",
+      "childLabel": "[外|そと]と[帰|かえ]り[道|みち]",
+      "description": "迎えの確認、車からの声かけ、つきまとい、帰宅、迷子のときの助け。",
+      "gap": "地域・通学手段・時間帯ごとの違いを追加確認します。迷子の練習を、場面の異なる事件に結びつけません。"
+    },
+    {
+      "id": "home",
+      "label": "家と留守番",
+      "childLabel": "[家|いえ]と るすばん",
+      "description": "訪問者への対応、家庭での暴力や養育、子どもが安心して過ごすための大人側の準備。",
+      "gap": "留守番中の子どもを対象とした住居侵入・訪問を装う事件の一次資料を追加調査します。"
+    },
+    {
+      "id": "public",
+      "label": "電車や施設",
+      "childLabel": "[電車|でんしゃ]や[施設|しせつ]",
+      "description": "公共交通での被害と、着替えなどのプライバシー。",
+      "gap": "商業施設や公園、スポーツ施設での被害について、場所と管理者の対応が確認できる資料を増やします。"
+    },
+    {
+      "id": "body",
+      "label": "からだと気持ち",
+      "childLabel": "からだと[気持|きも]ち",
+      "description": "知人や指導する立場の人との関係でも、気持ちと身体を大切にする。",
+      "gap": "相談が難しい立場の違いを確認し、断れなかったことを子どもの責任にしない事例解説を続けます。"
+    },
+    {
+      "id": "school",
+      "label": "学校と友だち",
+      "childLabel": "[学校|がっこう]と[友だち|ともだち]",
+      "description": "同年代からの金銭要求、暴力、画像の拡散と、相談を聞いた友だちの支援。",
+      "gap": "いじめのすべてを犯罪と同一視せず、確認できた捜査・裁判記録と学校の対応を区別します。"
+    },
+    {
+      "id": "support",
+      "label": "助けの頼み方",
+      "childLabel": "たすけのたのみ[方|かた]",
+      "description": "相談先を増やす、家の外へ相談する、緊急の助けを呼ぶ。",
+      "gap": "障害、言語、連絡手段に応じた助け方を専門機関の資料で補います。乳幼児の安全確保は大人の責任として扱います。"
+    },
+    {
+      "id": "teens",
+      "label": "中高生の仕事と勧誘",
+      "childLabel": "[中高生|ちゅうこうせい]へ",
+      "description": "撮影や仕事の募集、身分証の提出、応募後の脅し、海外への勧誘。",
+      "gap": "「少年」とだけ記された年齢不明の資料は参考記録に分け、18歳未満と確認できる事件を追加します。"
+    }
+  ],
+  "sources": [
+    {
+      "id": "kanagawa-nhk-20240910",
+      "title": "神奈川県青少年課「ネット（SNS）を介した性被害」5ページ掲載のNHK報道（2024年9月10日）",
+      "url": "https://www.pref.kanagawa.jp/documents/123257/02_1seihigai.pdf#page=5",
+      "publisher": "神奈川県青少年課／掲載記事はNHK",
+      "checkedAt": "2026-12-12"
+    },
+    {
+      "id": "npa-hakusyo-2021",
+      "title": "令和3年警察白書 第2章 第2節 第3項「子供の安全を守るための取組」CASE",
+      "url": "https://www.npa.go.jp/hakusyo/r03/honbun/html/x2213000.html",
+      "publisher": "警察庁",
+      "checkedAt": "2026-12-12"
+    },
+    {
+      "id": "fnn-matsudo-20250327",
+      "title": "松戸市の女児殺害事件から8年を伝える報道（2025年3月27日）",
+      "url": "https://www.fnn.jp/articles/-/848871?display=full",
+      "publisher": "FNNプライムオンライン／フジテレビ",
+      "checkedAt": "2026-12-12"
+    },
+    {
+      "id": "npa-r02-child-safety",
+      "title": "令和2年警察白書 第2章第1節第3項 子供の安全を守るための取組",
+      "url": "https://www.npa.go.jp/hakusyo/r02/honbun/html/w2213000.html",
+      "publisher": "警察庁",
+      "checkedAt": "2026-12-12",
+      "type": "official"
+    },
+    {
+      "id": "npa-h29-child-safety",
+      "title": "平成29年警察白書 第2章第3節第2項 子供の安全を守るための取組",
+      "url": "https://www.npa.go.jp/hakusyo/h29/honbun/html/t2320000.html",
+      "publisher": "警察庁",
+      "checkedAt": "2026-12-12",
+      "type": "official"
+    },
+    {
+      "id": "npa-h08-investigations",
+      "title": "平成8年警察白書 第3章 犯罪情勢と捜査活動",
+      "url": "https://www.npa.go.jp/hakusyo/h08/h080300.html",
+      "publisher": "警察庁",
+      "checkedAt": "2026-12-12",
+      "type": "official"
+    },
+    {
+      "id": "npa-h18-child-safety",
+      "title": "平成18年警察白書 第2章第3節 子どもの安全対策",
+      "url": "https://www.npa.go.jp/hakusyo/h18/honbun/hakusho/h18/html/i2310000.html",
+      "publisher": "警察庁",
+      "checkedAt": "2026-12-12",
+      "type": "official"
+    },
+    {
+      "id": "npa-h21-railway",
+      "title": "平成21年警察白書 第1章第2節第4項 事件・事故への即応",
+      "url": "https://www.npa.go.jp/hakusyo/h21/honbun/html/l1240000.html",
+      "publisher": "警察庁",
+      "checkedAt": "2026-12-12",
+      "type": "official"
+    },
+    {
+      "id": "npa-h23-railway",
+      "title": "平成23年警察白書 第2章第1節第2項 事件・事故への即応",
+      "url": "https://www.npa.go.jp/hakusyo/h23/honbun/html/2-sho1_2_4.html",
+      "publisher": "警察庁",
+      "checkedAt": "2026-12-12",
+      "type": "official"
+    },
+    {
+      "id": "npa-h13-youth-crime",
+      "title": "平成13年警察白書 第1章第2節 少年非行の現状と背景",
+      "url": "https://www.npa.go.jp/hakusyo/h13/h130102.html",
+      "publisher": "警察庁",
+      "checkedAt": "2026-12-12",
+      "type": "official"
+    },
+    {
+      "id": "npa-h26-child-safety",
+      "title": "平成26年警察白書 第2章第1節第2項 子供の安全を守るための取組",
+      "url": "https://www.npa.go.jp/hakusyo/h26/honbun/html/q2120000.html",
+      "publisher": "警察庁",
+      "checkedAt": "2026-12-12",
+      "type": "official"
+    },
+    {
+      "id": "npa-r02-personal-safety",
+      "title": "令和2年警察白書 第2章第1節第2項 人身安全関連事案の現状と対策",
+      "url": "https://www.npa.go.jp/hakusyo/r02/honbun/html/w2212000.html",
+      "publisher": "警察庁",
+      "checkedAt": "2026-12-12",
+      "type": "official"
+    },
+    {
+      "id": "npa-teacher-training-202510",
+      "title": "警察庁「児童生徒への性暴力防止のために」教員研修用教材（2025年10月、こども家庭庁掲載資料）",
+      "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/80127231-8582-476e-a6e7-9347e725ed96/7ef18789/20260402_policies_child-safety_efforts_koseibouhou_48.pdf#page=22",
+      "publisher": "警察庁・文部科学省／掲載はこども家庭庁",
+      "checkedAt": "2026-12-12",
+      "type": "official"
+    },
+    {
+      "id": "npa-r06-child-safety",
+      "title": "令和6年警察白書「子供の安全を守るための取組」SNSに起因する事犯のCASE",
+      "url": "https://www.npa.go.jp/hakusyo/r06/honbun/html/aa2213000.html",
+      "publisher": "警察庁",
+      "checkedAt": "2026-12-12",
+      "type": "official",
+      "researchRef": "turn680381074view2"
+    },
+    {
+      "id": "npa-r07-sns",
+      "title": "令和7年警察白書「SNSを悪用した犯罪の実態と対策」児童の性的搾取等のCASE",
+      "url": "https://www.npa.go.jp/hakusyo/r07/honbun/html/bbf111000.html",
+      "publisher": "警察庁",
+      "checkedAt": "2026-12-12",
+      "type": "official",
+      "researchRef": "turn772375327view0"
+    },
+    {
+      "id": "npa-r05-child-safety",
+      "title": "令和5年警察白書「子供の安全を守るための取組」SNSに起因する事犯のCASE",
+      "url": "https://www.npa.go.jp/hakusyo/r05/honbun/html/z2213000.html",
+      "publisher": "警察庁",
+      "checkedAt": "2026-12-12",
+      "type": "official",
+      "researchRef": "turn311217791view2"
+    },
+    {
+      "id": "npa-r04-child-safety",
+      "title": "令和4年警察白書「子供の安全を守るための取組」福祉犯のCASE",
+      "url": "https://www.npa.go.jp/hakusyo/r04/honbun/html/y2213000.html",
+      "publisher": "警察庁",
+      "checkedAt": "2026-12-12",
+      "type": "official",
+      "researchRef": "turn680381074view3"
+    },
+    {
+      "id": "npa-r08-child-safety",
+      "title": "令和8年警察白書「子供の安全を守るための取組」生成AI等の高度な技術を悪用した犯罪",
+      "url": "https://www.npa.go.jp/hakusyo/r08/honbun/html/cc2213000.html",
+      "publisher": "警察庁",
+      "checkedAt": "2026-12-12",
+      "type": "official",
+      "researchRef": "turn283018424view0"
+    },
+    {
+      "id": "saitama-ticket-20240308",
+      "title": "SNSのチケット転売を装い当時17歳から現金をだまし取った疑いで再逮捕（2024年3月8日）",
+      "url": "https://www.saitama-np.co.jp/articles/70337/postDetail",
+      "publisher": "埼玉新聞",
+      "checkedAt": "2026-12-12",
+      "type": "report",
+      "researchRef": "turn406299147view2"
+    },
+    {
+      "id": "jemtc-rmt-20241024",
+      "title": "ゲームアカウント売買の偽サイト作成、未成年6人から詐取した疑い（2024年10月24日）",
+      "url": "https://forincs.com/headlinet.php?src=soc/2024102400875.xml",
+      "publisher": "JEMTC Web（2024年10月24日配信記事）",
+      "checkedAt": "2026-12-12",
+      "type": "report",
+      "researchRef": "turn406299147view3"
+    },
+    {
+      "id": "tbs-myanmar-20250219",
+      "title": "ミャンマーの特殊詐欺拠点に監禁された日本人高校生の保護（2025年2月19日）",
+      "url": "https://newsdig.tbs.co.jp/articles/-/1739246?display=1&mwplay=1",
+      "publisher": "TBS NEWS DIG",
+      "checkedAt": "2026-12-12",
+      "type": "report",
+      "researchRef": "turn660752264view1"
+    },
+    {
+      "id": "tokai-myanmar-20250221",
+      "title": "帰国した16歳の男子高校生が海外の仕事への勧誘を説明（2025年2月21日）",
+      "url": "https://www.tokai-tv.com/tokainews/article_20250221_38988",
+      "publisher": "東海テレビ",
+      "checkedAt": "2026-12-12",
+      "type": "report",
+      "researchRef": "turn660752264view2"
+    },
+    {
+      "id": "doj-ogoshi-20240905",
+      "title": "Nigerian Brothers Sentenced in Sextortion Scheme that Resulted in Death of Teen（2024年9月5日）",
+      "url": "https://www.justice.gov/archives/opa/pr/nigerian-brothers-sentenced-sextortion-scheme-resulted-death-teen",
+      "publisher": "米国司法省",
+      "checkedAt": "2026-12-12",
+      "type": "official",
+      "researchRef": "turn772375327view2"
+    },
+    {
+      "id": "doj-yakima-20250603",
+      "title": "Yakima Man Who Used Snapchat and Instagram to Solicit Minors Sentenced to 22 Years in Federal Prison（2025年6月3日）",
+      "url": "https://www.justice.gov/usao-edwa/pr/yakima-man-who-used-snapchat-and-instagram-solicit-minors-sentenced-22-years-federal",
+      "publisher": "米国司法省 ワシントン東部地区連邦検事局",
+      "checkedAt": "2026-12-12",
+      "type": "official",
+      "researchRef": "turn772375327view3"
+    },
+    {
+      "id": "doj-choi-20250110",
+      "title": "Virginia Man Sentenced to 16 Years in Prison for Sextortion and Production of Sexually Explicit Videos of a Minor（2025年1月10日）",
+      "url": "https://www.justice.gov/usao-mn/pr/virginia-man-sentenced-16-years-prison-sextortion-and-production-sexually-explicit",
+      "publisher": "米国司法省 ミネソタ地区連邦検事局",
+      "checkedAt": "2026-12-12",
+      "type": "official",
+      "researchRef": "turn772375327view4"
+    },
+    {
+      "id": "npa-yamibaito-202307",
+      "title": "犯罪実行者募集の実態―少年を「使い捨て」にする「闇バイト」の現実（2023年7月）本文5ページ CASE3",
+      "url": "https://www.npa.go.jp/bureau/safetylife/yamibaito/yamibaitojirei.pdf#page=9",
+      "publisher": "警察庁",
+      "checkedAt": "2026-12-12",
+      "type": "official",
+      "researchRef": "turn772375327view1"
+    },
+    {
+      "id": "doj-foster-identity-2017",
+      "title": "里親養育中の子どもの個人情報を悪用した元職員への量刑判決（2017年11月1日）",
+      "url": "https://www.justice.gov/usao-edpa/pr/west-chester-man-sentenced-30-months-defrauding-irs",
+      "publisher": "米国司法省・ペンシルベニア東部地区連邦検事局",
+      "checkedAt": "2026-12-12",
+      "type": "official"
+    },
+    {
+      "id": "doj-game-retaliation-2025",
+      "title": "未成年への報復的な虚偽通報・画像拡散事件の量刑判決（2025年5月21日）",
+      "url": "https://www.justice.gov/usao-mdpa/pr/california-man-sentenced-78-months-prison-distribution-child-pornography-and-making",
+      "publisher": "米国司法省・ペンシルベニア中部地区連邦検事局",
+      "checkedAt": "2026-12-12",
+      "type": "official"
+    }
+  ],
+  "practiceSources": [
+    {
+      "id": "practice-npa-photo",
+      "title": "キミの心がザワザワしたら／保護者や大人の方へ",
+      "url": "https://www.npa.go.jp/policy_area/no_cp/uploads/2024_selfy_1.pdf",
+      "publisher": "警察庁",
+      "checkedAt": "2026-12-12",
+      "type": "official",
+      "purpose": "guidance"
+    },
+    {
+      "id": "practice-npa-sns",
+      "title": "SNS・オンラインゲーム",
+      "url": "https://www.npa.go.jp/policy_area/no_cp/prevent/self-portrait.html",
+      "publisher": "警察庁",
+      "checkedAt": "2026-12-12",
+      "type": "official",
+      "purpose": "guidance"
+    },
+    {
+      "id": "practice-mext-life",
+      "title": "生命の安全教育 教材・指導の手引き",
+      "url": "https://www.mext.go.jp/a_menu/danjo/anzen/index2.html",
+      "publisher": "文部科学省",
+      "checkedAt": "2026-12-12",
+      "type": "official",
+      "purpose": "guidance"
+    },
+    {
+      "id": "practice-kanagawa-child",
+      "title": "防犯テキスト 子どもを犯罪から守るために",
+      "url": "https://www.police.pref.kanagawa.jp/kurashi/kodomo_jyosei/mesd0050.html",
+      "publisher": "神奈川県警察",
+      "checkedAt": "2026-12-12",
+      "type": "official",
+      "purpose": "guidance"
+    },
+    {
+      "id": "practice-kanagawa-family",
+      "title": "保護者および学校関係者にお願いしたい防犯指導・防犯対策",
+      "url": "https://www.police.pref.kanagawa.jp/kurashi/kodomo_jyosei/mesd0051.html",
+      "publisher": "神奈川県警察",
+      "checkedAt": "2026-12-12",
+      "type": "official",
+      "purpose": "guidance"
+    },
+    {
+      "id": "practice-keishicho-ika",
+      "title": "おやこでまなぼう！ いかのおすしで毎日安全",
+      "url": "https://www.keishicho.metro.tokyo.lg.jp/kurashi/higai/kodomo/kodomo110.html",
+      "publisher": "警視庁",
+      "checkedAt": "2026-12-12",
+      "type": "official",
+      "purpose": "guidance"
+    },
+    {
+      "id": "practice-nagano-home",
+      "title": "子供の留守番中や外出時の安全対策",
+      "url": "https://www.pref.nagano.lg.jp/police/anshin/kodomojosei/korona.html",
+      "publisher": "長野県警察",
+      "checkedAt": "2026-12-12",
+      "type": "official",
+      "purpose": "guidance"
+    },
+    {
+      "id": "practice-npa-chikan",
+      "title": "痴漢・盗撮事犯対策",
+      "url": "https://www.npa.go.jp/bureau/safetylife/bouhan/chikan/chikantaisaku.html",
+      "publisher": "警察庁",
+      "checkedAt": "2026-12-12",
+      "type": "official",
+      "purpose": "guidance"
+    },
+    {
+      "id": "practice-npa-phishing",
+      "title": "フィッシング対策",
+      "url": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html",
+      "publisher": "警察庁",
+      "checkedAt": "2026-12-12",
+      "type": "official",
+      "purpose": "guidance"
+    },
+    {
+      "id": "practice-kokusen-game",
+      "title": "子どものオンラインゲーム 無断課金につながるあぶない場面に注意",
+      "url": "https://www.kokusen.go.jp/news/data/n-20240313_1.html",
+      "publisher": "国民生活センター",
+      "checkedAt": "2026-12-12",
+      "type": "official",
+      "purpose": "guidance"
+    },
+    {
+      "id": "practice-caa-game",
+      "title": "オンラインゲームトラブル",
+      "url": "https://www.caa.go.jp/policies/policy/consumer_policy/caution/internet/trouble/online.html",
+      "publisher": "消費者庁",
+      "checkedAt": "2026-12-12",
+      "type": "official",
+      "purpose": "guidance"
+    },
+    {
+      "id": "practice-kokusen-ticket",
+      "title": "SNSで転売されるチケットの購入にご注意",
+      "url": "https://www.kokusen.go.jp/mimamori/kmj_mailmag/kmj-support235.html",
+      "publisher": "国民生活センター",
+      "checkedAt": "2026-12-12",
+      "type": "official",
+      "purpose": "guidance"
+    },
+    {
+      "id": "practice-mext-sos",
+      "title": "24時間子供SOSダイヤルについて",
+      "url": "https://www.mext.go.jp/a_menu/shotou/seitoshidou/1306988.htm",
+      "publisher": "文部科学省",
+      "checkedAt": "2026-12-12",
+      "type": "official",
+      "purpose": "guidance"
+    },
+    {
+      "id": "practice-npa-youth",
+      "title": "都道府県警察の少年相談窓口",
+      "url": "https://www.npa.go.jp/bureau/safetylife/syonen/soudan.html",
+      "publisher": "警察庁",
+      "checkedAt": "2026-12-12",
+      "type": "official",
+      "purpose": "guidance"
+    },
+    {
+      "id": "practice-cfa-189",
+      "title": "児童相談所虐待対応ダイヤル189について",
+      "url": "https://www.cfa.go.jp/policies/jidougyakutai/gyakutai-taiou-dial",
+      "publisher": "こども家庭庁",
+      "checkedAt": "2026-12-12",
+      "type": "official",
+      "purpose": "guidance"
+    },
+    {
+      "id": "practice-npa-recruit",
+      "title": "いわゆる闇バイトの危険性について",
+      "url": "https://www.npa.go.jp/bureau/safetylife/yamibaito/hanzaishaboshu.html",
+      "publisher": "警察庁",
+      "checkedAt": "2026-12-12",
+      "type": "official",
+      "purpose": "guidance"
+    },
+    {
+      "id": "practice-keishicho-110",
+      "title": "こんなときこそ110番",
+      "url": "https://www.keishicho.metro.tokyo.lg.jp/jiken_jiko/110/110_110.html",
+      "publisher": "警視庁",
+      "checkedAt": "2026-12-12",
+      "type": "official",
+      "purpose": "guidance"
+    },
+    {
+      "id": "practice-kanagawa-110house",
+      "title": "子ども110番の家",
+      "url": "https://www.police.pref.kanagawa.jp/kurashi/kodomo_jyosei/mesd0129.html",
+      "publisher": "神奈川県警察",
+      "checkedAt": "2026-12-12",
+      "type": "official",
+      "purpose": "guidance"
+    },
+    {
+      "id": "practice-npa-places",
+      "title": "みんなで守ろう！ 子供の安全！",
+      "url": "https://www.npa.go.jp/bureau/safetylife/keihatutu_ru/kodomo.pdf",
+      "publisher": "警察庁",
+      "checkedAt": "2026-12-12",
+      "type": "official",
+      "purpose": "guidance"
+    },
+    {
+      "id": "practice-fdma-119",
+      "title": "119番緊急通報",
+      "url": "https://www.fdma.go.jp/mission/enrichment/kyukyumusen_kinkyutuhou/119.html",
+      "publisher": "総務省消防庁",
+      "checkedAt": "2026-12-12",
+      "type": "official",
+      "purpose": "guidance"
+    },
+    {
+      "id": "practice-npa-9110",
+      "title": "政府・地方公共団体が関与する犯罪被害者等に関する相談先一覧（警察相談専用電話）",
+      "url": "https://www.npa.go.jp/hanzaihigai/whitepaper/2025/zenbun/siryo/siryo-9.html",
+      "publisher": "警察庁",
+      "checkedAt": "2026-12-12",
+      "type": "official",
+      "purpose": "guidance"
+    }
+  ],
+  "cases": [
+    {
+      "id": "kyoto-2024-photo",
+      "title": "SNSで脅され、写真を求められた事件",
+      "year": 2024,
+      "region": "京都府警の捜査事例",
+      "summary": "2024年、10歳の女の子に、SNSを使うと捕まると脅して体の写真を送らせた疑いで、男が逮捕されました。女の子が父親に話したことから、被害が分かりました。",
+      "status": "2024年9月10日の逮捕報道に基づきます。裁判の結果は、この資料では確認できません。",
+      "sourceIds": [
+        "kanagawa-nhk-20240910"
+      ],
+      "practiceIds": [
+        "screen-help",
+        "stop-threatening"
+      ],
+      "domainCategories": [
+        "online"
+      ],
+      "categories": [
+        "online"
+      ],
+      "country": "日本",
+      "yearLabel": "2024年",
+      "recordKind": "criminal-case"
+    },
+    {
+      "id": "hyogo-2020-test",
+      "title": "検査を口実に子どもを連れ出そうとした事件",
+      "year": 2020,
+      "region": "兵庫県",
+      "summary": "2020年、外で遊ぶ子どもたちに、新型コロナウイルスの検査をすると声をかけて連れ去ろうとしたとして、男が逮捕されました。警察庁が白書で紹介している事例です。",
+      "status": "2021年公表の警察白書に記載された逮捕事例です。裁判の結果は、この資料では確認できません。",
+      "sourceIds": [
+        "npa-hakusyo-2021"
+      ],
+      "practiceIds": [
+        "pickup-check",
+        "step-away-car"
+      ],
+      "domainCategories": [
+        "outside"
+      ],
+      "categories": [
+        "outside"
+      ],
+      "country": "日本",
+      "yearLabel": "2020年",
+      "recordKind": "criminal-case"
+    },
+    {
+      "id": "matsudo-2017",
+      "title": "小学校の元保護者会長による事件",
+      "year": 2017,
+      "region": "千葉県",
+      "summary": "2017年、千葉県で9歳の女の子が殺害されました。通っていた小学校の元保護者会長が、殺人などの罪で無期懲役となり、判決が確定しています。",
+      "status": "2025年3月27日の報道で無期懲役の確定を確認しています。",
+      "sourceIds": [
+        "fnn-matsudo-20250327"
+      ],
+      "practiceIds": [
+        "body-boundaries",
+        "tell-another"
+      ],
+      "domainCategories": [
+        "body",
+        "school"
+      ],
+      "categories": [
+        "body",
+        "school",
+        "support"
+      ],
+      "country": "日本",
+      "yearLabel": "2017年",
+      "recordKind": "criminal-case"
+    },
+    {
+      "id": "hyogo-2019-follow-home",
+      "title": "下校中の子どもを自宅マンション内までつけた事件",
+      "year": 2019,
+      "region": "兵庫県警の捜査事例",
+      "summary": "2019年5月、下校中の7歳の子どもが、自宅マンション内まで男につきまとわれました。防犯カメラの捜査などを経て、翌月に男が住居侵入容疑で逮捕されました。",
+      "status": "2020年版警察白書の逮捕事例。裁判の結果は同資料では確認できません。",
+      "sourceIds": [
+        "npa-r02-child-safety"
+      ],
+      "category": "outside",
+      "tags": [
+        "下校",
+        "つきまとい",
+        "マンション",
+        "玄関"
+      ],
+      "practiceKey": "before-home",
+      "evidenceNote": "（1）③のCASE。2019年5月の被害と同年6月の住居侵入罪での逮捕を記載。",
+      "practiceKeys": [
+        "before-home",
+        "safe-place"
+      ],
+      "practiceIds": [
+        "before-home",
+        "safe-place"
+      ],
+      "domainCategories": [
+        "outside"
+      ],
+      "categories": [
+        "outside"
+      ],
+      "country": "日本",
+      "yearLabel": "2019年",
+      "recordKind": "criminal-case"
+    },
+    {
+      "id": "miyagi-2016-following",
+      "title": "帰宅中の高校生へのつきまとい事件",
+      "year": 2016,
+      "region": "宮城県警の捜査事例",
+      "summary": "2016年5月、帰宅途中の高校生が、自転車の男から性的な言葉をかけられ、つきまとわれました。翌月、警察は男を県の迷惑防止条例違反容疑で逮捕しました。",
+      "status": "2017年版警察白書の逮捕事例。裁判結果の記載はありません。",
+      "sourceIds": [
+        "npa-h29-child-safety"
+      ],
+      "category": "outside",
+      "tags": [
+        "帰宅",
+        "つきまとい",
+        "声かけ"
+      ],
+      "practiceKey": "safe-place",
+      "evidenceNote": "（1）③の事例。被害発生は2016年5月、逮捕は6月。",
+      "practiceKeys": [
+        "safe-place",
+        "help-voice"
+      ],
+      "practiceIds": [
+        "safe-place",
+        "help-voice"
+      ],
+      "domainCategories": [
+        "outside"
+      ],
+      "categories": [
+        "outside"
+      ],
+      "country": "日本",
+      "yearLabel": "2016年",
+      "recordKind": "criminal-case"
+    },
+    {
+      "id": "kochi-1995-kindergarten-abduction",
+      "title": "幼稚園から子どもが連れ去られた事件",
+      "year": 1995,
+      "region": "高知県宿毛市",
+      "summary": "1995年2月、幼稚園で男が口実を使って4歳の子どもを連れ去り、家族に身代金を要求しました。警察白書には同日の検挙が記録されています。",
+      "status": "1996年版警察白書の検挙事例。裁判の結果や口実の詳細は記載されていません。",
+      "sourceIds": [
+        "npa-h08-investigations"
+      ],
+      "category": "pickup",
+      "tags": [
+        "幼稚園",
+        "迎え",
+        "連れ去り",
+        "確認"
+      ],
+      "practiceKey": "pickup-check",
+      "evidenceNote": "第3章1（1）ウの事例。1995年2月24日の発生と同日の検挙。",
+      "practiceKeys": [
+        "pickup-check"
+      ],
+      "practiceIds": [
+        "pickup-check"
+      ],
+      "domainCategories": [
+        "outside"
+      ],
+      "categories": [
+        "outside"
+      ],
+      "country": "日本",
+      "yearLabel": "1995年",
+      "recordKind": "criminal-case"
+    },
+    {
+      "id": "hiroshima-2005-school-route",
+      "title": "下校中の小学生が殺害された事件",
+      "year": 2005,
+      "region": "広島県",
+      "summary": "2005年11月、学校から帰宅途中の7歳の子どもが殺害される事件が起きました。警察白書は同月の男の逮捕と、通学路の安全確保に向けた取組を記しています。",
+      "status": "2006年版警察白書の逮捕時点の記録。最終的な裁判結果は、このページでは確認できません。",
+      "sourceIds": [
+        "npa-h18-child-safety"
+      ],
+      "category": "outside",
+      "tags": [
+        "下校",
+        "通学路",
+        "見守り"
+      ],
+      "practiceKey": "safe-place",
+      "contentNote": "子どもが亡くなった事件を扱います。子どもの判断だけで防げた事件とは扱いません。",
+      "evidenceNote": "第2章第3節1（1）事例。2005年11月の下校中の小学生の被害と逮捕。",
+      "practiceKeys": [
+        "safe-place"
+      ],
+      "practiceIds": [
+        "safe-place"
+      ],
+      "domainCategories": [
+        "outside"
+      ],
+      "categories": [
+        "outside"
+      ],
+      "country": "日本",
+      "yearLabel": "2005年",
+      "practiceLinkNote": "帰り道で助けを頼める場所を大人と確認する練習です。この事件で練習ができれば被害を防げたという意味ではありません。迷子の場面とは区別しています。",
+      "recordKind": "criminal-case"
+    },
+    {
+      "id": "miyagi-2008-train-filming",
+      "title": "通学電車で高校生が盗撮された事件",
+      "year": 2008,
+      "region": "宮城県警の捜査事例",
+      "summary": "2008年4月、通学電車で盗撮の被害に遭った高校生が、保護者と鉄道警察隊に相談しました。警戒に当たった警察官が男を発見し、現行犯逮捕しました。",
+      "status": "2009年版警察白書の現行犯逮捕事例。裁判の結果は記載されていません。",
+      "sourceIds": [
+        "npa-h21-railway"
+      ],
+      "category": "transport",
+      "tags": [
+        "電車",
+        "通学",
+        "盗撮",
+        "相談"
+      ],
+      "practiceKey": "public-transport",
+      "evidenceNote": "第1章第2節4（5）の事例。高校生と両親の相談、警察官の警戒、逮捕の経過を記載。",
+      "practiceKeys": [
+        "public-transport",
+        "tell-another"
+      ],
+      "practiceIds": [
+        "public-transport",
+        "tell-another"
+      ],
+      "domainCategories": [
+        "public"
+      ],
+      "categories": [
+        "public",
+        "support"
+      ],
+      "country": "日本",
+      "yearLabel": "2008年",
+      "recordKind": "criminal-case"
+    },
+    {
+      "id": "chiba-2010-train-touching",
+      "title": "電車内の痴漢について高校生が相談した事件",
+      "year": 2010,
+      "region": "千葉県警の捜査事例",
+      "summary": "2010年11月、電車内の痴漢被害について高校生から鉄道警察隊に相談がありました。警察官が警戒中に被害を確認し、男を現行犯逮捕しました。",
+      "status": "2011年版警察白書の現行犯逮捕事例。裁判の結果は記載されていません。",
+      "sourceIds": [
+        "npa-h23-railway"
+      ],
+      "category": "transport",
+      "tags": [
+        "電車",
+        "痴漢",
+        "体の境界",
+        "相談"
+      ],
+      "practiceKey": "public-transport",
+      "evidenceNote": "第2章第1節2の4（5）の事例。2010年11月、被害者は女子高校生と記載。",
+      "practiceKeys": [
+        "public-transport",
+        "tell-another"
+      ],
+      "practiceIds": [
+        "public-transport",
+        "tell-another"
+      ],
+      "domainCategories": [
+        "public"
+      ],
+      "categories": [
+        "public",
+        "support"
+      ],
+      "country": "日本",
+      "yearLabel": "2010年",
+      "recordKind": "criminal-case"
+    },
+    {
+      "id": "aichi-2000-peer-extortion",
+      "title": "同級生から繰り返し金を脅し取った事件",
+      "year": 2000,
+      "yearLabel": "1999〜2000年",
+      "region": "愛知県警の捜査事例",
+      "summary": "1999年6月から2000年2月にかけて、中学生らが同級生から繰り返し現金を脅し取りました。警察白書によると、2000年6月までに恐喝などで検挙されています。",
+      "status": "2001年版警察白書の検挙事例。裁判の結果は記載されていません。",
+      "sourceIds": [
+        "npa-h13-youth-crime"
+      ],
+      "category": "peers",
+      "tags": [
+        "友だち",
+        "学校",
+        "恐喝",
+        "お金"
+      ],
+      "practiceKey": "peer-pressure",
+      "evidenceNote": "第1章第2節1（2）ウ（イ）事例1。中学生の同級生への恐喝を記載。",
+      "practiceKeys": [
+        "peer-pressure",
+        "tell-another"
+      ],
+      "practiceIds": [
+        "peer-pressure",
+        "tell-another"
+      ],
+      "domainCategories": [
+        "school"
+      ],
+      "categories": [
+        "school",
+        "support"
+      ],
+      "country": "日本",
+      "recordKind": "criminal-case"
+    },
+    {
+      "id": "hyogo-2013-bullying-assault",
+      "title": "同じ学校の生徒に集団で暴行した事件",
+      "year": 2013,
+      "region": "兵庫県警の捜査事例",
+      "summary": "同じ中学校に通う生徒に、4人の中学生らが集団で暴行していた事件です。2013年6月、教員から警察への相談を経て、4人が逮捕されました。",
+      "status": "2014年版警察白書の逮捕事例。裁判の結果は記載されていません。",
+      "sourceIds": [
+        "npa-h26-child-safety"
+      ],
+      "category": "peers",
+      "tags": [
+        "いじめ",
+        "学校",
+        "暴行",
+        "周囲の支援"
+      ],
+      "practiceKey": "help-friend",
+      "evidenceNote": "（3）いじめ事案への対応の事例。教員の相談と集団的暴行による逮捕。",
+      "practiceKeys": [
+        "help-friend",
+        "tell-another"
+      ],
+      "practiceIds": [
+        "help-friend",
+        "tell-another"
+      ],
+      "domainCategories": [
+        "school"
+      ],
+      "categories": [
+        "school",
+        "support"
+      ],
+      "country": "日本",
+      "yearLabel": "2013年",
+      "recordKind": "criminal-case"
+    },
+    {
+      "id": "fukuoka-2019-family-abuse",
+      "title": "家庭で暴力を受けたきょうだいを保護した事件",
+      "year": 2019,
+      "region": "福岡県警の捜査事例",
+      "summary": "2019年、父親による虐待の通告を受け、17歳の子どもと妹、弟が一時保護されました。学校・児童相談所と警察が連携し、同年5月に父親が暴行・傷害容疑で逮捕されました。",
+      "status": "2020年版警察白書の逮捕事例。裁判の結果は記載されていません。",
+      "sourceIds": [
+        "npa-r02-personal-safety"
+      ],
+      "category": "home",
+      "tags": [
+        "家族",
+        "虐待",
+        "家の外の相談先",
+        "きょうだい"
+      ],
+      "practiceKey": "home-help",
+      "evidenceNote": "（3）③のCASE。17歳の児童と妹弟の一時保護、2019年5月の父親の逮捕。",
+      "practiceKeys": [
+        "home-help",
+        "tell-another"
+      ],
+      "practiceIds": [
+        "home-help",
+        "tell-another"
+      ],
+      "domainCategories": [
+        "home"
+      ],
+      "categories": [
+        "home",
+        "support"
+      ],
+      "country": "日本",
+      "yearLabel": "2019年",
+      "recordKind": "criminal-case"
+    },
+    {
+      "id": "fukuoka-2013-child-left-car",
+      "title": "車内に置き去りにされた幼い子どもを発見した事件",
+      "year": 2013,
+      "region": "福岡県警の捜査事例",
+      "summary": "2013年6月、警察官が駐車中の車に置き去りにされた1歳の子どもを発見しました。警察白書には、保護者らが保護責任者遺棄容疑で逮捕されたと記されています。",
+      "status": "2014年版警察白書の逮捕事例。裁判の結果は記載されていません。",
+      "sourceIds": [
+        "npa-h26-child-safety"
+      ],
+      "category": "home",
+      "tags": [
+        "ネグレクト",
+        "車",
+        "大人の責任",
+        "見守り"
+      ],
+      "practiceKey": "emergency-call",
+      "evidenceNote": "（2）②の事例。2013年6月、警察官の発見と保護責任者遺棄罪での逮捕。",
+      "practiceKeys": [
+        "emergency-call"
+      ],
+      "practiceIds": [
+        "emergency-call"
+      ],
+      "domainCategories": [
+        "home"
+      ],
+      "categories": [
+        "home",
+        "support"
+      ],
+      "country": "日本",
+      "yearLabel": "2013年",
+      "practiceLinkNote": "乳幼児の放置を防ぎ、異変に気づいて救援を呼ぶのは大人側の役割です。子ども向けの通報練習が、この被害の予防策だったとは位置づけていません。",
+      "adultResponsibility": "幼児自身の判断や練習で防ぐ問題ではありません。大人の見守りと、周囲が助けを呼ぶ対応を扱います。",
+      "recordKind": "criminal-case"
+    },
+    {
+      "id": "kanagawa-2016-runaway-exploitation",
+      "title": "居場所を提供して家出中の少女を搾取した事件",
+      "year": 2016,
+      "yearLabel": "2015〜2016年",
+      "region": "神奈川県警の捜査事例",
+      "summary": "家出中の少女を住まわせ、客を取るようにさせていた事件です。2016年7月、警察は男ら4人を児童福祉法違反などの容疑で逮捕しました。",
+      "status": "2017年版警察白書の逮捕事例。裁判結果の記載はありません。",
+      "sourceIds": [
+        "npa-h29-child-safety"
+      ],
+      "category": "exploitation",
+      "tags": [
+        "家出",
+        "居場所",
+        "性的搾取",
+        "支配"
+      ],
+      "practiceKey": "home-help",
+      "evidenceNote": "（4）①アの事例。2015年12月頃〜2016年4月の被害、7月の逮捕。",
+      "practiceKeys": [
+        "home-help",
+        "tell-another"
+      ],
+      "practiceIds": [
+        "home-help",
+        "tell-another"
+      ],
+      "domainCategories": [
+        "teens"
+      ],
+      "categories": [
+        "teens",
+        "support"
+      ],
+      "country": "日本",
+      "recordKind": "criminal-case"
+    },
+    {
+      "id": "osaka-2016-disguised-job",
+      "title": "会話の仕事と称して少女を性的な業務に従事させた事件",
+      "year": 2016,
+      "region": "大阪府警の捜査事例",
+      "summary": "高校生と個室で会話する店を営む男らが、17歳の少女らを性的な業務に従事させていました。2016年9月、男ら2人が児童福祉法違反などの容疑で逮捕されました。",
+      "status": "2017年版警察白書の逮捕事例。裁判結果の記載はありません。",
+      "sourceIds": [
+        "npa-h29-child-safety"
+      ],
+      "category": "exploitation",
+      "tags": [
+        "アルバイト",
+        "仕事の説明",
+        "性的搾取",
+        "高校生"
+      ],
+      "practiceKey": "body-boundaries",
+      "evidenceNote": "（4）①アの事例。学生カウンセラーと称する店、2016年9月の逮捕。",
+      "practiceKeys": [
+        "body-boundaries",
+        "tell-another"
+      ],
+      "practiceIds": [
+        "body-boundaries",
+        "tell-another"
+      ],
+      "domainCategories": [
+        "teens"
+      ],
+      "categories": [
+        "teens",
+        "body",
+        "support"
+      ],
+      "country": "日本",
+      "yearLabel": "2016年",
+      "recordKind": "criminal-case"
+    },
+    {
+      "id": "npa-training-changing-room",
+      "title": "部活動の更衣室で顧問が盗撮した事例",
+      "year": null,
+      "yearLabel": "発生年非公表",
+      "region": "国内・地域非公表",
+      "summary": "部活動の顧問が更衣室で生徒を盗撮した事例です。生徒から保護者に伝わり、学校と警察への連絡につながりました。",
+      "status": "警察庁の2025年研修資料に、罰金50万円・懲戒免職と記載。発生年・地域は非公表です。",
+      "sourceIds": [
+        "npa-teacher-training-202510"
+      ],
+      "category": "trusted",
+      "tags": [
+        "部活動",
+        "更衣室",
+        "盗撮",
+        "先生"
+      ],
+      "practiceKey": "privacy-space",
+      "evidenceNote": "教材17頁、結合PDF22頁、事例③。匿名の処分付き事例。",
+      "practiceKeys": [
+        "privacy-space",
+        "tell-another"
+      ],
+      "practiceIds": [
+        "privacy-space",
+        "tell-another"
+      ],
+      "domainCategories": [
+        "body",
+        "school"
+      ],
+      "categories": [
+        "body",
+        "school",
+        "public",
+        "support"
+      ],
+      "country": "日本",
+      "recordKind": "criminal-case"
+    },
+    {
+      "id": "npa-training-swimming-volunteer",
+      "title": "水泳の外部指導員による盗撮が見つかった事例",
+      "year": null,
+      "yearLabel": "発生年非公表",
+      "region": "国内・地域非公表",
+      "summary": "水泳の外部指導員が、着替えに使う教室で児童を盗撮した事例です。別の教員が気づき、学校が警察に連絡しました。",
+      "status": "警察庁の2025年研修資料に、懲役2年・執行猶予4年と記載。発生年・地域は非公表です。",
+      "sourceIds": [
+        "npa-teacher-training-202510"
+      ],
+      "category": "trusted",
+      "tags": [
+        "習いごと",
+        "外部指導員",
+        "着替え",
+        "大人の点検"
+      ],
+      "practiceKey": "privacy-space",
+      "evidenceNote": "教材18頁、結合PDF23頁、事例④。教員による発見と刑事処分。",
+      "practiceKeys": [
+        "privacy-space"
+      ],
+      "practiceIds": [
+        "privacy-space"
+      ],
+      "domainCategories": [
+        "body",
+        "school"
+      ],
+      "categories": [
+        "body",
+        "school",
+        "public"
+      ],
+      "country": "日本",
+      "recordKind": "criminal-case"
+    },
+    {
+      "id": "npa-training-position-pressure",
+      "title": "部長への推薦を持ちかけて性加害をした事例",
+      "year": null,
+      "yearLabel": "発生年非公表",
+      "region": "国内・地域非公表",
+      "summary": "顧問が部長への推薦を持ちかけ、生徒に性加害をした事例です。生徒が警察に相談して発覚しました。",
+      "status": "警察庁の2025年研修資料に、罰金50万円・懲戒免職と記載。発生年・地域は非公表です。",
+      "sourceIds": [
+        "npa-teacher-training-202510"
+      ],
+      "category": "trusted",
+      "tags": [
+        "先生",
+        "部活動",
+        "立場の利用",
+        "交換条件"
+      ],
+      "practiceKey": "body-boundaries",
+      "evidenceNote": "教材21頁、結合PDF26頁、事例⑦。推薦との交換条件と処分を記載。",
+      "practiceKeys": [
+        "body-boundaries",
+        "tell-another"
+      ],
+      "practiceIds": [
+        "body-boundaries",
+        "tell-another"
+      ],
+      "domainCategories": [
+        "body",
+        "school"
+      ],
+      "categories": [
+        "body",
+        "school",
+        "support"
+      ],
+      "country": "日本",
+      "recordKind": "criminal-case"
+    },
+    {
+      "id": "yamanashi-2023-image-threat",
+      "title": "画像を公開すると脅し、さらに送信を求めた事件",
+      "year": 2023,
+      "region": "山梨県警の捜査事例",
+      "summary": "SNSで知り合った13歳の女子児童に、既に送られた画像を公開すると脅して、さらに体の映像を送るよう求めた事件です。警察白書は、2023年9月に男を逮捕したと記録しています。",
+      "status": "16歳未満の者に対する映像送信要求罪・強要未遂罪での逮捕事例。裁判結果はこの資料に記載されていません。",
+      "sourceIds": [
+        "npa-r06-child-safety"
+      ],
+      "category": "online",
+      "tags": [
+        "画像要求",
+        "脅迫",
+        "送信後の相談"
+      ],
+      "practiceKey": "stop-threatening",
+      "evidenceNote": "SNSに起因する事犯 CASE、本文L133。2023年8月、被害児童13歳、翌月逮捕。",
+      "ageLabel": "13歳",
+      "practiceWhy": "追加の画像やお金を求められても一人で交渉せず、脅しの画面を頼れる大人に見せて相談する練習。",
+      "practiceIds": [
+        "stop-threatening",
+        "screen-help"
+      ],
+      "domainCategories": [
+        "online"
+      ],
+      "categories": [
+        "online"
+      ],
+      "country": "日本",
+      "yearLabel": "2023年",
+      "recordKind": "criminal-case"
+    },
+    {
+      "id": "hyogo-2023-game-gift",
+      "title": "ゲーム仲間から機器を渡され、性被害に遭った事件",
+      "year": 2023,
+      "region": "兵庫県警の捜査事例",
+      "summary": "オンラインゲームで知り合った13歳の男子児童に、ゲーム用機器を渡して性的な行為をしたとして、男が逮捕された事例です。ネットでの知り合いと実際に会う場面で被害が起きました。",
+      "status": "2023年5月、児童買春・児童ポルノ禁止法違反（児童買春）で逮捕。裁判結果はこの資料に記載されていません。",
+      "sourceIds": [
+        "npa-r06-child-safety"
+      ],
+      "category": "online",
+      "tags": [
+        "オンラインゲーム",
+        "贈り物",
+        "面会"
+      ],
+      "practiceKey": "secret-message",
+      "evidenceNote": "SNSに起因する事犯 CASE、本文L137。2023年3月、男子児童13歳、機器供与、同年5月逮捕。",
+      "ageLabel": "13歳",
+      "practiceWhy": "プレゼントを受け取っても、会うことや秘密を守ることを引き受ける必要はないと確認し、大人に伝える一言を練習する。",
+      "practiceIds": [
+        "secret-message",
+        "meet-online"
+      ],
+      "domainCategories": [
+        "online"
+      ],
+      "categories": [
+        "online"
+      ],
+      "country": "日本",
+      "yearLabel": "2023年",
+      "recordKind": "criminal-case"
+    },
+    {
+      "id": "osaka-2023-cosplay",
+      "title": "撮影募集をきっかけに13歳が性被害に遭った事件",
+      "year": 2023,
+      "region": "大阪府警の捜査事例",
+      "summary": "SNSでコスプレ撮影を持ちかけて知り合った13歳の女子児童に、現金を渡して性的な行為をしたとして男が逮捕された事例です。撮影の誘いが、被害者と接触するきっかけになっていました。",
+      "status": "2024年2月、不同意性交等罪と児童買春・児童ポルノ禁止法違反（児童買春）で逮捕。裁判結果はこの資料に記載されていません。",
+      "sourceIds": [
+        "npa-r07-sns"
+      ],
+      "category": "teens",
+      "tags": [
+        "撮影募集",
+        "仕事・活動の誘い",
+        "SNS"
+      ],
+      "practiceKey": "recruitment-check",
+      "evidenceNote": "児童の性的搾取等 CASE、本文L211。2023年6〜7月の13歳への被害、2024年2月逮捕。",
+      "ageLabel": "13歳",
+      "practiceWhy": "撮影や仕事の誘いは相手が示した連絡先だけで判断せず、保護者と募集元・場所・内容を確認する練習。",
+      "practiceIds": [
+        "recruitment-check",
+        "meet-online"
+      ],
+      "domainCategories": [
+        "teens"
+      ],
+      "categories": [
+        "teens",
+        "online"
+      ],
+      "country": "日本",
+      "yearLabel": "2023年",
+      "recordKind": "criminal-case"
+    },
+    {
+      "id": "nagasaki-2023-game-image",
+      "title": "ゲーム仲間が12歳に体の映像を要求した事件",
+      "year": 2023,
+      "region": "長崎県警の捜査事例",
+      "summary": "オンラインゲームで知り合った12歳の男子児童に、SNSで体の映像を撮影して送るよう求めたとして、男が逮捕された事例です。ゲーム内の交流から、別の連絡手段での要求につながっていました。",
+      "status": "2024年2月、16歳未満の者に対する映像送信要求罪等で逮捕。裁判結果はこの資料に記載されていません。",
+      "sourceIds": [
+        "npa-r07-sns"
+      ],
+      "category": "online",
+      "tags": [
+        "オンラインゲーム",
+        "画像要求",
+        "連絡アプリの移動"
+      ],
+      "practiceKey": "screen-help",
+      "evidenceNote": "児童の性的搾取等 CASE、本文L215。2023年7月、男子児童12歳、SNS経由の送信要求。",
+      "ageLabel": "12歳",
+      "practiceWhy": "体の画像を求めるメッセージには返事を急がず、画面を閉じて大人に見せる動作を練習する。",
+      "practiceIds": [
+        "screen-help"
+      ],
+      "domainCategories": [
+        "online"
+      ],
+      "categories": [
+        "online"
+      ],
+      "country": "日本",
+      "yearLabel": "2023年",
+      "recordKind": "criminal-case"
+    },
+    {
+      "id": "shiga-2022-shelter-lure",
+      "title": "相談に乗ると言って家出中の子どもを誘い出した事件",
+      "year": 2022,
+      "region": "滋賀県警の捜査事例",
+      "summary": "SNSで知り合った家出中の12歳の男子児童らに相談に乗ると伝え、自宅に誘い出して性的な行為をしたとして、男が検挙された事例です。困りごとの相談相手を装った接近でした。",
+      "status": "2022年5月までに、わいせつ誘拐罪と滋賀県青少年の健全育成に関する条例違反で検挙。裁判結果はこの資料に記載されていません。",
+      "sourceIds": [
+        "npa-r05-child-safety"
+      ],
+      "category": "online",
+      "tags": [
+        "家出",
+        "相談相手を装う",
+        "誘い出し"
+      ],
+      "practiceKey": "tell-another",
+      "evidenceNote": "SNSに起因する事犯 CASE、本文L136。2022年4月、男子児童12歳他1人、相談を名目に自宅へ。",
+      "ageLabel": "12歳ほか",
+      "practiceWhy": "家に話しにくいことも、学校・相談窓口など別の頼れる相手につなぐ準備を親子で具体化する。",
+      "practiceIds": [
+        "tell-another",
+        "home-help",
+        "meet-online"
+      ],
+      "domainCategories": [
+        "online"
+      ],
+      "categories": [
+        "online",
+        "support"
+      ],
+      "country": "日本",
+      "yearLabel": "2022年",
+      "recordKind": "criminal-case"
+    },
+    {
+      "id": "tochigi-2021-sns-abduction",
+      "title": "SNSを利用して14歳を誘拐した事件",
+      "year": 2021,
+      "region": "栃木県警の捜査事例",
+      "summary": "SNSを利用して14歳の女子児童を誘拐し、自宅で性的な行為をしたとして、男が逮捕された事例です。オンラインでの接触が、実際の誘拐につながりました。",
+      "status": "2021年5月、わいせつ誘拐罪と千葉県青少年健全育成条例違反で逮捕。検挙した警察は栃木県警です。裁判結果はこの資料に記載されていません。",
+      "sourceIds": [
+        "npa-r04-child-safety"
+      ],
+      "category": "online",
+      "tags": [
+        "SNS",
+        "面会",
+        "誘拐"
+      ],
+      "practiceKey": "meet-online",
+      "evidenceNote": "福祉犯 CASE、本文L101。2021年3月、女子児童14歳、同年5月逮捕（栃木）と明記。",
+      "ageLabel": "14歳",
+      "practiceWhy": "ネットの知り合いに会おうと誘われたら、約束する前に大人と確認し、秘密の面会をつくらない練習。",
+      "practiceIds": [
+        "meet-online"
+      ],
+      "domainCategories": [
+        "online"
+      ],
+      "categories": [
+        "online"
+      ],
+      "country": "日本",
+      "yearLabel": "2021年",
+      "recordKind": "criminal-case"
+    },
+    {
+      "id": "kumamoto-2021-exploitation",
+      "title": "16歳をネットで集めた客に引き合わせた事件",
+      "year": 2021,
+      "region": "熊本県警の捜査事例",
+      "summary": "16歳の女子児童を、出会い系サイトで集めた客に引き合わせ、性的なサービスをさせたとして男が逮捕された事例です。大人が子どもを利益のために利用した事件として記録されています。",
+      "status": "2021年2月、売春防止法違反（周旋）と児童福祉法違反で逮捕。裁判結果はこの資料に記載されていません。",
+      "sourceIds": [
+        "npa-r04-child-safety"
+      ],
+      "category": "teens",
+      "tags": [
+        "性的搾取",
+        "仲介",
+        "金銭"
+      ],
+      "practiceKey": "body-boundaries",
+      "evidenceNote": "福祉犯 CASE、本文L97。2021年1月、女子児童16歳、出会い系サイトで集客。",
+      "ageLabel": "16歳",
+      "practiceWhy": "大人による搾取から離れて相談先につながる練習です。本人がどのように勧誘されたかは資料で確認できないため、特定の仕事募集への応募としては扱いません。",
+      "practiceIds": [
+        "body-boundaries",
+        "tell-another"
+      ],
+      "domainCategories": [
+        "teens"
+      ],
+      "categories": [
+        "teens",
+        "body",
+        "support"
+      ],
+      "country": "日本",
+      "yearLabel": "2021年",
+      "practiceLinkNote": "大人による搾取から離れて相談先につながる練習です。本人がどのように勧誘されたかは資料で確認できないため、特定の仕事募集への応募としては扱いません。",
+      "recordKind": "criminal-case"
+    },
+    {
+      "id": "osaka-2023-ticket-fraud",
+      "title": "SNSのチケット販売を装い17歳から現金を詐取した疑い",
+      "year": 2023,
+      "region": "大阪府の被害者／埼玉県警の捜査",
+      "summary": "コンサートチケットを譲るというSNSの投稿を信じた当時17歳の人から、現金48万円をだまし取った疑いで女が再逮捕されました。チケットが届かず、被害者が警察に相談したことなどから発覚したと報じられています。",
+      "status": "2024年3月7日の詐欺容疑での再逮捕報道。裁判結果はこの資料では確認できません。",
+      "sourceIds": [
+        "saitama-ticket-20240308"
+      ],
+      "category": "money",
+      "tags": [
+        "チケット",
+        "SNS個人間取引",
+        "詐欺"
+      ],
+      "practiceKey": "scam-shopping",
+      "evidenceNote": "埼玉新聞2024-03-08、本文L107〜114。被害時17歳、2023-10-11、48万円。",
+      "ageLabel": "当時17歳",
+      "practiceWhy": "SNS上の個人への送金を一度止め、イベントの公式販売・公式リセールを大人と確認する練習。",
+      "practiceIds": [
+        "scam-shopping"
+      ],
+      "domainCategories": [
+        "money"
+      ],
+      "categories": [
+        "money"
+      ],
+      "country": "日本",
+      "yearLabel": "2023年",
+      "recordKind": "criminal-case"
+    },
+    {
+      "id": "tokyo-2024-game-phishing",
+      "title": "ゲーム売買の偽サイトで小学生らの情報が狙われた事件",
+      "year": 2024,
+      "region": "警視庁の捜査／北海道・長野・兵庫の被害",
+      "summary": "ゲームアカウントの売買サイトに似せた偽サイトを作った疑いで、男が逮捕されました。警視庁は、11歳の小学生を含む未成年6人のIDなどを盗み、資金を移した疑いがあると調べていると報じられています。",
+      "status": "2024年10月24日の不正アクセス禁止法違反容疑での逮捕報道。未成年6人への詐取は捜査中として報じられた内容で、裁判結果は未確認です。",
+      "sourceIds": [
+        "jemtc-rmt-20241024"
+      ],
+      "category": "information",
+      "tags": [
+        "フィッシング",
+        "ゲーム売買",
+        "アカウント"
+      ],
+      "practiceKey": "account-code",
+      "evidenceNote": "2024-10-24配信記事、本文L2〜5。11歳含む未成年6人、偽サイトとID・パスワードの不正取得。",
+      "ageLabel": "11歳を含む未成年",
+      "practiceWhy": "誘導されたリンク先で認証情報を入れず、普段の公式アプリから確認する練習。既に入力した場合は大人と運営者へ相談する。",
+      "practiceIds": [
+        "account-code"
+      ],
+      "domainCategories": [
+        "information"
+      ],
+      "categories": [
+        "information"
+      ],
+      "country": "日本",
+      "yearLabel": "2024年",
+      "recordKind": "criminal-case"
+    },
+    {
+      "id": "myanmar-2024-job-coercion",
+      "title": "海外の仕事に誘われた16歳が詐欺拠点で保護された事件",
+      "year": 2024,
+      "region": "ミャンマー／被害者は日本の高校生",
+      "summary": "海外の仕事に応募して2024年12月に渡航した16歳の日本人高校生が、ミャンマーの詐欺拠点で監禁され、詐欺の電話をかけるよう強いられたと報じられました。2025年2月にタイ当局に保護され、帰国しています。",
+      "status": "2025年2月の現地当局・捜査関係者への取材報道に基づきます。この16歳の被害に対応する加害者の裁判結果は資料では確認できません。",
+      "sourceIds": [
+        "tbs-myanmar-20250219",
+        "tokai-myanmar-20250221"
+      ],
+      "category": "teens",
+      "tags": [
+        "海外の仕事",
+        "SNS勧誘",
+        "犯罪の強要"
+      ],
+      "practiceKey": "recruitment-check",
+      "evidenceNote": "TBS 2025-02-19 L43〜51で渡航・年齢・保護を確認。東海テレビ2025-02-21 L9〜13でネット上の勧誘と家族へのSOSを確認。別の17歳事例と混同しない。",
+      "ageLabel": "16歳",
+      "dateLabel": "2024〜2025年",
+      "practiceWhy": "仕事の内容が不明なまま渡航・移動・身分証送信を進めず、保護者と雇用主を独立した連絡先で確認する。応募後の相談先も一緒に確かめる。",
+      "practiceIds": [
+        "recruitment-check"
+      ],
+      "domainCategories": [
+        "teens"
+      ],
+      "categories": [
+        "teens"
+      ],
+      "country": "ミャンマー",
+      "yearLabel": "2024〜2025年",
+      "recordKind": "criminal-case"
+    },
+    {
+      "id": "hokkaido-2025-altered-images",
+      "title": "女子生徒の画像を加工し掲示板に投稿した事件",
+      "year": 2025,
+      "region": "北海道警の捜査事例",
+      "summary": "女子生徒の画像を性的な画像に加工して、誰でも閲覧できる掲示板に投稿したとして、男が逮捕された事例です。警察白書の、生成AI等の高度な技術を悪用した犯罪の項目で紹介されています。",
+      "status": "2025年10月、名誉毀損罪・わいせつ物頒布等罪で逮捕。被害生徒の年齢、使われた具体的技術、裁判結果はこの資料に記載されていません。",
+      "sourceIds": [
+        "npa-r08-child-safety"
+      ],
+      "category": "information",
+      "tags": [
+        "画像加工",
+        "無断投稿",
+        "拡散"
+      ],
+      "practiceKey": "help-friend",
+      "evidenceNote": "令和8年警察白書 MEMO/CASE、本文L146〜156。2025年5月投稿・10月逮捕。個別事件でAI使用とまでは明記されないのでタイトルでAI断定しない。",
+      "ageLabel": "女子生徒（年齢非公表）",
+      "practiceWhy": "本人を責めず、画像を友人に転送しない。URLや投稿情報を大人に伝え、被害者の保護と通報・削除相談につなぐ練習。",
+      "practiceIds": [
+        "help-friend"
+      ],
+      "domainCategories": [
+        "information"
+      ],
+      "categories": [
+        "information",
+        "school"
+      ],
+      "country": "日本",
+      "yearLabel": "2025年",
+      "recordKind": "criminal-case"
+    },
+    {
+      "id": "us-2022-sextortion-money",
+      "title": "なりすましで画像を集め、未成年に送金を迫った事件",
+      "year": 2022,
+      "region": "米国の被害者／ナイジェリアからの犯行",
+      "summary": "若い女性を装ったアカウントで未成年らに接触し、送られた画像を家族や友人に公開すると脅して送金を迫った事件です。米国司法省は、少なくとも11人の未成年被害者が確認されたと発表しています。",
+      "status": "2024年9月、米国で被告2人にそれぞれ210か月の拘禁刑が言い渡されたと司法省が発表。日本の司法手続とは異なります。",
+      "sourceIds": [
+        "doj-ogoshi-20240905"
+      ],
+      "category": "online",
+      "tags": [
+        "なりすまし",
+        "画像を使った恐喝",
+        "送金要求"
+      ],
+      "practiceKey": "stop-threatening",
+      "evidenceNote": "DOJ 2024-09-05 L50、L57〜60。2022年3月の17歳被害を含む、少なくとも11人の未成年。",
+      "ageLabel": "17歳ほか",
+      "contentNote": "出典には死亡した被害者についての記述があります。子ども向けの練習にはその経過を表示しません。",
+      "practiceWhy": "画像を既に送っていても一人で支払いを決めず、大人に脅しを伝えて一緒に警察・事業者へ相談する練習。",
+      "practiceIds": [
+        "stop-threatening",
+        "screen-help"
+      ],
+      "domainCategories": [
+        "online"
+      ],
+      "categories": [
+        "online"
+      ],
+      "country": "米国",
+      "yearLabel": "2022年",
+      "recordKind": "criminal-case"
+    },
+    {
+      "id": "us-2020-fake-peer",
+      "title": "同年代を装って複数の未成年に画像を求めた事件",
+      "year": 2020,
+      "region": "米国ワシントン州など",
+      "summary": "SNSで10代の男女などを装い、複数の未成年に体の画像や映像を送らせた事件です。2020年10月から2022年8月の間に、少なくとも8人の未成年との接触が確認されたと米国司法省が発表しています。",
+      "status": "2025年6月、被告が罪を認めた後、米国で22年の拘禁刑が言い渡されたと司法省が発表。",
+      "sourceIds": [
+        "doj-yakima-20250603"
+      ],
+      "category": "online",
+      "tags": [
+        "同年代へのなりすまし",
+        "SNS",
+        "画像要求"
+      ],
+      "practiceKey": "screen-help",
+      "evidenceNote": "DOJ 2025-06-03 L48〜51。複数のpersona・少なくとも8未成年・2020年10月〜2022年8月。",
+      "ageLabel": "複数の未成年",
+      "dateLabel": "2020〜2022年",
+      "practiceWhy": "プロフィールに同じ年齢や趣味が書かれていても、秘密や体の画像の要求には応じず大人に見せる練習。",
+      "practiceIds": [
+        "screen-help"
+      ],
+      "domainCategories": [
+        "online"
+      ],
+      "categories": [
+        "online"
+      ],
+      "country": "米国",
+      "yearLabel": "2020〜2022年",
+      "recordKind": "criminal-case"
+    },
+    {
+      "id": "us-2023-mailed-gifts",
+      "title": "贈り物を送り、少女に接近して面会を試みた事件",
+      "year": 2023,
+      "region": "米国バージニア州・ミネソタ州",
+      "summary": "SNSで13〜14歳の少女に接触し、贈り物を送るなどして体の画像や映像を送らせた事件です。男は2024年2月に少女に会おうとしましたが、家族と警察の介入により面会は実現しなかったと公表されています。",
+      "status": "2025年1月、被告が罪を認めた後、米国で16年の拘禁刑が言い渡されたと司法省が発表。",
+      "sourceIds": [
+        "doj-choi-20250110"
+      ],
+      "category": "online",
+      "tags": [
+        "贈り物",
+        "個人情報",
+        "面会"
+      ],
+      "practiceKey": "secret-message",
+      "evidenceNote": "DOJ 2025-01-10 L49〜54。2023年11月〜2024年2月、13〜14歳、郵送等の贈り物、家族・法執行の介入。",
+      "ageLabel": "13〜14歳",
+      "dateLabel": "2023〜2024年",
+      "practiceWhy": "贈り物を受け取った後も、会う約束を守らなければならないわけではない。誘いや住所の要求を大人に伝え、面会を一緒に止める練習。",
+      "practiceIds": [
+        "secret-message",
+        "meet-online",
+        "screen-help"
+      ],
+      "domainCategories": [
+        "online"
+      ],
+      "categories": [
+        "online"
+      ],
+      "country": "米国",
+      "yearLabel": "2023〜2024年",
+      "recordKind": "criminal-case"
+    },
+    {
+      "id": "us-2008-foster-identity",
+      "title": "支援機関の元職員が子どもの個人情報を不正利用した事件",
+      "year": 2008,
+      "yearLabel": "2008年ごろ〜／2017年判決",
+      "region": "米国・ペンシルベニア州",
+      "country": "米国",
+      "summary": "支援機関の元職員が、業務で知った里親養育中の子どもの個人情報を売り、不正な税申告に利用させていました。米司法省によると、2017年に30か月の拘禁刑が言い渡されました。",
+      "status": "米司法省の2017年11月1日発表に基づく量刑判決の記録。米国の制度に関する事件で、日本の制度とは異なります。",
+      "sourceIds": [
+        "doj-foster-identity-2017"
+      ],
+      "category": "information",
+      "tags": [
+        "個人情報",
+        "支援する立場",
+        "なりすまし",
+        "情報管理"
+      ],
+      "practiceKey": "tell-another",
+      "practiceKeys": [
+        "tell-another"
+      ],
+      "contextNote": "情報を預かる大人や組織の管理責任に関する事件です。子どもの投稿チェックで防げる事件とは扱わず、身近な組織の外にも相談先を持つ練習に結びつけています。",
+      "evidenceNote": "米司法省発表の元職員の立場、里親児童の情報、2008年ごろの行為開始、2017年判決を確認。",
+      "practiceIds": [
+        "tell-another"
+      ],
+      "domainCategories": [
+        "information"
+      ],
+      "categories": [
+        "information",
+        "support"
+      ],
+      "practiceLinkNote": "情報を預かる大人や組織の管理責任に関する事件です。子どもの投稿チェックで防げる事件とは扱わず、身近な組織の外にも相談先を持つ練習に結びつけています。",
+      "recordKind": "criminal-case"
+    },
+    {
+      "id": "us-2023-game-retaliation",
+      "title": "ゲームで知り合った未成年に虚偽通報を繰り返した事件",
+      "year": 2023,
+      "region": "米国・ペンシルベニア州など",
+      "country": "米国",
+      "summary": "ゲームで知り合った当時16歳の子どもに対し、関係が終わった後、相手が虚偽の通報を繰り返しました。未成年の画像を拡散した行為なども含め、2025年に78か月の拘禁刑が言い渡されました。",
+      "status": "米司法省の2025年5月21日発表に基づく量刑判決の記録。日本の捜査・裁判の事例ではありません。",
+      "sourceIds": [
+        "doj-game-retaliation-2025"
+      ],
+      "category": "online",
+      "tags": [
+        "ゲーム",
+        "なりすまし",
+        "虚偽通報",
+        "報復",
+        "画像拡散"
+      ],
+      "practiceKey": "stop-threatening",
+      "practiceKeys": [
+        "stop-threatening",
+        "screen-help"
+      ],
+      "contextNote": "被害者に関係を続ける義務はありません。相手への対応を子どもだけで担わず、大人と警察に相談するための練習につなげます。",
+      "evidenceNote": "米司法省発表で被害者16歳、Roblox、2023年の反復虚偽通報、2025年5月20日判決を確認。",
+      "practiceIds": [
+        "stop-threatening",
+        "screen-help"
+      ],
+      "domainCategories": [
+        "online"
+      ],
+      "categories": [
+        "online"
+      ],
+      "yearLabel": "2023年",
+      "practiceLinkNote": "オンラインでの脅しや嫌がらせを一人で抱えず、画面などを使って大人・警察に伝える練習です。住所などの取得経路はこの資料から断定せず、写真の公開設定と直接結びつけません。",
+      "recordKind": "criminal-case"
+    }
+  ],
+  "referenceCases": [
+    {
+      "id": "japan-undated-job-threat-rescue",
+      "title": "身分証を送った後に脅され、警察に保護された事例",
+      "year": null,
+      "region": "日本（地域非公表）",
+      "summary": "犯罪実行役の募集に応募し、身分証の画像を送った少年が、参加を断ると繰り返し脅された事例です。母親の相談を受けた警察が、家を離れていた本人を見つけ、保護したと記録されています。",
+      "status": "警察庁が2023年7月に公表した、都道府県警察への調査に基づく実事例です。発生年、本人の年齢、地域、加害者の裁判結果は非公表です。",
+      "sourceIds": [
+        "npa-yamibaito-202307"
+      ],
+      "category": "teens",
+      "tags": [
+        "闇バイト",
+        "身分証",
+        "脅迫",
+        "保護"
+      ],
+      "practiceKey": "recruitment-check",
+      "evidenceNote": "資料冒頭p2は都道府県警への調査結果に基づく資料と説明。本文p5（PDF9ページ）CASE3に個別の経緯。実年を2023と置換しない。",
+      "ageLabel": "少年（年齢非公表）",
+      "dateLabel": "発生年非公表・2023年公表",
+      "practiceWhy": "応募・個人情報送信後も相談できることを、保護者が一緒に確認する。自分だけで犯罪グループに断りの連絡をさせない。",
+      "practiceIds": [
+        "recruitment-check"
+      ],
+      "domainCategories": [
+        "teens"
+      ],
+      "categories": [
+        "teens"
+      ],
+      "country": "日本",
+      "yearLabel": "発生年非公表・2023年公表",
+      "recordKind": "documented-reference",
+      "exclusionReason": "公的資料に実際の保護事例として掲載されていますが、本人の年齢が公表されていないため、18歳未満の犯罪被害事例の件数には含めません。"
+    }
+  ],
+  "practices": [
+    {
+      "id": "screen-help",
+      "title": "ことばが でないとき。",
+      "category": "online",
+      "age": "小学生から・安心できる大人と",
+      "ageGroup": "elementary",
+      "scene": "ネットの[知|し]りあいに、からだの[写真|しゃしん]をたのまれた。どうしよう。",
+      "question": "はなしづらいことは、どう[伝|つた]えよう？",
+      "parentQuestion": "[画面|がめん]を[見|み]せてくれたら、さいしょに[何|なん]と[言|い]う？",
+      "goal": "[画面|がめん]やメモで、たすけをたのむ。",
+      "steps": [
+        {
+          "title": "どう[伝|つた]える？",
+          "body": "いま、やってみられそうな[方法|ほうほう]をえらぼう。",
+          "interaction": "choose",
+          "options": [
+            {
+              "label": "この[画面|がめん]を[見|み]せる",
+              "response": "ことばがなくても、こまっていると[伝|つた]えられるよ。"
+            },
+            {
+              "label": "メモをわたす",
+              "response": "「こまっている。きいて」と[書|か]いてもいいよ。"
+            }
+          ],
+          "confirmLabel": "えらんだことを はなした"
+        },
+        {
+          "title": "いっしょに ためそう",
+          "body": "この[画面|がめん]を[大人|おとな]にむけるか、メモをわたしてみよう。",
+          "interaction": "point",
+          "confirmLabel": "[見|み]せる・わたすを ためした"
+        },
+        {
+          "title": "おとなの ばん",
+          "body": "[大人|おとな]は「はなしてくれて、ありがとう」とこたえてみよう。",
+          "interaction": "say",
+          "confirmLabel": "おとなの ことばを きいた"
+        }
+      ],
+      "childPromise": "おくったあとでも、[助|たす]けをたのむ。",
+      "adultPromise": "せめずにきき、[相談|そうだん]につなぐ。",
+      "followup": "いつもの[大人|おとな]がいないときは、だれに[見|み]せよう？",
+      "parentTip": "実際の被害画像は練習に使いません。子どもが打ち明けたら詳しいことを繰り返し質問せず、警察等へ相談します。保存・削除や証拠の扱いは相談先の指示を受け、画像を周囲に転送しません。",
+      "sourceIds": [
+        "practice-npa-photo",
+        "practice-npa-sns"
+      ]
+    },
+    {
+      "id": "secret-message",
+      "title": "その ひみつ、はなせるよ。",
+      "category": "online",
+      "age": "小学生から・安心できる大人と",
+      "ageGroup": "elementary",
+      "scene": "プレゼントをくれた[人|ひと]に「ふたりのひみつ」と[言|い]われた。ちょっとこまった。",
+      "question": "ひみつにするのが つらいとき、どうしよう？",
+      "parentQuestion": "もらったものより、こまっている[気持|きも]ちを[聞|き]ける？",
+      "goal": "ひみつのやくそくより、じぶんの[安心|あんしん]をたいせつにする。",
+      "steps": [
+        {
+          "title": "はなせる [人|ひと]は？",
+          "body": "その[相手|あいて]とはべつの、たよれる[人|ひと]をえらぼう。",
+          "interaction": "choose",
+          "options": [
+            {
+              "label": "[家|いえ]の[大人|おとな]",
+              "response": "こまっている[気持|きも]ちからはなしていいよ。"
+            },
+            {
+              "label": "[学校|がっこう]の[大人|おとな]",
+              "response": "[家|いえ]でははなしにくいときも、[相談|そうだん]できるよ。"
+            }
+          ],
+          "confirmLabel": "えらんだことを はなした"
+        },
+        {
+          "title": "はじめの ひとこと",
+          "body": "「ひみつにして、と[言|い]われてこまっている」とためしてみよう。",
+          "interaction": "say",
+          "confirmLabel": "ひとことを ためした"
+        },
+        {
+          "title": "おとなと たしかめる",
+          "body": "ひみつでも、いやなことははなしていいと[大人|おとな]から[伝|つた]えよう。",
+          "interaction": "check",
+          "confirmLabel": "はなしていいと たしかめた"
+        }
+      ],
+      "childPromise": "ひみつでも、こまったらはなす。",
+      "adultPromise": "プレゼントをもらっていても、せめずにきく。",
+      "followup": "「やくそくしたよね」と[言|い]われたら、だれに[相談|そうだん]しよう？",
+      "parentTip": "贈り物や親切への恩を理由に、子どもが嫌な依頼を受け入れる必要はありません。「なぜ受け取ったの」と責めず、相手との接触や連絡を大人側で見直します。",
+      "sourceIds": [
+        "practice-npa-photo",
+        "practice-mext-life"
+      ]
+    },
+    {
+      "id": "meet-online",
+      "title": "あう[前|まえ]に、いっしょに。",
+      "category": "online",
+      "age": "小学生から・安心できる大人と",
+      "ageGroup": "elementary",
+      "scene": "ゲームでなかよくなった[人|ひと]から「あおうよ」。[家|いえ]の[人|ひと]には、まだはなしていない。",
+      "question": "ネットの[相手|あいて]にさそわれたら、だれと[考|かんが]える？",
+      "parentQuestion": "[子|こ]どもが[会|あ]いたいと[話|はな]したら、どう[聞|き]く？",
+      "goal": "[会|あ]うやくそくをする[前|まえ]に、[相談|そうだん]する。",
+      "steps": [
+        {
+          "title": "いま できること",
+          "body": "[返事|へんじ]をいそがず、いっしょに[考|かんが]える[方法|ほうほう]をえらぼう。",
+          "interaction": "choose",
+          "options": [
+            {
+              "label": "さそいを[大人|おとな]に[見|み]せる",
+              "response": "[相手|あいて]のいう[年|とし]や[名前|なまえ]は、[本当|ほんとう]とはかぎらないよ。"
+            },
+            {
+              "label": "[返事|へんじ]をやすむ",
+              "response": "すぐに[返事|へんじ]をしなくても、だいじょうぶ。"
+            }
+          ],
+          "confirmLabel": "えらんだことを はなした"
+        },
+        {
+          "title": "はじめの ひとこと",
+          "body": "「ネットの[人|ひと]に、あおうと[言|い]われた」とはなしてみよう。",
+          "interaction": "say",
+          "confirmLabel": "さそいを はなすれんしゅうをした"
+        },
+        {
+          "title": "おとなの じゅんび",
+          "body": "[会|あ]うやくそくの[前|まえ]に[相談|そうだん]する[人|ひと]を、ふたりできめよう。",
+          "interaction": "check",
+          "confirmLabel": "やくそくの[前|まえ]に[話|はな]す[人|ひと]をきめた"
+        }
+      ],
+      "childPromise": "ひとりで[会|あ]うやくそくをしない。",
+      "adultPromise": "さそいを[見|み]せやすい[聞|き]き[方|かた]をする。",
+      "followup": "「[友だち|ともだち]もくるよ」と[言|い]われたら、だれとたしかめる？",
+      "parentTip": "「保護者同伴なら絶対安全」とは扱いません。相手の名乗りや年齢を信用しきらず、子どもだけで会わせない運用と、ゲーム内の連絡・公開設定を確認します。",
+      "sourceIds": [
+        "practice-npa-sns",
+        "practice-nagano-home"
+      ]
+    },
+    {
+      "id": "stop-threatening",
+      "title": "おどされても、ひとりにしない。",
+      "category": "online",
+      "age": "小学生から・安心できる大人と",
+      "ageGroup": "elementary",
+      "scene": "メッセージで「[言|い]うことをきかないと、ばらす」。どうしたらいいかわからない。",
+      "question": "おどされているとき、だれの[力|ちから]をかりよう？",
+      "parentQuestion": "おどしを[見|み]せられたら、まず[何|なに]をする？",
+      "goal": "あたらしい[要求|ようきゅう]にこたえず、[助|たす]けをたのむ。",
+      "steps": [
+        {
+          "title": "ひとりで こたえない",
+          "body": "いま[助|たす]けをよぶ[方法|ほうほう]をえらぼう。",
+          "interaction": "choose",
+          "options": [
+            {
+              "label": "そばの[大人|おとな]に[見|み]せる",
+              "response": "おどしへの[返事|へんじ]も、[大人|おとな]と[相談|そうだん]しよう。"
+            },
+            {
+              "label": "[相談|そうだん]の[窓口|まどぐち]につながる",
+              "response": "[家|いえ]でははなしにくいときも、[助|たす]けをたのめるよ。"
+            }
+          ],
+          "confirmLabel": "えらんだことを はなした"
+        },
+        {
+          "title": "ことばを ためそう",
+          "body": "「おどされている。いっしょに[考|かんが]えて」と[言|い]ってみよう。",
+          "interaction": "say",
+          "confirmLabel": "たすけを たのむことばをためした"
+        },
+        {
+          "title": "[相談先|そうだんさき]を たしかめよう",
+          "body": "[相談先|そうだんさき]の[案内|あんない]をえらび、[何|なに]を[話|はな]せるかたしかめよう。",
+          "interaction": "choose",
+          "confirmLabel": "[相談先|そうだんさき]とつながり[方|かた]をたしかめた",
+          "options": [
+            {
+              "label": "[警察|けいさつ]に[相談|そうだん]する #9110",
+              "response": "すぐの[出動|しゅつどう]を[必要|ひつよう]としない[警察|けいさつ]への[相談|そうだん]の[番号|ばんごう]。おどしや[仕事|しごと]のさそいなど、こまっていることを[話|はな]せるよ。"
+            },
+            {
+              "label": "[警察|けいさつ]に、すぐきてほしい 110",
+              "response": "[今|いま]すぐ[警察|けいさつ]の[助|たす]けがいるときは110[番|ばん]。どこで、[何|なに]があったか、わかることから[伝|つた]えよう。"
+            }
+          ],
+          "instruction": "この[練習|れんしゅう]では、ほんとうに[電話|でんわ]をかけないよ。"
+        }
+      ],
+      "childPromise": "おくったあとでも、おどされたら[助|たす]けをたのむ。",
+      "adultPromise": "[画像|がぞう]やお[金|かね]をさらにおくらず、[相談|そうだん]する。",
+      "followup": "はじめの[相談|そうだん]で[助|たす]けがえられなければ、つぎはだれ？",
+      "parentTip": "要求に応じ続けることを解決策にせず、警察等へ相談します。子どもに相手との交渉や証拠集めを任せません。すでに応じていても子どもを責めません。 #9110の相談受付時間は地域で異なります。今すぐ警察官に来てほしい場合は110番です。",
+      "sourceIds": [
+        "practice-npa-photo",
+        "practice-npa-youth",
+        "practice-npa-9110",
+        "practice-keishicho-110"
+      ]
+    },
+    {
+      "id": "profile-check",
+      "title": "[写真|しゃしん]に、なにがうつる？",
+      "category": "information",
+      "age": "小学生から・安心できる大人と",
+      "ageGroup": "elementary",
+      "scene": "あそんだ[写真|しゃしん]をネットにのせたい。[名前|なまえ]のついたものもうつっていた。",
+      "question": "のせる[前|まえ]に、どこをいっしょに[見|み]よう？",
+      "parentQuestion": "[子|こ]どもの[写真|しゃしん]を、おとなもたしかめている？",
+      "goal": "[名前|なまえ]・[学校|がっこう]・[場所|ばしょ]を、[投稿|とうこう]の[前|まえ]にたしかめる。",
+      "steps": [
+        {
+          "title": "なにを たしかめる？",
+          "body": "[写真|しゃしん]をのせる[前|まえ]に、[気|き]になるところをえらぼう。",
+          "interaction": "choose",
+          "options": [
+            {
+              "label": "[名前|なまえ]や[学校|がっこう]",
+              "response": "[名札|なふだ]や[制服|せいふく]にも、てがかりがあるよ。"
+            },
+            {
+              "label": "いまいる[場所|ばしょ]",
+              "response": "[看板|かんばん]や[背景|はいけい]から、[場所|ばしょ]がわかることもあるよ。"
+            }
+          ],
+          "confirmLabel": "えらんだことを はなした"
+        },
+        {
+          "title": "みのまわりを [見|み]よう",
+          "body": "[家|いえ]の[中|なか]で、[写真|しゃしん]にうつしたくない[名前|なまえ]のものを[指|ゆび]でさそう。",
+          "interaction": "point",
+          "confirmLabel": "うつしたくないものを みつけた"
+        },
+        {
+          "title": "おとなも たしかめる",
+          "body": "[写真|しゃしん]をのせる[前|まえ]に、だれとたしかめるかきめよう。",
+          "interaction": "check",
+          "confirmLabel": "のせる[前|まえ]にたしかめる[人|ひと]をきめた"
+        }
+      ],
+      "childPromise": "[写真|しゃしん]は、のせる[前|まえ]にたしかめる。",
+      "adultPromise": "[子|こ]どもの[写真|しゃしん]や[予定|よてい]も、[公開|こうかい]する[前|まえ]に[考|かんが]える。",
+      "followup": "[友だち|ともだち]がうつっていたら、だれにたしかめよう？",
+      "parentTip": "練習のために写真を撮影・アップロードする必要はありません。位置情報の設定と公開範囲を保護者が確認し、名前・学校・自宅・現在地などをむやみに公開しない運用にします。",
+      "sourceIds": [
+        "practice-nagano-home",
+        "practice-npa-sns"
+      ]
+    },
+    {
+      "id": "account-code",
+      "title": "ひみつの[番号|ばんごう]は、わたさない。",
+      "category": "information",
+      "age": "小学生から・安心できる大人と",
+      "ageGroup": "elementary",
+      "scene": "ゲームの[相手|あいて]から「ログインの[番号|ばんごう]をおしえて」。ほんとうにおしえていいのかな。",
+      "question": "パスワードや[番号|ばんごう]をきかれたら、どうしよう？",
+      "parentQuestion": "[番号|ばんごう]を[入|い]れたあとでも、すぐ[相談|そうだん]できる？",
+      "goal": "[番号|ばんごう]をわたす[前|まえ]にとまり、[本物|ほんもの]の[入口|いりぐち]でたしかめる。",
+      "steps": [
+        {
+          "title": "たしかめる [入口|いりぐち]は？",
+          "body": "メッセージのリンクを[押|お]す[前|まえ]に、[方法|ほうほう]をえらぼう。",
+          "interaction": "choose",
+          "options": [
+            {
+              "label": "いつもの[公式|こうしき]アプリ",
+              "response": "もともと[使|つか]っているアプリから、[大人|おとな]とたしかめよう。"
+            },
+            {
+              "label": "[大人|おとな]に[画面|がめん]を[見|み]せる",
+              "response": "ほんものらしく[見|み]えても、いっしょにたしかめていいよ。"
+            }
+          ],
+          "confirmLabel": "えらんだことを はなした"
+        },
+        {
+          "title": "ことばを ためそう",
+          "body": "「[番号|ばんごう]をきかれた。これを[見|み]て」とはなしてみよう。",
+          "interaction": "say",
+          "confirmLabel": "[番号|ばんごう]をわたす[前|まえ]のことばをためした"
+        },
+        {
+          "title": "おとなの じゅんび",
+          "body": "[大人|おとな]と、いつもの[公式|こうしき]アプリの[入口|いりぐち]をみつけよう。",
+          "interaction": "point",
+          "confirmLabel": "いつもの[入口|いりぐち]をみつけた"
+        }
+      ],
+      "childPromise": "パスワードや[番号|ばんごう]を、ネットの[相手|あいて]にわたさない。",
+      "adultPromise": "[本物|ほんもの]の[入口|いりぐち]と、[入|い]れたあとの[相談先|そうだんさき]をたしかめる。",
+      "followup": "[友だち|ともだち]の[名前|なまえ]でも、[番号|ばんごう]をきかれたらどうしよう？",
+      "parentTip": "本当のパスワードや認証コードを子どもに発言させたり、このサイトに入力させたりしません。入力済みの場合は公式サービスからパスワード変更等を行い、不正利用があれば事業者と警察へ相談します。",
+      "sourceIds": [
+        "practice-npa-phishing",
+        "practice-caa-game"
+      ]
+    },
+    {
+      "id": "paid-game",
+      "title": "[買|か]うボタン、その[前|まえ]に。",
+      "category": "money",
+      "age": "小学生から・安心できる大人と",
+      "ageGroup": "elementary",
+      "scene": "ゲームでほしいアイテムがでてきた。[押|お]すとお[金|かね]がかかるみたい。",
+      "question": "ゲームのお[金|かね]を、どういっしょにたしかめる？",
+      "parentQuestion": "[子|こ]どもだけで[買|か]えないしくみを[用意|ようい]している？",
+      "goal": "[買|か]う[前|まえ]の[相談|そうだん]と、おとなの[承認|しょうにん]をたしかめる。",
+      "steps": [
+        {
+          "title": "[買|か]う[前|まえ]に できること",
+          "body": "いま、いっしょにためせそうな[方法|ほうほう]をえらぼう。",
+          "interaction": "choose",
+          "options": [
+            {
+              "label": "ねだんを[大人|おとな]と[見|み]る",
+              "response": "お[金|かね]がかかる[画面|がめん]を、いっしょにたしかめよう。"
+            },
+            {
+              "label": "きょうは[買|か]わずにまつ",
+              "response": "ほしい[気持|きも]ちをはなしながら、あとで[考|かんが]えていいよ。"
+            }
+          ],
+          "confirmLabel": "えらんだことを はなした"
+        },
+        {
+          "title": "たのみ[方|かた]を ためそう",
+          "body": "「これがほしい。いくらかいっしょに[見|み]て」とはなしてみよう。",
+          "interaction": "say",
+          "confirmLabel": "[買|か]う[前|まえ]の[相談|そうだん]をためした"
+        },
+        {
+          "title": "おとなの じゅんび",
+          "body": "[大人|おとな]が、[買|か]うときに[承認|しょうにん]がいる[設定|せってい]をたしかめよう。",
+          "interaction": "check",
+          "confirmLabel": "おとなが[購入|こうにゅう]の[設定|せってい]をたしかめた"
+        }
+      ],
+      "childPromise": "[買|か]う[前|まえ]に、ねだんをいっしょにみる。",
+      "adultPromise": "[子|こ]どものアカウントと[支払|しはら]いの[設定|せってい]をととのえる。",
+      "followup": "もう[買|か]ってしまったときも、どうやってはなそう？",
+      "parentTip": "無断課金はすべてが犯罪というわけではありません。消費者トラブルの予防教材です。保護者のアカウントをそのまま使わせず、子ども用アカウントと購入承認・キャリア決済の設定を確認します。返金の可否は契約等で異なるため消費生活センター等へ相談します。",
+      "sourceIds": [
+        "practice-kokusen-game",
+        "practice-caa-game"
+      ],
+      "contentType": "consumer-trouble"
+    },
+    {
+      "id": "scam-shopping",
+      "title": "「いま[払|はら]って」に、ひとやすみ。",
+      "category": "money",
+      "age": "小学校高学年から・安心できる大人と",
+      "ageGroup": "elementary",
+      "scene": "SNSで、ほしかったチケットをゆずる[人|ひと]をみつけた。「すぐにお[金|かね]をおくって」と[言|い]われた。",
+      "question": "いそがされたとき、お[金|かね]をおくる[前|まえ]にどうする？",
+      "parentQuestion": "ほしい[気持|きも]ちを[聞|き]きながら、[買|か]う[場所|ばしょ]をたしかめられる？",
+      "goal": "[送金|そうきん]をいそがず、[正規|せいき]の[販売先|はんばいさき]をたしかめる。",
+      "steps": [
+        {
+          "title": "いっしょに たしかめる",
+          "body": "お[金|かね]をおくる[前|まえ]に、できることをえらぼう。",
+          "interaction": "choose",
+          "options": [
+            {
+              "label": "[公式|こうしき]の[販売先|はんばいさき]をさがす",
+              "response": "[主催者|しゅさいしゃ]が[案内|あんない]する[販売先|はんばいさき]からたしかめよう。"
+            },
+            {
+              "label": "[大人|おとな]にやりとりを[見|み]せる",
+              "response": "[身分証|みぶんしょう]の[写真|しゃしん]がきても、それだけで[信用|しんよう]しないでいいよ。"
+            }
+          ],
+          "confirmLabel": "えらんだことを はなした"
+        },
+        {
+          "title": "ひとこと ためそう",
+          "body": "「[買|か]いたいけれど、いっしょにたしかめたい」とはなしてみよう。",
+          "interaction": "say",
+          "confirmLabel": "[払|はら]う[前|まえ]のことばをためした"
+        },
+        {
+          "title": "おとなの じゅんび",
+          "body": "[買|か]う[前|まえ]に[相談|そうだん]する[人|ひと]と、[公式|こうしき]の[入口|いりぐち]をきめよう。",
+          "interaction": "check",
+          "confirmLabel": "[相談|そうだん]する[人|ひと]と[入口|いりぐち]をきめた"
+        }
+      ],
+      "childPromise": "お[金|かね]をおくる[前|まえ]に、いっしょにたしかめる。",
+      "adultPromise": "[支払|しはら]ったあとでも、せめずに[相談|そうだん]する。",
+      "followup": "「あとで[返|かえ]すから、もう[一度|いちど]おくって」と[言|い]われたら？",
+      "parentTip": "公式の販売先からの購入を基本にし、転売ルールを確認します。未着・連絡断絶など詐欺が疑われるときは警察へ相談し、追加送金をしません。消費者相談事例を有罪確定の事件として扱わないでください。",
+      "sourceIds": [
+        "practice-kokusen-ticket",
+        "practice-npa-phishing"
+      ]
+    },
+    {
+      "id": "pickup-check",
+      "title": "おむかえが、ちがう。",
+      "category": "outside",
+      "age": "小学生から・安心できる大人と",
+      "ageGroup": "elementary",
+      "scene": "いつもとちがう[人|ひと]が「おむかえだよ」。[聞|き]いていた[予定|よてい]とちがう。",
+      "question": "いつもとちがうとき、だれとたしかめよう？",
+      "parentQuestion": "[連絡|れんらく]がつかないときの[待|ま]つ[場所|ばしょ]をきめている？",
+      "goal": "[予定|よてい]の[確認|かくにん]ができるまで、[安全|あんぜん]な[場所|ばしょ]で[待|ま]つ。",
+      "steps": [
+        {
+          "title": "だれに たしかめる？",
+          "body": "その[人|ひと]についていく[前|まえ]に、たしかめる[相手|あいて]をえらぼう。",
+          "interaction": "choose",
+          "options": [
+            {
+              "label": "いつもの[連絡先|れんらくさき]の[大人|おとな]",
+              "response": "[相手|あいて]がおしえた[番号|ばんごう]ではなく、いつもの[番号|ばんごう]でたしかめよう。"
+            },
+            {
+              "label": "[学校|がっこう]や[習|なら]いごとの[人|ひと]",
+              "response": "[先生|せんせい]や[受付|うけつけ]の[人|ひと]に、[連絡|れんらく]をたのめるよ。"
+            }
+          ],
+          "confirmLabel": "えらんだことを はなした"
+        },
+        {
+          "title": "ひとこと ためそう",
+          "body": "「[予定|よてい]とちがうから、たしかめたい」と[言|い]ってみよう。",
+          "interaction": "say",
+          "confirmLabel": "たしかめる ことばをためした"
+        },
+        {
+          "title": "[待|ま]つ[場所|ばしょ]を きめよう",
+          "body": "[電話|でんわ]がつながらないとき、だれのいる[場所|ばしょ]で[待|ま]つかきめよう。",
+          "interaction": "check",
+          "confirmLabel": "[連絡|れんらく]がつかないときの[場所|ばしょ]をきめた"
+        }
+      ],
+      "childPromise": "[予定|よてい]とちがったら、たしかめる。",
+      "adultPromise": "[迎|むか]えの[変更|へんこう]を、[子|こ]どもと[施設|しせつ]に[伝|つた]える。",
+      "followup": "[知|し]っている[人|ひと]がおむかえにきたときも、どうたしかめる？",
+      "parentTip": "合言葉だけに頼らず、施設と保護者が既知の連絡先で確認する運用にします。迎えの変更を事前に連絡し、不通時の待機先を施設側とも共有します。",
+      "sourceIds": [
+        "practice-kanagawa-family",
+        "practice-keishicho-ika"
+      ]
+    },
+    {
+      "id": "step-away-car",
+      "title": "[車|くるま]から、はなれよう。",
+      "category": "outside",
+      "age": "小学生から・安心できる大人と",
+      "ageGroup": "elementary",
+      "scene": "[車|くるま]の[中|なか]の[人|ひと]に「こっちへきて」。ちょっとこわい。",
+      "question": "はなしをきくより[先|さき]に、どこへうごける？",
+      "parentQuestion": "[車|くるま]からはなれられる[道|みち]を、いっしょに[見|み]ている？",
+      "goal": "[近|ちか]づかず、[人|ひと]のいる[方|ほう]へ[離|はな]れる[動|うご]きを[考|かんが]える。",
+      "steps": [
+        {
+          "title": "どこへ うごく？",
+          "body": "[車|くるま]に[近|ちか]づかず、[助|たす]けをたのめる[方|ほう]をえらぼう。",
+          "interaction": "choose",
+          "options": [
+            {
+              "label": "[人|ひと]のいるお[店|みせ]",
+              "response": "[店|みせ]の[人|ひと]に「たすけて」と[伝|つた]えよう。"
+            },
+            {
+              "label": "そばのたよれる[大人|おとな]",
+              "response": "[相手|あいて]から[離|はな]れて、[助|たす]けをたのもう。"
+            }
+          ],
+          "confirmLabel": "えらんだことを はなした"
+        },
+        {
+          "title": "[部屋|へや]で [指|ゆび]をさそう",
+          "body": "[安全|あんぜん]な[部屋|へや]で、[助|たす]けをたのみにいく[方向|ほうこう]を[指|ゆび]でさそう。",
+          "interaction": "point",
+          "confirmLabel": "はなれる[方向|ほうこう]を[指|ゆび]でさした"
+        },
+        {
+          "title": "おとなの じゅんび",
+          "body": "いつもの[道|みち]で、[助|たす]けをたのめる[場所|ばしょ]をひとつきめよう。",
+          "interaction": "check",
+          "confirmLabel": "たすけをたのむ[場所|ばしょ]をきめた"
+        }
+      ],
+      "childPromise": "[車|くるま]に[近|ちか]づかず、[助|たす]けをたのむ。",
+      "adultPromise": "[子|こ]どもと[道|みち]を[歩|ある]き、たよれる[場所|ばしょ]をたしかめる。",
+      "followup": "「[道|みち]をおしえて」とたのまれたときは、どうしよう？",
+      "parentTip": "練習に車や道路を使いません。逃げる動作を競わせず、交通に注意しながら人のいる場所へ離れる方針を確認します。助けを求める場所は営業・在宅の状況も確認してください。",
+      "sourceIds": [
+        "practice-npa-places",
+        "practice-keishicho-ika"
+      ]
+    },
+    {
+      "id": "safe-place",
+      "title": "たすけて、といえる[場所|ばしょ]。",
+      "category": "outside",
+      "age": "小学生から・安心できる大人と",
+      "ageGroup": "elementary",
+      "scene": "[帰|かえ]り[道|みち]、うしろの[人|ひと]がついてくる[気|き]がする。[家|いえ]はもうすぐだけど、こわい。",
+      "question": "こわいとき、[家|いえ]のほかにたよれる[場所|ばしょ]は？",
+      "parentQuestion": "いつもの[道|みち]で、[人|ひと]のいる[場所|ばしょ]をいくつ[知|し]っている？",
+      "goal": "[助|たす]けをたのめる[場所|ばしょ]を、ふたつ[思|おも]いうかべる。",
+      "steps": [
+        {
+          "title": "たよれる[場所|ばしょ]を えらぼう",
+          "body": "いま[人|ひと]がいて、[助|たす]けをたのめる[場所|ばしょ]を[考|かんが]えよう。",
+          "interaction": "choose",
+          "options": [
+            {
+              "label": "あいているお[店|みせ]",
+              "response": "[店|みせ]の[人|ひと]に、こまっていることをはなそう。"
+            },
+            {
+              "label": "[子|こ]ども110[番|ばん]の[家|いえ]",
+              "response": "[地域|ちいき]のマークと[場所|ばしょ]を、[大人|おとな]とたしかめよう。"
+            }
+          ],
+          "confirmLabel": "ひとつめの[場所|ばしょ]をきめた",
+          "instruction": "いつもの[道|みち]にある[場所|ばしょ]を、ひとつ[口|くち]で[言|い]ってみよう。"
+        },
+        {
+          "title": "お[願|ねが]いを ためそう",
+          "body": "「ついてくる[人|ひと]がいてこわい。たすけて」と[言|い]ってみよう。",
+          "interaction": "say",
+          "confirmLabel": "お[店|みせ]でのことばをためした"
+        },
+        {
+          "title": "ふたつめを きめよう",
+          "body": "ひとつめが[閉|し]まっていたら、つぎにたよる[場所|ばしょ]をきめよう。",
+          "interaction": "check",
+          "confirmLabel": "ふたつめの[場所|ばしょ]をきめた"
+        }
+      ],
+      "childPromise": "こわいときは、[人|ひと]のいる[場所|ばしょ]で[助|たす]けをたのむ。",
+      "adultPromise": "[帰|かえ]り[道|みち]の[場所|ばしょ]と[開|あ]いている[時間|じかん]をたしかめる。",
+      "followup": "いつものお[店|みせ]が[閉|し]まっていたら、どうする？",
+      "parentTip": "危険を感じたら自宅へそのまま入ることに固執せず、店や子ども110番の家などに助けを求めます。正確な住所や通学路をこのサイトに入力・公開させません。",
+      "sourceIds": [
+        "practice-keishicho-ika",
+        "practice-kanagawa-110house",
+        "practice-npa-places"
+      ]
+    },
+    {
+      "id": "help-voice",
+      "title": "[声|こえ]とブザーを、ためそう。",
+      "category": "outside",
+      "age": "小学生から・安心できる大人と",
+      "ageGroup": "elementary",
+      "scene": "こわくて、ことばがでないかもしれない。そんなとき、[音|おと]でしらせられるかな。",
+      "question": "[声|こえ]がでないときも、たすけをよべる[方法|ほうほう]は？",
+      "parentQuestion": "ブザーの[場所|ばしょ]と[電池|でんち]を、さいきんたしかめた？",
+      "goal": "[声|こえ]・[音|おと]・[画面|がめん]など、じぶんに[使|つか]える[方法|ほうほう]をためす。",
+      "steps": [
+        {
+          "title": "ためす[方法|ほうほう]を えらぼう",
+          "body": "いま、むりなくためせる[方法|ほうほう]はどれ？",
+          "interaction": "choose",
+          "options": [
+            {
+              "label": "「たすけて」と[言|い]う",
+              "response": "いまは[小|ちい]さな[声|こえ]でも、ことばを[選|えら]ぶだけでもいいよ。"
+            },
+            {
+              "label": "ブザーに[手|て]をのばす",
+              "response": "[鳴|な]らすところに、[手|て]がとどくかたしかめよう。"
+            }
+          ],
+          "confirmLabel": "えらんだことを はなした"
+        },
+        {
+          "title": "ひとつ ためそう",
+          "body": "[声|こえ]にするか、ブザーの[鳴|な]らすところに[手|て]をのばそう。",
+          "interaction": "point",
+          "confirmLabel": "じぶんに[合|あ]う[方法|ほうほう]をためした"
+        },
+        {
+          "title": "おとなの じゅんび",
+          "body": "ブザーがあれば、[大人|おとな]が[電池|でんち]と[鳴|な]らし[方|かた]をたしかめよう。",
+          "interaction": "check",
+          "confirmLabel": "おとなと[使|つか]い[方|かた]をたしかめた"
+        }
+      ],
+      "childPromise": "[声|こえ]がでなくても、[助|たす]けをたのんでいい。",
+      "adultPromise": "[子|こ]どもが[使|つか]えるしらせ[方|かた]を[用意|ようい]する。",
+      "followup": "ブザーを[持|も]っていない[日|ひ]は、どの[方法|ほうほう]を[使|つか]う？",
+      "parentTip": "突然大声を出させたり、驚かせたりしません。ブザーを鳴らす場合は周囲に伝え、耳元を避けて大人が確認します。発声・動作の難しい子には本人に合う伝達方法を一緒に用意します。",
+      "sourceIds": [
+        "practice-keishicho-ika",
+        "practice-npa-chikan"
+      ]
+    },
+    {
+      "id": "before-home",
+      "title": "かぎを[開|あ]ける、その[前|まえ]。",
+      "category": "outside",
+      "age": "小学生から・安心できる大人と",
+      "ageGroup": "elementary",
+      "scene": "[家|いえ]の[前|まえ]まできたけれど、うしろの[人|ひと]が[気|き]になる。",
+      "question": "すぐにかぎを[開|あ]けるより、たすけをたのめる[場所|ばしょ]は？",
+      "parentQuestion": "[帰宅|きたく]の[連絡|れんらく]と、こわいときの[行|い]き[先|さき]をきめている？",
+      "goal": "[家|いえ]に[入|はい]る[前|まえ]の[確認|かくにん]と、たすけをたのむ[先|さき]をきめる。",
+      "steps": [
+        {
+          "title": "こわいときの [行|い]き[先|さき]",
+          "body": "[家|いえ]の[中|なか]に[急|いそ]がず、たよれる[先|さき]をえらぼう。",
+          "interaction": "choose",
+          "options": [
+            {
+              "label": "[人|ひと]のいるお[店|みせ]",
+              "response": "[店|みせ]の[人|ひと]にたすけをたのめるよ。"
+            },
+            {
+              "label": "たよれる[大人|おとな]に[連絡|れんらく]",
+              "response": "ひとりで[判断|はんだん]せず、[助|たす]けをたのもう。"
+            }
+          ],
+          "confirmLabel": "えらんだことを はなした"
+        },
+        {
+          "title": "あける[前|まえ]の [確認|かくにん]",
+          "body": "[部屋|へや]で「まわりをみる、こわければたすけをよぶ」とはなそう。",
+          "interaction": "say",
+          "confirmLabel": "あける[前|まえ]の[確認|かくにん]をはなした"
+        },
+        {
+          "title": "おとなの じゅんび",
+          "body": "[家|いえ]に[入|はい]れないときの[場所|ばしょ]と、[連絡|れんらく]の[方法|ほうほう]をきめよう。",
+          "interaction": "check",
+          "confirmLabel": "[入|はい]れないときの[行|い]き[先|さき]をきめた"
+        }
+      ],
+      "childPromise": "こわいときは、[入|はい]る[前|まえ]に[助|たす]けをたのむ。",
+      "adultPromise": "[玄関|げんかん]や[共用|きょうよう]の[場所|ばしょ]を[大人|おとな]が[点検|てんけん]する。",
+      "followup": "[連絡|れんらく]がつかないときは、どこへ[行|い]こう？",
+      "parentTip": "玄関で実際に待ち伏せを再現しません。住まい周辺の死角や共用部、見守り・連絡手段は大人が点検し、子どもの注意力だけに責任を負わせません。",
+      "sourceIds": [
+        "practice-kanagawa-child",
+        "practice-npa-places"
+      ]
+    },
+    {
+      "id": "waiting-place",
+      "title": "はぐれたら、だれに？",
+      "category": "outside",
+      "age": "小学生から・安心できる大人と",
+      "ageGroup": "elementary",
+      "scene": "お[店|みせ]で、いっしょにきた[人|ひと]がみつからない。だれにたのもう。",
+      "question": "ひとりでさがし[回|まわ]る[前|まえ]に、たすけをたのめる[人|ひと]は？",
+      "parentQuestion": "はぐれたときの[待|ま]ち[方|かた]を、[出|で]かける[前|まえ]に[伝|つた]えている？",
+      "goal": "[店員|てんいん]や[係|かかり]の[人|ひと]に、はぐれたことを[伝|つた]える。",
+      "steps": [
+        {
+          "title": "たすけを たのむ[人|ひと]",
+          "body": "お[店|みせ]や[施設|しせつ]で、どの[人|ひと]にたのむか[考|かんが]えよう。",
+          "interaction": "choose",
+          "options": [
+            {
+              "label": "レジの[人|ひと]",
+              "response": "そのお[店|みせ]の[人|ひと]に、[家|いえ]の[人|ひと]をよんでもらおう。"
+            },
+            {
+              "label": "[案内所|あんないじょ]の[人|ひと]",
+              "response": "[案内所|あんないじょ]があれば、[係|かかり]の[人|ひと]にたのめるよ。"
+            }
+          ],
+          "confirmLabel": "えらんだことを はなした"
+        },
+        {
+          "title": "ことばを ためそう",
+          "body": "「いっしょにきた[人|ひと]と、はぐれました」と[言|い]ってみよう。",
+          "interaction": "say",
+          "confirmLabel": "はぐれたことを[伝|つた]えるれんしゅうをした"
+        },
+        {
+          "title": "[出|で]かける[前|まえ]の じゅんび",
+          "body": "つぎに[出|で]かける[場所|ばしょ]で、[助|たす]けをたのむ[先|さき]をきめよう。",
+          "interaction": "check",
+          "confirmLabel": "はぐれたときの[相談先|そうだんさき]をきめた"
+        }
+      ],
+      "childPromise": "[店|みせ]や[施設|しせつ]の[人|ひと]に、たすけをたのむ。",
+      "adultPromise": "はぐれたときの[待|ま]ち[方|かた]を、[場所|ばしょ]ごとに[伝|つた]える。",
+      "followup": "スマホを[持|も]っていなかったら、どの[人|ひと]にたのむ？",
+      "parentTip": "迷子そのものを犯罪として扱いません。誘い出しを防ぐための補助練習です。施設の案内に従う助け方を決め、子どもをわざと置き去りにする練習は行いません。",
+      "sourceIds": [
+        "practice-keishicho-ika",
+        "practice-kanagawa-110house"
+      ],
+      "contentType": "supporting-skill"
+    },
+    {
+      "id": "door-closed",
+      "title": "ドアは、[閉|し]めたまま。",
+      "category": "home",
+      "age": "小学生から・安心できる大人と",
+      "ageGroup": "elementary",
+      "scene": "るすばん[中|ちゅう]に、チャイムがなった。[荷物|にもつ]がきたみたい。",
+      "question": "ドアを[開|あ]けずに、どう[大人|おとな]にしらせよう？",
+      "parentQuestion": "るすばん[中|ちゅう]に[荷物|にもつ]を[受|う]け[取|と]らなくていい[準備|じゅんび]は？",
+      "goal": "ドアを[開|あ]けず、きめた[連絡先|れんらくさき]をたよる。",
+      "steps": [
+        {
+          "title": "ドアを[開|あ]けずに できること",
+          "body": "るすばんのやくそくに[合|あ]う[方法|ほうほう]をえらぼう。",
+          "interaction": "choose",
+          "options": [
+            {
+              "label": "[家|いえ]の[大人|おとな]に[連絡|れんらく]する",
+              "response": "[相手|あいて]に[家|いえ]のようすを[話|はな]さず、[大人|おとな]にしらせよう。"
+            },
+            {
+              "label": "[応答|おうとう]せず、あとでしらせる",
+              "response": "[出|で]ないやくそくなら、そのまま[大人|おとな]にしらせていいよ。"
+            }
+          ],
+          "confirmLabel": "えらんだことを はなした"
+        },
+        {
+          "title": "[部屋|へや]で たしかめよう",
+          "body": "ドアを[開|あ]けずに、[大人|おとな]へ[連絡|れんらく]するものを[指|ゆび]でさそう。",
+          "interaction": "point",
+          "confirmLabel": "[連絡|れんらく]に[使|つか]うものをみつけた"
+        },
+        {
+          "title": "おとなの じゅんび",
+          "body": "[荷物|にもつ]の[受|う]け[取|と]り[方|かた]と、[連絡|れんらく]がつかないときの[先|さき]をきめよう。",
+          "interaction": "check",
+          "confirmLabel": "るすばんの[連絡先|れんらくさき]をたしかめた"
+        }
+      ],
+      "childPromise": "るすばん[中|ちゅう]は、ドアを[開|あ]けない。",
+      "adultPromise": "[子|こ]どもが[応対|おうたい]しなくていいよう、[配達|はいたつ]などを[調整|ちょうせい]する。",
+      "followup": "[知|し]っている[人|ひと]の[名前|なまえ]を[言|い]われたときは、どうする？",
+      "parentTip": "宅配や知人を名乗っても開けない運用を家庭で決めます。いま危険が迫る場合は110番などへ助けを求めます。留守番の可否は年齢だけで決めず、本人と環境を踏まえて大人が判断してください。",
+      "sourceIds": [
+        "practice-nagano-home",
+        "practice-kanagawa-child"
+      ]
+    },
+    {
+      "id": "public-transport",
+      "title": "[電車|でんしゃ]で、たすけをよぶ。",
+      "category": "public",
+      "age": "小学生から・安心できる大人と",
+      "ageGroup": "elementary",
+      "scene": "[電車|でんしゃ]の[中|なか]で、いやなことをされた。[声|こえ]がでない。",
+      "question": "[声|こえ]がでなくても、どう[助|たす]けをたのもう？",
+      "parentQuestion": "[降|お]りた[駅|えき]で、どの[人|ひと]につなげる？",
+      "goal": "[周|まわ]りの[人|ひと]や[駅員|えきいん]に、[助|たす]けをたのむ[方法|ほうほう]を[選|えら]ぶ。",
+      "steps": [
+        {
+          "title": "しらせる [方法|ほうほう]",
+          "body": "いま、むりなくためせる[方法|ほうほう]はどれ？",
+          "interaction": "choose",
+          "options": [
+            {
+              "label": "「たすけて」と[伝|つた]える",
+              "response": "[近|ちか]くの[人|ひと]や[駅員|えきいん]にたのんでいいよ。"
+            },
+            {
+              "label": "メモや[画面|がめん]を[見|み]せる",
+              "response": "[声|こえ]にしにくければ、[文字|もじ]でも[伝|つた]えられるよ。"
+            }
+          ],
+          "confirmLabel": "えらんだことを はなした"
+        },
+        {
+          "title": "みせる ことば",
+          "body": "「こまっています。たすけてください」を[読|よ]むか、[指|ゆび]でさそう。",
+          "interaction": "point",
+          "confirmLabel": "たすけをたのむことばを ためした"
+        },
+        {
+          "title": "おとなの じゅんび",
+          "body": "よく[使|つか]う[駅|えき]で、[駅員|えきいん]や[係|かかり]の[人|ひと]がいる[場所|ばしょ]を[話|はな]そう。",
+          "interaction": "check",
+          "confirmLabel": "[駅|えき]でたよる[場所|ばしょ]をきめた"
+        }
+      ],
+      "childPromise": "いやなことがあったら、[周|まわ]りに[助|たす]けをたのむ。",
+      "adultPromise": "その[場|ば]で[言|い]えなくても、[子|こ]どもの[話|はなし]をきく。",
+      "followup": "[時間|じかん]がたってからでも、だれにはなせる？",
+      "parentTip": "身体を触る再現練習や犯人を捕まえる練習は行いません。安全確保を優先し、周囲・駅員・警察へつなぎます。声を出せなかったことは被害者の責任ではありません。",
+      "sourceIds": [
+        "practice-npa-chikan",
+        "practice-npa-photo"
+      ]
+    },
+    {
+      "id": "privacy-space",
+      "title": "[着|き]がえる[場所|ばしょ]の、いやだな。",
+      "category": "public",
+      "age": "小学生から・安心できる大人と",
+      "ageGroup": "elementary",
+      "scene": "[着|き]がえる[場所|ばしょ]で、のぞかれたような[気|き]がした。はっきりとはわからない。",
+      "question": "はっきりわからなくても、だれにしらせていい？",
+      "parentQuestion": "[確|たし]かな[証拠|しょうこ]がなくても、[話|はなし]を[受|う]けとめられる？",
+      "goal": "じぶんで[調|しら]べず、[離|はな]れて[大人|おとな]にしらせる。",
+      "steps": [
+        {
+          "title": "まず だれに？",
+          "body": "[自分|じぶん]で[探|さが]しにいかず、たよる[相手|あいて]をえらぼう。",
+          "interaction": "choose",
+          "options": [
+            {
+              "label": "[施設|しせつ]の[係|かかり]の[人|ひと]",
+              "response": "[場所|ばしょ]と、[気|き]になったことを[伝|つた]えよう。"
+            },
+            {
+              "label": "いっしょにいる[大人|おとな]",
+              "response": "はっきりわからなくても、はなしていいよ。"
+            }
+          ],
+          "confirmLabel": "えらんだことを はなした"
+        },
+        {
+          "title": "ことばを ためそう",
+          "body": "「のぞかれた[気|き]がする。いっしょにきて」と[言|い]ってみよう。",
+          "interaction": "say",
+          "confirmLabel": "[気|き]づいたことを[伝|つた]えるれんしゅうをした"
+        },
+        {
+          "title": "おとなの ばん",
+          "body": "[大人|おとな]は「おしえてくれて、ありがとう」と[返|かえ]してみよう。",
+          "interaction": "say",
+          "confirmLabel": "おとなの[返事|へんじ]をきいた"
+        }
+      ],
+      "childPromise": "はっきりわからなくても、こまったらはなす。",
+      "adultPromise": "[子|こ]どもに[証拠|しょうこ]さがしをさせず、[安全|あんぜん]を[確保|かくほ]する。",
+      "followup": "あとから[気|き]になったら、だれに[伝|つた]えよう？",
+      "parentTip": "疑わしい物や人物の探索・撮影・追跡を子どもにさせません。大人が施設管理者や警察に相談し、子どもの安全とプライバシーを守ります。",
+      "sourceIds": [
+        "practice-npa-photo",
+        "practice-npa-chikan"
+      ]
+    },
+    {
+      "id": "body-boundaries",
+      "title": "その「いやだな」、だいじ。",
+      "category": "body",
+      "age": "小学生から・安心できる大人と",
+      "ageGroup": "elementary",
+      "scene": "[知|し]っている[大人|おとな]に、いやなことをたのまれた。「[言|い]うことをきいて」と[言|い]われた。",
+      "question": "[知|し]っている[人|ひと]にも、いやと[思|おも]っていい？",
+      "parentQuestion": "[相手|あいて]が[知人|ちじん]でも、[子|こ]どもの[気持|きも]ちを[聞|き]ける？",
+      "goal": "[自分|じぶん]の[気持|きも]ちをたいせつにし、べつの[大人|おとな]をたよる。",
+      "steps": [
+        {
+          "title": "ためすことばを えらぼう",
+          "body": "ここでは[相手役|あいてやく]をつくらず、ことばだけためそう。",
+          "interaction": "choose",
+          "options": [
+            {
+              "label": "「いやです」",
+              "response": "その[場|ば]で[言|い]えなくても、あとからはなしていいよ。"
+            },
+            {
+              "label": "「べつの[人|ひと]にはなしたい」",
+              "response": "[相手|あいて]とはべつの[大人|おとな]に、[相談|そうだん]していいよ。"
+            }
+          ],
+          "confirmLabel": "えらんだことを はなした"
+        },
+        {
+          "title": "[小|ちい]さな[声|こえ]でも いい",
+          "body": "えらんだことばを[言|い]うか、[画面|がめん]を[指|ゆび]でさしてみよう。",
+          "interaction": "say",
+          "confirmLabel": "ことばか[指|ゆび]さしでためした"
+        },
+        {
+          "title": "べつの[人|ひと]も きめよう",
+          "body": "[家|いえ]の[外|そと]で、たよれる[大人|おとな]をひとり[思|おも]いうかべよう。",
+          "interaction": "check",
+          "confirmLabel": "[家|いえ]の[外|そと]でたよる[人|ひと]をきめた"
+        }
+      ],
+      "childPromise": "いやなことは、あとからでもはなしていい。",
+      "adultPromise": "[知|し]っている[相手|あいて]でも、[子|こ]どもの[話|はなし]を[否定|ひてい]しない。",
+      "followup": "ことわれなかったときも、だれにはなせる？",
+      "parentTip": "身体接触や加害場面を再現しません。拒否できることは選択肢の一つで、拒否できなかった子どもに責任はありません。相手が家族・指導者などでも外部の相談先につなぎます。",
+      "sourceIds": [
+        "practice-mext-life",
+        "practice-npa-photo"
+      ]
+    },
+    {
+      "id": "peer-pressure",
+      "title": "「お[金|かね]をもってきて」と[言|い]われた。",
+      "category": "school",
+      "age": "小学生から・安心できる大人と",
+      "ageGroup": "elementary",
+      "scene": "[友だち|ともだち]や[先輩|せんぱい]に、お[金|かね]やものをもってくるよう[言|い]われた。ことわるのがこわい。",
+      "question": "じぶんだけで[何|なん]とかする[前|まえ]に、だれと[考|かんが]える？",
+      "parentQuestion": "[子|こ]どもだけで[相手|あいて]と[話|はな]し[合|あ]わせずに[守|まも]れる？",
+      "goal": "[要求|ようきゅう]をひとりでかかえず、[学校|がっこう]や[相談先|そうだんさき]につなぐ。",
+      "steps": [
+        {
+          "title": "はなせる [相手|あいて]",
+          "body": "[相手|あいて]のなかまではない、たよれる[人|ひと]をえらぼう。",
+          "interaction": "choose",
+          "options": [
+            {
+              "label": "[学校|がっこう]のたよれる[大人|おとな]",
+              "response": "いつ、どこでこまっているか、[話|はな]せることからでいいよ。"
+            },
+            {
+              "label": "[家|いえ]の[大人|おとな]や[相談先|そうだんさき]",
+              "response": "[学校|がっこう]では[言|い]いづらいことも、はなしていいよ。"
+            }
+          ],
+          "confirmLabel": "えらんだことを はなした"
+        },
+        {
+          "title": "ことばを ためそう",
+          "body": "「お[金|かね]をもってきてと[言|い]われて、こわい」と[伝|つた]えてみよう。",
+          "interaction": "say",
+          "confirmLabel": "こわいことを[伝|つた]えるれんしゅうをした"
+        },
+        {
+          "title": "おとなの じゅんび",
+          "body": "[大人|おとな]と、あした[安全|あんぜん]にすごすためにたよる[先|さき]をきめよう。",
+          "interaction": "check",
+          "confirmLabel": "あしたの[相談先|そうだんさき]をきめた"
+        }
+      ],
+      "childPromise": "お[金|かね]をわたしたあとでも、[助|たす]けをたのむ。",
+      "adultPromise": "[子|こ]どもだけで[解決|かいけつ]させず、[安全|あんぜん]を[確保|かくほ]する。",
+      "followup": "はじめの[大人|おとな]に[助|たす]けてもらえなかったら、つぎはだれ？",
+      "parentTip": "学校への相談とともに、脅迫や暴力・恐喝などが疑われる場合は警察等にも相談します。子ども同士の話し合いだけで終わらせず、登下校や次の登校時の安全を大人が具体的に確保してください。",
+      "sourceIds": [
+        "practice-npa-youth",
+        "practice-mext-sos"
+      ]
+    },
+    {
+      "id": "help-friend",
+      "title": "[友だち|ともだち]の「こまった」。",
+      "category": "school",
+      "age": "小学生から・安心できる大人と",
+      "ageGroup": "elementary",
+      "scene": "[友だち|ともだち]が「いやなことをされている」とはなしてくれた。じぶんもどうしたらいいかわからない。",
+      "question": "ひとりで[助|たす]けようとするより、だれにつなげる？",
+      "parentQuestion": "[相談|そうだん]を[聞|き]いた[子|こ]どもも、いっしょに[守|まも]れる？",
+      "goal": "[友だち|ともだち]をせめずに[聞|き]き、[大人|おとな]につなぐ。",
+      "steps": [
+        {
+          "title": "[返|かえ]す ことば",
+          "body": "[友だち|ともだち]に[伝|つた]えたいことばをえらぼう。",
+          "interaction": "choose",
+          "options": [
+            {
+              "label": "「はなしてくれて、ありがとう」",
+              "response": "[友だち|ともだち]の[話|はなし]を、うたがったりせめたりしなくていいよ。"
+            },
+            {
+              "label": "「いっしょに[大人|おとな]にはなそう」",
+              "response": "じぶんだけで[解決|かいけつ]しようとしなくていいよ。"
+            }
+          ],
+          "confirmLabel": "えらんだことを はなした"
+        },
+        {
+          "title": "ことばを ためそう",
+          "body": "えらんだことばを[読|よ]むか、[画面|がめん]を[指|ゆび]でさしてみよう。",
+          "interaction": "say",
+          "confirmLabel": "[友だち|ともだち]へのことばをためした"
+        },
+        {
+          "title": "たよる[先|さき]を きめよう",
+          "body": "[友だち|ともだち]といっしょに[相談|そうだん]できる[大人|おとな]をきめよう。",
+          "interaction": "check",
+          "confirmLabel": "ふたりでたよる[大人|おとな]をきめた"
+        }
+      ],
+      "childPromise": "[友だち|ともだち]のこまった[話|はなし]を、[大人|おとな]につなぐ。",
+      "adultPromise": "[話|はな]した[子|こ]も、[聞|き]いた[子|こ]も[守|まも]る。",
+      "followup": "グループでいやな[画像|がぞう]がきたら、だれにしらせよう？",
+      "parentTip": "子どもに加害者への対決や仲裁を任せません。被害画像やうわさを友人間で転送しないよう伝え、必要な大人への相談を手伝います。相談者の話を本人に不利益な形で広めないでください。",
+      "sourceIds": [
+        "practice-npa-photo",
+        "practice-mext-sos"
+      ]
+    },
+    {
+      "id": "tell-another",
+      "title": "つぎの[人|ひと]に、はなしていい。",
+      "category": "support",
+      "age": "小学生から・ひとりでも確認できます",
+      "ageGroup": "elementary",
+      "scene": "こまったことを[大人|おとな]にはなしたけれど、[聞|き]いてもらえなかった。まだこまっている。",
+      "question": "さいしょの[人|ひと]が[助|たす]けてくれなかったら、つぎは？",
+      "parentQuestion": "[自分|じぶん]だけを[相談先|そうだんさき]にしない[準備|じゅんび]はある？",
+      "goal": "べつの[大人|おとな]と[外|そと]の[相談先|そうだんさき]を[思|おも]いうかべる。",
+      "steps": [
+        {
+          "title": "つぎの [相談先|そうだんさき]",
+          "body": "はなしを[聞|き]いてほしい、べつの[相手|あいて]をえらぼう。",
+          "interaction": "choose",
+          "options": [
+            {
+              "label": "べつの[先生|せんせい]や[保健室|ほけんしつ]の[人|ひと]",
+              "response": "さいしょとちがう[人|ひと]に、[何度|なんど]はなしてもいいよ。"
+            },
+            {
+              "label": "[学校|がっこう]の[外|そと]の[相談先|そうだんさき]",
+              "response": "[電話|でんわ]で[話|はなし]をきいてもらう[方法|ほうほう]もあるよ。"
+            }
+          ],
+          "confirmLabel": "えらんだことを はなした"
+        },
+        {
+          "title": "ことばを ためそう",
+          "body": "「まだこまっている。たすけてほしい」と[言|い]ってみよう。",
+          "interaction": "say",
+          "confirmLabel": "もういちど[話|はな]すことばをためした"
+        },
+        {
+          "title": "[相談先|そうだんさき]を たしかめよう",
+          "body": "[相談先|そうだんさき]の[案内|あんない]をえらび、[何|なに]を[話|はな]せるかたしかめよう。",
+          "interaction": "choose",
+          "confirmLabel": "[相談先|そうだんさき]とつながり[方|かた]をたしかめた",
+          "roleLabel": "そうだんさきを たしかめる",
+          "options": [
+            {
+              "label": "24[時間|じかん][子供|こども]SOSダイヤル 0120-0-78310",
+              "response": "いじめや、こまっていることを[話|はな]せる[番号|ばんごう]だよ。[夜|よる]やお[休|やす]みの[日|ひ]も、[子|こ]どもから[相談|そうだん]できるよ。"
+            },
+            {
+              "label": "[警察|けいさつ]の[少年相談|しょうねんそうだん]",
+              "response": "いじめや[犯罪|はんざい]の[被害|ひがい]などを、[子|こ]どもから[相談|そうだん]できるよ。[公式|こうしき]の[一覧|いちらん]で、すんでいる[地域|ちいき]の[番号|ばんごう]と[受付時間|うけつけじかん]をたしかめよう。",
+              "url": "https://www.npa.go.jp/bureau/safetylife/syonen/soudan.html",
+              "linkLabel": "[地域|ちいき]の[相談先|そうだんさき]を[見|み]る"
+            }
+          ],
+          "instruction": "この[練習|れんしゅう]では、ほんとうに[電話|でんわ]をかけないよ。"
+        }
+      ],
+      "childPromise": "たすけがいるときは、べつの[人|ひと]にもはなしていい。",
+      "adultPromise": "[家|いえ]や[学校|がっこう]の[外|そと]の[相談先|そうだんさき]も[教|おし]える。",
+      "followup": "はなしにくいときは、[文字|もじ]や[画面|がめん]でどう[伝|つた]える？",
+      "parentTip": "相談先へのアクセスを保護者の許可だけに依存させないでください。子ども本人が使える外部窓口を示し、今すぐ危険がある場合は緊急の助けにつなぎます。",
+      "sourceIds": [
+        "practice-mext-sos",
+        "practice-npa-youth",
+        "practice-cfa-189"
+      ],
+      "adultRequired": false
+    },
+    {
+      "id": "home-help",
+      "title": "[家|いえ]のことも、はなしていい。",
+      "category": "support",
+      "age": "小学生から・ひとりでも確認できます",
+      "ageGroup": "elementary",
+      "scene": "[家|いえ]でこわいことがあった。[家|いえ]の[人|ひと]には、はなしにくい。",
+      "question": "[家|いえ]の[外|そと]で、[話|はなし]をきいてくれる[人|ひと]は？",
+      "parentQuestion": "[家|いえ]のことでも、[子|こ]どもが[外|そと]へ[相談|そうだん]できる？",
+      "goal": "[家|いえ]の[外|そと]の[相談先|そうだんさき]につながる[方法|ほうほう]を[知|し]る。",
+      "steps": [
+        {
+          "title": "[家|いえ]の[外|そと]で たよる[人|ひと]",
+          "body": "[安心|あんしん]してはなせそうな[相手|あいて]をえらぼう。",
+          "interaction": "choose",
+          "options": [
+            {
+              "label": "[学校|がっこう]の[先生|せんせい]や[保健室|ほけんしつ]の[人|ひと]",
+              "response": "[家|いえ]では[言|い]えないことも、はなしていいよ。"
+            },
+            {
+              "label": "[児童相談所|じどうそうだんじょ]などの[相談先|そうだんさき]",
+              "response": "[家|いえ]の[大人|おとな]に[話|はな]すのがこわいときも、[相談|そうだん]できるよ。"
+            }
+          ],
+          "confirmLabel": "えらんだことを はなした"
+        },
+        {
+          "title": "ことばを えらぼう",
+          "body": "「[家|いえ]でこわいことがある。はなしをきいて」を[指|ゆび]でさそう。",
+          "interaction": "point",
+          "confirmLabel": "[伝|つた]えることばをみつけた"
+        },
+        {
+          "title": "[相談先|そうだんさき]を たしかめよう",
+          "body": "[相談先|そうだんさき]の[案内|あんない]をえらび、[何|なに]を[話|はな]せるかたしかめよう。",
+          "interaction": "choose",
+          "confirmLabel": "[相談先|そうだんさき]とつながり[方|かた]をたしかめた",
+          "roleLabel": "そうだんさきを たしかめる",
+          "options": [
+            {
+              "label": "[家|いえ]でこわいことがある 189",
+              "response": "たたかれるなど、[虐待|ぎゃくたい]かもしれないときに[児童相談所|じどうそうだんじょ]へつながる[番号|ばんごう]。じぶんのことも、[友だち|ともだち]のことも[相談|そうだん]できるよ。"
+            },
+            {
+              "label": "24[時間|じかん][子供|こども]SOSダイヤル 0120-0-78310",
+              "response": "いじめや、こまっていることを[話|はな]せる[番号|ばんごう]だよ。[夜|よる]やお[休|やす]みの[日|ひ]も、[子|こ]どもから[相談|そうだん]できるよ。"
+            }
+          ],
+          "instruction": "この[練習|れんしゅう]では、ほんとうに[電話|でんわ]をかけないよ。"
+        }
+      ],
+      "childPromise": "[家|いえ]のことでも、こわいときははなしていい。",
+      "adultPromise": "[子|こ]どもが[安全|あんぜん]にはなせる[人|ひと]や[場所|ばしょ]につなぐ。",
+      "followup": "[学校|がっこう]がお[休|やす]みの[日|ひ]は、どこに[相談|そうだん]できる？",
+      "parentTip": "怖い相手と一緒に練習する必要はありません。信頼できる大人や専門機関と安全な環境で行います。児童相談所の189は虐待に関する通告・相談窓口で、今すぐ危険がある場合は110番等の緊急対応を優先します。",
+      "sourceIds": [
+        "practice-cfa-189",
+        "practice-mext-sos",
+        "practice-npa-youth"
+      ],
+      "adultRequired": false
+    },
+    {
+      "id": "recruitment-check",
+      "title": "その[仕事|しごと]、ひとりで[決|き]めない。",
+      "category": "teens",
+      "age": "中高生から・安心できる大人と",
+      "ageGroup": "teen",
+      "scene": "SNSで「かんたん・[高収入|こうしゅうにゅう]」という[仕事|しごと]をみつけた。[身分証|みぶんしょう]や[家族|かぞく]の[情報|じょうほう]を[求|もと]められた。",
+      "question": "[応募|おうぼ]の[前|まえ]も、[応募|おうぼ]したあとも、だれに[相談|そうだん]できる？",
+      "parentQuestion": "[応募|おうぼ]したと[聞|き]いたら、せめるより[先|さき]に[相談|そうだん]につなげる？",
+      "goal": "[仕事|しごと]の[募集|ぼしゅう]をたしかめ、[脅|おど]されたらすぐ[警察|けいさつ]に[相談|そうだん]する。",
+      "steps": [
+        {
+          "title": "いま たのむ[先|さき]",
+          "body": "ひとりで[判断|はんだん]せず、たしかめる[相手|あいて]をえらぼう。",
+          "interaction": "choose",
+          "options": [
+            {
+              "label": "たよれる[大人|おとな]に[募集|ぼしゅう]を[見|み]せる",
+              "response": "[高|たか]い[報酬|ほうしゅう]だけで[決|き]めず、[内容|ないよう]をたしかめよう。"
+            },
+            {
+              "label": "[警察|けいさつ]に[相談|そうだん]する",
+              "response": "[応募|おうぼ]したあとや、[脅|おど]されているときも[相談|そうだん]していいよ。"
+            }
+          ],
+          "confirmLabel": "えらんだことを はなした"
+        },
+        {
+          "title": "ことばを ためそう",
+          "body": "「[応募|おうぼ]したら、こわくなった。いっしょに[相談|そうだん]したい」とはなそう。",
+          "interaction": "say",
+          "confirmLabel": "[応募|おうぼ]したあとのことばをためした"
+        },
+        {
+          "title": "[相談先|そうだんさき]を たしかめよう",
+          "body": "[相談先|そうだんさき]の[案内|あんない]をえらび、[何|なに]を[話|はな]せるかたしかめよう。",
+          "interaction": "choose",
+          "confirmLabel": "[相談先|そうだんさき]とつながり[方|かた]をたしかめた",
+          "options": [
+            {
+              "label": "[警察|けいさつ]に[相談|そうだん]する #9110",
+              "response": "すぐの[出動|しゅつどう]を[必要|ひつよう]としない[警察|けいさつ]への[相談|そうだん]の[番号|ばんごう]。おどしや[仕事|しごと]のさそいなど、こまっていることを[話|はな]せるよ。"
+            },
+            {
+              "label": "[警察|けいさつ]に、すぐきてほしい 110",
+              "response": "[今|いま]すぐ[警察|けいさつ]の[助|たす]けがいるときは110[番|ばん]。どこで、[何|なに]があったか、わかることから[伝|つた]えよう。"
+            }
+          ],
+          "instruction": "この[練習|れんしゅう]では、ほんとうに[電話|でんわ]をかけないよ。"
+        }
+      ],
+      "childPromise": "[応募|おうぼ]したあとでも、すぐに[助|たす]けをたのむ。",
+      "adultPromise": "[子|こ]どもをひとりで[交渉|こうしょう]させず、[警察|けいさつ]に[相談|そうだん]する。",
+      "followup": "[知|し]りあいからの[紹介|しょうかい]でも、どこをたしかめる？",
+      "parentTip": "中高生向けです。金銭や身分証を渡した後でも警察へ相談します。仕事内容が不明なのに著しく高い報酬を示す募集や、海外へ誘導する募集にも注意します。安全確保・保護の判断は警察につなぎ、子どもや保護者だけで相手と交渉しません。 #9110の相談受付時間は地域で異なります。今すぐ警察官に来てほしい場合は110番です。",
+      "sourceIds": [
+        "practice-npa-recruit",
+        "practice-npa-youth",
+        "practice-npa-9110",
+        "practice-keishicho-110"
+      ]
+    },
+    {
+      "id": "emergency-call",
+      "title": "たすけをよぶ、はじめの[言葉|ことば]。",
+      "category": "support",
+      "age": "小学生から・安心できる大人と",
+      "ageGroup": "elementary",
+      "scene": "すぐにたすけてほしいことがあった。[電話|でんわ]では、なにをはなせばいいのかな。",
+      "question": "[住所|じゅうしょ]がわからなくても、[場所|ばしょ]を[伝|つた]える[方法|ほうほう]は？",
+      "parentQuestion": "[子|こ]どもが[使|つか]える[連絡|れんらく]の[方法|ほうほう]を[用意|ようい]している？",
+      "goal": "[助|たす]けの[種類|しゅるい]と[場所|ばしょ]を、わかる[範囲|はんい]で[伝|つた]える。",
+      "steps": [
+        {
+          "title": "どの[助|たす]けを よぶ？",
+          "body": "[練習|れんしゅう]する[助|たす]けをえらぼう。ほんとうに[電話|でんわ]はかけないよ。",
+          "interaction": "choose",
+          "options": [
+            {
+              "label": "[警察|けいさつ]に、すぐきてほしい",
+              "response": "[警察|けいさつ]の[助|たす]けをいそぐときは110[番|ばん]。[何|なに]があったか、わかることから[伝|つた]えよう。"
+            },
+            {
+              "label": "[救急車|きゅうきゅうしゃ]や[消防車|しょうぼうしゃ]がほしい",
+              "response": "[救急車|きゅうきゅうしゃ]や[消防車|しょうぼうしゃ]がいるときは119[番|ばん]。[今|いま]の[場所|ばしょ]と[様子|ようす]を[伝|つた]えよう。"
+            }
+          ],
+          "confirmLabel": "よぶ[助|たす]けと[番号|ばんごう]をたしかめた"
+        },
+        {
+          "title": "[電話|でんわ]をかけずに ためそう",
+          "body": "[電話|でんわ]をかけずに「○○にいます」と、[場所|ばしょ]の[伝|つた]え[方|かた]をためそう。",
+          "interaction": "say",
+          "confirmLabel": "[場所|ばしょ]を[伝|つた]えるれんしゅうをした"
+        },
+        {
+          "title": "おとなの じゅんび",
+          "body": "[使|つか]える[電話|でんわ]と、そばの[大人|おとな]に[頼|たの]む[方法|ほうほう]をたしかめよう。",
+          "interaction": "check",
+          "confirmLabel": "[連絡|れんらく]の[方法|ほうほう]をたしかめた"
+        }
+      ],
+      "childPromise": "わかることから、たすけてほしいと[伝|つた]える。",
+      "adultPromise": "[子|こ]どもが[使|つか]える[連絡|れんらく]の[方法|ほうほう]を[用意|ようい]する。",
+      "followup": "じぶんの[電話|でんわ]がつながらないときは、だれにたのもう？",
+      "parentTip": "練習で110番や119番へ実際に電話しません。警察官にすぐ来てほしい事件等は110番、救急車・消防車が必要な場合は119番です。住所が不明でも店舗や建物などの目印を伝え、係員の質問にわかる範囲で答えます。追跡や撮影のために危険な場所へ戻らせません。乳幼児の放置などは大人が予防し対応する問題であり、子どもがこの練習をできれば防げるとは扱いません。",
+      "sourceIds": [
+        "practice-keishicho-110",
+        "practice-npa-youth",
+        "practice-fdma-119"
+      ]
+    }
+  ],
+  "practiceShared": {
+    "safeStart": "[安全|あんぜん]な[場所|ばしょ]で、むりなくためそう。[指|ゆび]さしでも、パスでもいいよ。",
+    "notAtFault": "できなかったときも、あなたは[悪|わる]くないよ。",
+    "anotherAdult": "[助|たす]けてもらえなかったら、べつの[大人|おとな]や[相談先|そうだんさき]にはなしていい。",
+    "fiction": "この[場面|ばめん]は、いっしょに[考|かんが]えるためのおはなしです。",
+    "skipResponse": "いまは、ここまででだいじょうぶ。あとから、ためしてもいいよ。"
+  },
+  "practiceDesignNote": "公式の防犯・相談案内を参考にした、このサイト独自の親子練習です。予防効果を検証したプログラムや専門家監修とは表示しません。各ステップの実施確認は本人の申告で、達成・安全を保証しません。",
+  "topics": [
+    {
+      "id": "photo-request",
+      "category": "online",
+      "categoryLabel": "ネットの[相手|あいて]",
+      "title": "その写真、おくる？",
+      "shortTitle": "その写真、おくる？",
+      "description": "画面やメモで、たすけをたのむ。",
+      "kicker": "見せるだけでも、いい。",
+      "color": "lavender",
+      "art": "phone",
+      "lifescenes": [
+        "smartphone",
+        "game"
+      ],
+      "ageLabel": "小学生から・安心できる大人と",
+      "caseId": "kyoto-2024-photo",
+      "scenario": "ネットの知りあいに、からだの写真をたのまれた。どうしよう。",
+      "question": "はなしづらいことは、どう伝えよう？",
+      "answerIdeas": [
+        "この画面を見せる",
+        "メモをわたす",
+        "まだ、わからない"
+      ],
+      "hints": [
+        "おくったあとでも、助けをたのむ。",
+        "せめずにきき、相談につなぐ。"
+      ],
+      "parentQuestion": "画面を見せてくれたら、さいしょに何と言う？",
+      "parentNote": "実際の被害画像は練習に使いません。子どもが打ち明けたら詳しいことを繰り返し質問せず、警察等へ相談します。保存・削除や証拠の扱いは相談先の指示を受け、画像を周囲に転送しません。",
+      "childPromise": "おくったあとでも、助けをたのむ。",
+      "adultPromise": "せめずにきき、相談につなぐ。",
+      "revisitQuestions": [
+        "いつもの大人がいないときは、だれに見せよう？"
+      ],
+      "practice": "この画面を大人にむけるか、メモをわたしてみよう。",
+      "contentNote": "子ども用の場面は、話し合うために組み立てたものです。特定事件の再現ではありません。実際の事件の概要と出典は、大人向けの欄で確認できます。",
+      "child": {
+        "title": "その[写真|しゃしん]、おくる？",
+        "coverLines": [
+          "その[写真|しゃしん]、",
+          "おくる？"
+        ],
+        "description": "[画面|がめん]やメモで、たすけをたのむ。",
+        "introTitle": "その[写真|しゃしん]、おくる？",
+        "intro": "ネットの[知|し]りあいに、からだの[写真|しゃしん]をたのまれた。どうしよう。",
+        "questionTitle": "どう[伝|つた]える？",
+        "question": "はなしづらいことは、どう[伝|つた]えよう？",
+        "choices": [
+          {
+            "label": "この[画面|がめん]を[見|み]せる",
+            "feedback": "ことばがなくても、こまっていると[伝|つた]えられるよ。"
+          },
+          {
+            "label": "メモをわたす",
+            "feedback": "「こまっている。きいて」と[書|か]いてもいいよ。"
+          },
+          {
+            "label": "まだ、わからない",
+            "feedback": "いま[決|き]めなくても、だいじょうぶ。いっしょに[考|かんが]えても、パスしてもいいよ。"
+          }
+        ],
+        "insightTitle": "[見|み]せるだけでも、いい。",
+        "insightBody": "おくってしまっていても、[相談|そうだん]していい。あなたは[悪|わる]くないよ。",
+        "revealLabel": "みせてみる",
+        "beforeLabel": "どうしよう。",
+        "afterLabel": "いっしょに。",
+        "parentQuestion": "[画面|がめん]を[見|み]せてくれたら、さいしょに[何|なん]と[言|い]う？",
+        "childPromise": "おくったあとでも、[助|たす]けをたのむ。",
+        "adultPromise": "せめずにきき、[相談|そうだん]につなぐ。",
+        "practice": "この[画面|がめん]を[大人|おとな]にむけるか、メモをわたしてみよう。",
+        "revisitQuestions": [
+          "いつもの[大人|おとな]がいないときは、だれに[見|み]せよう？"
+        ]
+      },
+      "practiceId": "screen-help",
+      "caseIds": [
+        "kyoto-2024-photo",
+        "yamanashi-2023-image-threat",
+        "nagasaki-2023-game-image",
+        "us-2022-sextortion-money",
+        "us-2020-fake-peer",
+        "us-2023-mailed-gifts",
+        "us-2023-game-retaliation"
+      ],
+      "referenceCaseIds": [],
+      "ageGroup": "elementary",
+      "contentType": "safety-practice"
+    },
+    {
+      "id": "secret-message",
+      "practiceId": "secret-message",
+      "caseIds": [
+        "hyogo-2023-game-gift",
+        "us-2023-mailed-gifts"
+      ],
+      "caseId": "hyogo-2023-game-gift",
+      "referenceCaseIds": [],
+      "category": "online",
+      "categoryLabel": "ネットの[相手|あいて]",
+      "title": "その ひみつ、はなせるよ。",
+      "shortTitle": "その ひみつ、はなせるよ。",
+      "description": "ひみつのやくそくより、じぶんの安心をたいせつにする。",
+      "kicker": "こまったひみつは、はなしていい。",
+      "color": "yellow",
+      "art": "phone",
+      "ageLabel": "小学生から・安心できる大人と",
+      "ageGroup": "elementary",
+      "scenario": "プレゼントをくれた人に「ふたりのひみつ」と言われた。ちょっとこまった。",
+      "question": "ひみつにするのが つらいとき、どうしよう？",
+      "answerIdeas": [
+        "家の大人",
+        "学校の大人",
+        "まだ、わからない"
+      ],
+      "hints": [
+        "ひみつでも、こまったらはなす。",
+        "プレゼントをもらっていても、せめずにきく。"
+      ],
+      "parentQuestion": "もらったものより、こまっている気持ちを聞ける？",
+      "parentNote": "贈り物や親切への恩を理由に、子どもが嫌な依頼を受け入れる必要はありません。「なぜ受け取ったの」と責めず、相手との接触や連絡を大人側で見直します。",
+      "childPromise": "ひみつでも、こまったらはなす。",
+      "adultPromise": "プレゼントをもらっていても、せめずにきく。",
+      "revisitQuestions": [
+        "「やくそくしたよね」と言われたら、だれに相談しよう？"
+      ],
+      "practice": "「ひみつにして、と言われてこまっている」とためしてみよう。",
+      "contentNote": "子ども用の場面は、話し合うために組み立てたものです。特定事件の再現ではありません。実際の事件の概要と出典は、大人向けの欄で確認できます。",
+      "contentType": "safety-practice",
+      "child": {
+        "title": "その ひみつ、はなせるよ。",
+        "coverLines": [
+          "その ひみつ、",
+          "はなせるよ。"
+        ],
+        "description": "ひみつのやくそくより、じぶんの[安心|あんしん]をたいせつにする。",
+        "introTitle": "その ひみつ、はなせるよ。",
+        "intro": "プレゼントをくれた[人|ひと]に「ふたりのひみつ」と[言|い]われた。ちょっとこまった。",
+        "questionTitle": "はなせる [人|ひと]は？",
+        "question": "ひみつにするのが つらいとき、どうしよう？",
+        "choices": [
+          {
+            "label": "[家|いえ]の[大人|おとな]",
+            "feedback": "こまっている[気持|きも]ちからはなしていいよ。"
+          },
+          {
+            "label": "[学校|がっこう]の[大人|おとな]",
+            "feedback": "[家|いえ]でははなしにくいときも、[相談|そうだん]できるよ。"
+          },
+          {
+            "label": "まだ、わからない",
+            "feedback": "いま[決|き]めなくても、だいじょうぶ。いっしょに[考|かんが]えても、パスしてもいいよ。"
+          }
+        ],
+        "insightTitle": "こまったひみつは、はなしていい。",
+        "insightBody": "ひみつでも、こまったらはなす。",
+        "revealLabel": "ためしてみる",
+        "beforeLabel": "どうしよう。",
+        "afterLabel": "いっしょに。",
+        "parentQuestion": "もらったものより、こまっている[気持|きも]ちを[聞|き]ける？",
+        "childPromise": "ひみつでも、こまったらはなす。",
+        "adultPromise": "プレゼントをもらっていても、せめずにきく。",
+        "practice": "「ひみつにして、と[言|い]われてこまっている」とためしてみよう。",
+        "revisitQuestions": [
+          "「やくそくしたよね」と[言|い]われたら、だれに[相談|そうだん]しよう？"
+        ]
+      }
+    },
+    {
+      "id": "meet-online",
+      "practiceId": "meet-online",
+      "caseIds": [
+        "hyogo-2023-game-gift",
+        "osaka-2023-cosplay",
+        "shiga-2022-shelter-lure",
+        "tochigi-2021-sns-abduction",
+        "us-2023-mailed-gifts"
+      ],
+      "caseId": "hyogo-2023-game-gift",
+      "referenceCaseIds": [],
+      "category": "online",
+      "categoryLabel": "ネットの[相手|あいて]",
+      "title": "あう前に、いっしょに。",
+      "shortTitle": "あう前に、いっしょに。",
+      "description": "会うやくそくをする前に、相談する。",
+      "kicker": "あう前に、相談しよう。",
+      "color": "yellow",
+      "art": "phone",
+      "ageLabel": "小学生から・安心できる大人と",
+      "ageGroup": "elementary",
+      "scenario": "ゲームでなかよくなった人から「あおうよ」。家の人には、まだはなしていない。",
+      "question": "ネットの相手にさそわれたら、だれと考える？",
+      "answerIdeas": [
+        "さそいを大人に見せる",
+        "返事をやすむ",
+        "まだ、わからない"
+      ],
+      "hints": [
+        "ひとりで会うやくそくをしない。",
+        "さそいを見せやすい聞き方をする。"
+      ],
+      "parentQuestion": "子どもが会いたいと話したら、どう聞く？",
+      "parentNote": "「保護者同伴なら絶対安全」とは扱いません。相手の名乗りや年齢を信用しきらず、子どもだけで会わせない運用と、ゲーム内の連絡・公開設定を確認します。",
+      "childPromise": "ひとりで会うやくそくをしない。",
+      "adultPromise": "さそいを見せやすい聞き方をする。",
+      "revisitQuestions": [
+        "「友だちもくるよ」と言われたら、だれとたしかめる？"
+      ],
+      "practice": "「ネットの人に、あおうと言われた」とはなしてみよう。",
+      "contentNote": "子ども用の場面は、話し合うために組み立てたものです。特定事件の再現ではありません。実際の事件の概要と出典は、大人向けの欄で確認できます。",
+      "contentType": "safety-practice",
+      "child": {
+        "title": "あう[前|まえ]に、いっしょに。",
+        "coverLines": [
+          "あう[前|まえ]に、",
+          "いっしょに。"
+        ],
+        "description": "[会|あ]うやくそくをする[前|まえ]に、[相談|そうだん]する。",
+        "introTitle": "あう[前|まえ]に、いっしょに。",
+        "intro": "ゲームでなかよくなった[人|ひと]から「あおうよ」。[家|いえ]の[人|ひと]には、まだはなしていない。",
+        "questionTitle": "いま できること",
+        "question": "ネットの[相手|あいて]にさそわれたら、だれと[考|かんが]える？",
+        "choices": [
+          {
+            "label": "さそいを[大人|おとな]に[見|み]せる",
+            "feedback": "[相手|あいて]のいう[年|とし]や[名前|なまえ]は、[本当|ほんとう]とはかぎらないよ。"
+          },
+          {
+            "label": "[返事|へんじ]をやすむ",
+            "feedback": "すぐに[返事|へんじ]をしなくても、だいじょうぶ。"
+          },
+          {
+            "label": "まだ、わからない",
+            "feedback": "いま[決|き]めなくても、だいじょうぶ。いっしょに[考|かんが]えても、パスしてもいいよ。"
+          }
+        ],
+        "insightTitle": "あう[前|まえ]に、[相談|そうだん]しよう。",
+        "insightBody": "ひとりで[会|あ]うやくそくをしない。",
+        "revealLabel": "ためしてみる",
+        "beforeLabel": "どうしよう。",
+        "afterLabel": "いっしょに。",
+        "parentQuestion": "[子|こ]どもが[会|あ]いたいと[話|はな]したら、どう[聞|き]く？",
+        "childPromise": "ひとりで[会|あ]うやくそくをしない。",
+        "adultPromise": "さそいを[見|み]せやすい[聞|き]き[方|かた]をする。",
+        "practice": "「ネットの[人|ひと]に、あおうと[言|い]われた」とはなしてみよう。",
+        "revisitQuestions": [
+          "「[友だち|ともだち]もくるよ」と[言|い]われたら、だれとたしかめる？"
+        ]
+      }
+    },
+    {
+      "id": "stop-threatening",
+      "practiceId": "stop-threatening",
+      "caseIds": [
+        "kyoto-2024-photo",
+        "yamanashi-2023-image-threat",
+        "us-2022-sextortion-money",
+        "us-2023-game-retaliation"
+      ],
+      "caseId": "kyoto-2024-photo",
+      "referenceCaseIds": [],
+      "category": "online",
+      "categoryLabel": "ネットの[相手|あいて]",
+      "title": "おどされても、ひとりにしない。",
+      "shortTitle": "おどされても、ひとりにしない。",
+      "description": "あたらしい要求にこたえず、助けをたのむ。",
+      "kicker": "おどされても、助けをたのめる。",
+      "color": "yellow",
+      "art": "phone",
+      "ageLabel": "小学生から・安心できる大人と",
+      "ageGroup": "elementary",
+      "scenario": "メッセージで「言うことをきかないと、ばらす」。どうしたらいいかわからない。",
+      "question": "おどされているとき、だれの力をかりよう？",
+      "answerIdeas": [
+        "そばの大人に見せる",
+        "相談の窓口につながる",
+        "まだ、わからない"
+      ],
+      "hints": [
+        "おくったあとでも、おどされたら助けをたのむ。",
+        "画像やお金をさらにおくらず、相談する。"
+      ],
+      "parentQuestion": "おどしを見せられたら、まず何をする？",
+      "parentNote": "要求に応じ続けることを解決策にせず、警察等へ相談します。子どもに相手との交渉や証拠集めを任せません。すでに応じていても子どもを責めません。 #9110の相談受付時間は地域で異なります。今すぐ警察官に来てほしい場合は110番です。",
+      "childPromise": "おくったあとでも、おどされたら助けをたのむ。",
+      "adultPromise": "画像やお金をさらにおくらず、相談する。",
+      "revisitQuestions": [
+        "はじめの相談で助けがえられなければ、つぎはだれ？"
+      ],
+      "practice": "「おどされている。いっしょに考えて」と言ってみよう。",
+      "contentNote": "子ども用の場面は、話し合うために組み立てたものです。特定事件の再現ではありません。実際の事件の概要と出典は、大人向けの欄で確認できます。",
+      "contentType": "safety-practice",
+      "child": {
+        "title": "おどされても、ひとりにしない。",
+        "coverLines": [
+          "おどされても、",
+          "ひとりにしない。"
+        ],
+        "description": "あたらしい[要求|ようきゅう]にこたえず、[助|たす]けをたのむ。",
+        "introTitle": "おどされても、ひとりにしない。",
+        "intro": "メッセージで「[言|い]うことをきかないと、ばらす」。どうしたらいいかわからない。",
+        "questionTitle": "ひとりで こたえない",
+        "question": "おどされているとき、だれの[力|ちから]をかりよう？",
+        "choices": [
+          {
+            "label": "そばの[大人|おとな]に[見|み]せる",
+            "feedback": "おどしへの[返事|へんじ]も、[大人|おとな]と[相談|そうだん]しよう。"
+          },
+          {
+            "label": "[相談|そうだん]の[窓口|まどぐち]につながる",
+            "feedback": "[家|いえ]でははなしにくいときも、[助|たす]けをたのめるよ。"
+          },
+          {
+            "label": "まだ、わからない",
+            "feedback": "いま[決|き]めなくても、だいじょうぶ。いっしょに[考|かんが]えても、パスしてもいいよ。"
+          }
+        ],
+        "insightTitle": "おどされても、[助|たす]けをたのめる。",
+        "insightBody": "おくったあとでも、おどされたら[助|たす]けをたのむ。",
+        "revealLabel": "ためしてみる",
+        "beforeLabel": "どうしよう。",
+        "afterLabel": "いっしょに。",
+        "parentQuestion": "おどしを[見|み]せられたら、まず[何|なに]をする？",
+        "childPromise": "おくったあとでも、おどされたら[助|たす]けをたのむ。",
+        "adultPromise": "[画像|がぞう]やお[金|かね]をさらにおくらず、[相談|そうだん]する。",
+        "practice": "「おどされている。いっしょに[考|かんが]えて」と[言|い]ってみよう。",
+        "revisitQuestions": [
+          "はじめの[相談|そうだん]で[助|たす]けがえられなければ、つぎはだれ？"
+        ]
+      }
+    },
+    {
+      "id": "profile-check",
+      "practiceId": "profile-check",
+      "caseIds": [],
+      "caseId": null,
+      "referenceCaseIds": [],
+      "category": "information",
+      "categoryLabel": "[写真|しゃしん]と[情報|じょうほう]",
+      "title": "写真に、なにがうつる？",
+      "shortTitle": "写真に、なにがうつる？",
+      "description": "名前・学校・場所を、投稿の前にたしかめる。",
+      "kicker": "のせる前に、ひとつ確認。",
+      "color": "yellow",
+      "art": "phone",
+      "ageLabel": "小学生から・安心できる大人と",
+      "ageGroup": "elementary",
+      "scenario": "あそんだ写真をネットにのせたい。名前のついたものもうつっていた。",
+      "question": "のせる前に、どこをいっしょに見よう？",
+      "answerIdeas": [
+        "名前や学校",
+        "いまいる場所",
+        "まだ、わからない"
+      ],
+      "hints": [
+        "写真は、のせる前にたしかめる。",
+        "子どもの写真や予定も、公開する前に考える。"
+      ],
+      "parentQuestion": "子どもの写真を、おとなもたしかめている？",
+      "parentNote": "練習のために写真を撮影・アップロードする必要はありません。位置情報の設定と公開範囲を保護者が確認し、名前・学校・自宅・現在地などをむやみに公開しない運用にします。",
+      "childPromise": "写真は、のせる前にたしかめる。",
+      "adultPromise": "子どもの写真や予定も、公開する前に考える。",
+      "revisitQuestions": [
+        "友だちがうつっていたら、だれにたしかめよう？"
+      ],
+      "practice": "家の中で、写真にうつしたくない名前のものを指でさそう。",
+      "contentNote": "公的な安全資料に基づく練習。特定事件の再現ではありません。 情報を扱う大人・組織による不正を、子どもの投稿確認で防げるとは扱いません。",
+      "contentType": "safety-practice",
+      "child": {
+        "title": "[写真|しゃしん]に、なにがうつる？",
+        "coverLines": [
+          "[写真|しゃしん]に、",
+          "なにがうつる？"
+        ],
+        "description": "[名前|なまえ]・[学校|がっこう]・[場所|ばしょ]を、[投稿|とうこう]の[前|まえ]にたしかめる。",
+        "introTitle": "[写真|しゃしん]に、なにがうつる？",
+        "intro": "あそんだ[写真|しゃしん]をネットにのせたい。[名前|なまえ]のついたものもうつっていた。",
+        "questionTitle": "なにを たしかめる？",
+        "question": "のせる[前|まえ]に、どこをいっしょに[見|み]よう？",
+        "choices": [
+          {
+            "label": "[名前|なまえ]や[学校|がっこう]",
+            "feedback": "[名札|なふだ]や[制服|せいふく]にも、てがかりがあるよ。"
+          },
+          {
+            "label": "いまいる[場所|ばしょ]",
+            "feedback": "[看板|かんばん]や[背景|はいけい]から、[場所|ばしょ]がわかることもあるよ。"
+          },
+          {
+            "label": "まだ、わからない",
+            "feedback": "いま[決|き]めなくても、だいじょうぶ。いっしょに[考|かんが]えても、パスしてもいいよ。"
+          }
+        ],
+        "insightTitle": "のせる[前|まえ]に、ひとつ[確認|かくにん]。",
+        "insightBody": "[写真|しゃしん]は、のせる[前|まえ]にたしかめる。",
+        "revealLabel": "ためしてみる",
+        "beforeLabel": "どうしよう。",
+        "afterLabel": "いっしょに。",
+        "parentQuestion": "[子|こ]どもの[写真|しゃしん]を、おとなもたしかめている？",
+        "childPromise": "[写真|しゃしん]は、のせる[前|まえ]にたしかめる。",
+        "adultPromise": "[子|こ]どもの[写真|しゃしん]や[予定|よてい]も、[公開|こうかい]する[前|まえ]に[考|かんが]える。",
+        "practice": "[家|いえ]の[中|なか]で、[写真|しゃしん]にうつしたくない[名前|なまえ]のものを[指|ゆび]でさそう。",
+        "revisitQuestions": [
+          "[友だち|ともだち]がうつっていたら、だれにたしかめよう？"
+        ]
+      }
+    },
+    {
+      "id": "account-code",
+      "practiceId": "account-code",
+      "caseIds": [
+        "tokyo-2024-game-phishing"
+      ],
+      "caseId": "tokyo-2024-game-phishing",
+      "referenceCaseIds": [],
+      "category": "information",
+      "categoryLabel": "[写真|しゃしん]と[情報|じょうほう]",
+      "title": "ひみつの番号は、わたさない。",
+      "shortTitle": "ひみつの番号は、わたさない。",
+      "description": "番号をわたす前にとまり、本物の入口でたしかめる。",
+      "kicker": "ひみつの番号は、たいせつ。",
+      "color": "yellow",
+      "art": "phone",
+      "ageLabel": "小学生から・安心できる大人と",
+      "ageGroup": "elementary",
+      "scenario": "ゲームの相手から「ログインの番号をおしえて」。ほんとうにおしえていいのかな。",
+      "question": "パスワードや番号をきかれたら、どうしよう？",
+      "answerIdeas": [
+        "いつもの公式アプリ",
+        "大人に画面を見せる",
+        "まだ、わからない"
+      ],
+      "hints": [
+        "パスワードや番号を、ネットの相手にわたさない。",
+        "本物の入口と、入れたあとの相談先をたしかめる。"
+      ],
+      "parentQuestion": "番号を入れたあとでも、すぐ相談できる？",
+      "parentNote": "本当のパスワードや認証コードを子どもに発言させたり、このサイトに入力させたりしません。入力済みの場合は公式サービスからパスワード変更等を行い、不正利用があれば事業者と警察へ相談します。",
+      "childPromise": "パスワードや番号を、ネットの相手にわたさない。",
+      "adultPromise": "本物の入口と、入れたあとの相談先をたしかめる。",
+      "revisitQuestions": [
+        "友だちの名前でも、番号をきかれたらどうしよう？"
+      ],
+      "practice": "「番号をきかれた。これを見て」とはなしてみよう。",
+      "contentNote": "子ども用の場面は、話し合うために組み立てたものです。特定事件の再現ではありません。実際の事件の概要と出典は、大人向けの欄で確認できます。",
+      "contentType": "safety-practice",
+      "child": {
+        "title": "ひみつの[番号|ばんごう]は、わたさない。",
+        "coverLines": [
+          "ひみつの[番号|ばんごう]は、",
+          "わたさない。"
+        ],
+        "description": "[番号|ばんごう]をわたす[前|まえ]にとまり、[本物|ほんもの]の[入口|いりぐち]でたしかめる。",
+        "introTitle": "ひみつの[番号|ばんごう]は、わたさない。",
+        "intro": "ゲームの[相手|あいて]から「ログインの[番号|ばんごう]をおしえて」。ほんとうにおしえていいのかな。",
+        "questionTitle": "たしかめる [入口|いりぐち]は？",
+        "question": "パスワードや[番号|ばんごう]をきかれたら、どうしよう？",
+        "choices": [
+          {
+            "label": "いつもの[公式|こうしき]アプリ",
+            "feedback": "もともと[使|つか]っているアプリから、[大人|おとな]とたしかめよう。"
+          },
+          {
+            "label": "[大人|おとな]に[画面|がめん]を[見|み]せる",
+            "feedback": "ほんものらしく[見|み]えても、いっしょにたしかめていいよ。"
+          },
+          {
+            "label": "まだ、わからない",
+            "feedback": "いま[決|き]めなくても、だいじょうぶ。いっしょに[考|かんが]えても、パスしてもいいよ。"
+          }
+        ],
+        "insightTitle": "ひみつの[番号|ばんごう]は、たいせつ。",
+        "insightBody": "パスワードや[番号|ばんごう]を、ネットの[相手|あいて]にわたさない。",
+        "revealLabel": "ためしてみる",
+        "beforeLabel": "どうしよう。",
+        "afterLabel": "いっしょに。",
+        "parentQuestion": "[番号|ばんごう]を[入|い]れたあとでも、すぐ[相談|そうだん]できる？",
+        "childPromise": "パスワードや[番号|ばんごう]を、ネットの[相手|あいて]にわたさない。",
+        "adultPromise": "[本物|ほんもの]の[入口|いりぐち]と、[入|い]れたあとの[相談先|そうだんさき]をたしかめる。",
+        "practice": "「[番号|ばんごう]をきかれた。これを[見|み]て」とはなしてみよう。",
+        "revisitQuestions": [
+          "[友だち|ともだち]の[名前|なまえ]でも、[番号|ばんごう]をきかれたらどうしよう？"
+        ]
+      }
+    },
+    {
+      "id": "paid-game",
+      "practiceId": "paid-game",
+      "caseIds": [],
+      "caseId": null,
+      "referenceCaseIds": [],
+      "category": "money",
+      "categoryLabel": "お[金|かね]とゲーム",
+      "title": "買うボタン、その前に。",
+      "shortTitle": "買うボタン、その前に。",
+      "description": "買う前の相談と、おとなの承認をたしかめる。",
+      "kicker": "おとなと、ねだんをたしかめよう。",
+      "color": "yellow",
+      "art": "phone",
+      "ageLabel": "小学生から・安心できる大人と",
+      "ageGroup": "elementary",
+      "scenario": "ゲームでほしいアイテムがでてきた。押すとお金がかかるみたい。",
+      "question": "ゲームのお金を、どういっしょにたしかめる？",
+      "answerIdeas": [
+        "ねだんを大人と見る",
+        "きょうは買わずにまつ",
+        "まだ、わからない"
+      ],
+      "hints": [
+        "買う前に、ねだんをいっしょにみる。",
+        "子どものアカウントと支払いの設定をととのえる。"
+      ],
+      "parentQuestion": "子どもだけで買えないしくみを用意している？",
+      "parentNote": "無断課金はすべてが犯罪というわけではありません。消費者トラブルの予防教材です。保護者のアカウントをそのまま使わせず、子ども用アカウントと購入承認・キャリア決済の設定を確認します。返金の可否は契約等で異なるため消費生活センター等へ相談します。",
+      "childPromise": "買う前に、ねだんをいっしょにみる。",
+      "adultPromise": "子どものアカウントと支払いの設定をととのえる。",
+      "revisitQuestions": [
+        "もう買ってしまったときも、どうやってはなそう？"
+      ],
+      "practice": "「これがほしい。いくらかいっしょに見て」とはなしてみよう。",
+      "contentNote": "公的な安全資料に基づく練習。特定事件の再現ではありません。 無断課金などの消費者トラブルを扱う補助教材で、犯罪事例の件数には含めません。",
+      "contentType": "consumer-trouble",
+      "child": {
+        "title": "[買|か]うボタン、その[前|まえ]に。",
+        "coverLines": [
+          "[買|か]うボタン、",
+          "その[前|まえ]に。"
+        ],
+        "description": "[買|か]う[前|まえ]の[相談|そうだん]と、おとなの[承認|しょうにん]をたしかめる。",
+        "introTitle": "[買|か]うボタン、その[前|まえ]に。",
+        "intro": "ゲームでほしいアイテムがでてきた。[押|お]すとお[金|かね]がかかるみたい。",
+        "questionTitle": "[買|か]う[前|まえ]に できること",
+        "question": "ゲームのお[金|かね]を、どういっしょにたしかめる？",
+        "choices": [
+          {
+            "label": "ねだんを[大人|おとな]と[見|み]る",
+            "feedback": "お[金|かね]がかかる[画面|がめん]を、いっしょにたしかめよう。"
+          },
+          {
+            "label": "きょうは[買|か]わずにまつ",
+            "feedback": "ほしい[気持|きも]ちをはなしながら、あとで[考|かんが]えていいよ。"
+          },
+          {
+            "label": "まだ、わからない",
+            "feedback": "いま[決|き]めなくても、だいじょうぶ。いっしょに[考|かんが]えても、パスしてもいいよ。"
+          }
+        ],
+        "insightTitle": "おとなと、ねだんをたしかめよう。",
+        "insightBody": "[買|か]う[前|まえ]に、ねだんをいっしょにみる。",
+        "revealLabel": "ためしてみる",
+        "beforeLabel": "どうしよう。",
+        "afterLabel": "いっしょに。",
+        "parentQuestion": "[子|こ]どもだけで[買|か]えないしくみを[用意|ようい]している？",
+        "childPromise": "[買|か]う[前|まえ]に、ねだんをいっしょにみる。",
+        "adultPromise": "[子|こ]どものアカウントと[支払|しはら]いの[設定|せってい]をととのえる。",
+        "practice": "「これがほしい。いくらかいっしょに[見|み]て」とはなしてみよう。",
+        "revisitQuestions": [
+          "もう[買|か]ってしまったときも、どうやってはなそう？"
+        ]
+      }
+    },
+    {
+      "id": "scam-shopping",
+      "practiceId": "scam-shopping",
+      "caseIds": [
+        "osaka-2023-ticket-fraud"
+      ],
+      "caseId": "osaka-2023-ticket-fraud",
+      "referenceCaseIds": [],
+      "category": "money",
+      "categoryLabel": "お[金|かね]とゲーム",
+      "title": "「いま払って」に、ひとやすみ。",
+      "shortTitle": "「いま払って」に、ひとやすみ。",
+      "description": "送金をいそがず、正規の販売先をたしかめる。",
+      "kicker": "いそがず、いっしょにたしかめよう。",
+      "color": "yellow",
+      "art": "phone",
+      "ageLabel": "小学校高学年から・安心できる大人と",
+      "ageGroup": "elementary",
+      "scenario": "SNSで、ほしかったチケットをゆずる人をみつけた。「すぐにお金をおくって」と言われた。",
+      "question": "いそがされたとき、お金をおくる前にどうする？",
+      "answerIdeas": [
+        "公式の販売先をさがす",
+        "大人にやりとりを見せる",
+        "まだ、わからない"
+      ],
+      "hints": [
+        "お金をおくる前に、いっしょにたしかめる。",
+        "支払ったあとでも、せめずに相談する。"
+      ],
+      "parentQuestion": "ほしい気持ちを聞きながら、買う場所をたしかめられる？",
+      "parentNote": "公式の販売先からの購入を基本にし、転売ルールを確認します。未着・連絡断絶など詐欺が疑われるときは警察へ相談し、追加送金をしません。消費者相談事例を有罪確定の事件として扱わないでください。",
+      "childPromise": "お金をおくる前に、いっしょにたしかめる。",
+      "adultPromise": "支払ったあとでも、せめずに相談する。",
+      "revisitQuestions": [
+        "「あとで返すから、もう一度おくって」と言われたら？"
+      ],
+      "practice": "「買いたいけれど、いっしょにたしかめたい」とはなしてみよう。",
+      "contentNote": "子ども用の場面は、話し合うために組み立てたものです。特定事件の再現ではありません。実際の事件の概要と出典は、大人向けの欄で確認できます。",
+      "contentType": "safety-practice",
+      "child": {
+        "title": "「いま[払|はら]って」に、ひとやすみ。",
+        "coverLines": [
+          "「いま[払|はら]って」に、",
+          "ひとやすみ。"
+        ],
+        "description": "[送金|そうきん]をいそがず、[正規|せいき]の[販売先|はんばいさき]をたしかめる。",
+        "introTitle": "「いま[払|はら]って」に、ひとやすみ。",
+        "intro": "SNSで、ほしかったチケットをゆずる[人|ひと]をみつけた。「すぐにお[金|かね]をおくって」と[言|い]われた。",
+        "questionTitle": "いっしょに たしかめる",
+        "question": "いそがされたとき、お[金|かね]をおくる[前|まえ]にどうする？",
+        "choices": [
+          {
+            "label": "[公式|こうしき]の[販売先|はんばいさき]をさがす",
+            "feedback": "[主催者|しゅさいしゃ]が[案内|あんない]する[販売先|はんばいさき]からたしかめよう。"
+          },
+          {
+            "label": "[大人|おとな]にやりとりを[見|み]せる",
+            "feedback": "[身分証|みぶんしょう]の[写真|しゃしん]がきても、それだけで[信用|しんよう]しないでいいよ。"
+          },
+          {
+            "label": "まだ、わからない",
+            "feedback": "いま[決|き]めなくても、だいじょうぶ。いっしょに[考|かんが]えても、パスしてもいいよ。"
+          }
+        ],
+        "insightTitle": "いそがず、いっしょにたしかめよう。",
+        "insightBody": "お[金|かね]をおくる[前|まえ]に、いっしょにたしかめる。",
+        "revealLabel": "ためしてみる",
+        "beforeLabel": "どうしよう。",
+        "afterLabel": "いっしょに。",
+        "parentQuestion": "ほしい[気持|きも]ちを[聞|き]きながら、[買|か]う[場所|ばしょ]をたしかめられる？",
+        "childPromise": "お[金|かね]をおくる[前|まえ]に、いっしょにたしかめる。",
+        "adultPromise": "[支払|しはら]ったあとでも、せめずに[相談|そうだん]する。",
+        "practice": "「[買|か]いたいけれど、いっしょにたしかめたい」とはなしてみよう。",
+        "revisitQuestions": [
+          "「あとで[返|かえ]すから、もう[一度|いちど]おくって」と[言|い]われたら？"
+        ]
+      }
+    },
+    {
+      "id": "different-pickup",
+      "category": "outside",
+      "categoryLabel": "[外|そと]と[帰|かえ]り[道|みち]",
+      "title": "おむかえが、ちがう。",
+      "shortTitle": "おむかえが、ちがう。",
+      "description": "予定の確認ができるまで、安全な場所で待つ。",
+      "kicker": "急がなくて、いい。",
+      "color": "yellow",
+      "art": "car",
+      "lifescenes": [
+        "school",
+        "lessons",
+        "travel"
+      ],
+      "ageLabel": "小学生から・安心できる大人と",
+      "caseId": "hyogo-2020-test",
+      "scenario": "いつもとちがう人が「おむかえだよ」。聞いていた予定とちがう。",
+      "question": "いつもとちがうとき、だれとたしかめよう？",
+      "answerIdeas": [
+        "いつもの連絡先の大人",
+        "学校や習いごとの人",
+        "まだ、わからない"
+      ],
+      "hints": [
+        "予定とちがったら、たしかめる。",
+        "迎えの変更を、子どもと施設に伝える。"
+      ],
+      "parentQuestion": "連絡がつかないときの待つ場所をきめている？",
+      "parentNote": "合言葉だけに頼らず、施設と保護者が既知の連絡先で確認する運用にします。迎えの変更を事前に連絡し、不通時の待機先を施設側とも共有します。",
+      "childPromise": "予定とちがったら、たしかめる。",
+      "adultPromise": "迎えの変更を、子どもと施設に伝える。",
+      "revisitQuestions": [
+        "知っている人がおむかえにきたときも、どうたしかめる？"
+      ],
+      "practice": "「予定とちがうから、たしかめたい」と言ってみよう。",
+      "contentNote": "子ども用の場面は、話し合うために組み立てたものです。特定事件の再現ではありません。実際の事件の概要と出典は、大人向けの欄で確認できます。",
+      "child": {
+        "title": "おむかえが、ちがう。",
+        "coverLines": [
+          "おむかえが、",
+          "ちがう。"
+        ],
+        "description": "[予定|よてい]の[確認|かくにん]ができるまで、[安全|あんぜん]な[場所|ばしょ]で[待|ま]つ。",
+        "introTitle": "おむかえが、ちがう。",
+        "intro": "いつもとちがう[人|ひと]が「おむかえだよ」。[聞|き]いていた[予定|よてい]とちがう。",
+        "questionTitle": "だれに たしかめる？",
+        "question": "いつもとちがうとき、だれとたしかめよう？",
+        "choices": [
+          {
+            "label": "いつもの[連絡先|れんらくさき]の[大人|おとな]",
+            "feedback": "[相手|あいて]がおしえた[番号|ばんごう]ではなく、いつもの[番号|ばんごう]でたしかめよう。"
+          },
+          {
+            "label": "[学校|がっこう]や[習|なら]いごとの[人|ひと]",
+            "feedback": "[先生|せんせい]や[受付|うけつけ]の[人|ひと]に、[連絡|れんらく]をたのめるよ。"
+          },
+          {
+            "label": "まだ、わからない",
+            "feedback": "いま[決|き]めなくても、だいじょうぶ。いっしょに[考|かんが]えても、パスしてもいいよ。"
+          }
+        ],
+        "insightTitle": "[急|いそ]がなくて、いい。",
+        "insightBody": "[予定|よてい]とちがったら、たしかめよう。[電話|でんわ]がなくても、[助|たす]けをたのめるよ。",
+        "revealLabel": "たしかめてみる",
+        "beforeLabel": "どうしよう。",
+        "afterLabel": "いっしょに。",
+        "parentQuestion": "[連絡|れんらく]がつかないときの[待|ま]つ[場所|ばしょ]をきめている？",
+        "childPromise": "[予定|よてい]とちがったら、たしかめる。",
+        "adultPromise": "[迎|むか]えの[変更|へんこう]を、[子|こ]どもと[施設|しせつ]に[伝|つた]える。",
+        "practice": "「[予定|よてい]とちがうから、たしかめたい」と[言|い]ってみよう。",
+        "revisitQuestions": [
+          "[知|し]っている[人|ひと]がおむかえにきたときも、どうたしかめる？"
+        ]
+      },
+      "practiceId": "pickup-check",
+      "caseIds": [
+        "hyogo-2020-test",
+        "kochi-1995-kindergarten-abduction"
+      ],
+      "referenceCaseIds": [],
+      "ageGroup": "elementary",
+      "contentType": "safety-practice"
+    },
+    {
+      "id": "step-away-car",
+      "practiceId": "step-away-car",
+      "caseIds": [
+        "hyogo-2020-test"
+      ],
+      "caseId": "hyogo-2020-test",
+      "referenceCaseIds": [],
+      "category": "outside",
+      "categoryLabel": "[外|そと]と[帰|かえ]り[道|みち]",
+      "title": "車から、はなれよう。",
+      "shortTitle": "車から、はなれよう。",
+      "description": "近づかず、人のいる方へ離れる動きを考える。",
+      "kicker": "近づかず、はなれていい。",
+      "color": "yellow",
+      "art": "car",
+      "ageLabel": "小学生から・安心できる大人と",
+      "ageGroup": "elementary",
+      "scenario": "車の中の人に「こっちへきて」。ちょっとこわい。",
+      "question": "はなしをきくより先に、どこへうごける？",
+      "answerIdeas": [
+        "人のいるお店",
+        "そばのたよれる大人",
+        "まだ、わからない"
+      ],
+      "hints": [
+        "車に近づかず、助けをたのむ。",
+        "子どもと道を歩き、たよれる場所をたしかめる。"
+      ],
+      "parentQuestion": "車からはなれられる道を、いっしょに見ている？",
+      "parentNote": "練習に車や道路を使いません。逃げる動作を競わせず、交通に注意しながら人のいる場所へ離れる方針を確認します。助けを求める場所は営業・在宅の状況も確認してください。",
+      "childPromise": "車に近づかず、助けをたのむ。",
+      "adultPromise": "子どもと道を歩き、たよれる場所をたしかめる。",
+      "revisitQuestions": [
+        "「道をおしえて」とたのまれたときは、どうしよう？"
+      ],
+      "practice": "安全な部屋で、助けをたのみにいく方向を指でさそう。",
+      "contentNote": "子ども用の場面は、話し合うために組み立てたものです。特定事件の再現ではありません。実際の事件の概要と出典は、大人向けの欄で確認できます。",
+      "contentType": "safety-practice",
+      "child": {
+        "title": "[車|くるま]から、はなれよう。",
+        "coverLines": [
+          "[車|くるま]から、",
+          "はなれよう。"
+        ],
+        "description": "[近|ちか]づかず、[人|ひと]のいる[方|ほう]へ[離|はな]れる[動|うご]きを[考|かんが]える。",
+        "introTitle": "[車|くるま]から、はなれよう。",
+        "intro": "[車|くるま]の[中|なか]の[人|ひと]に「こっちへきて」。ちょっとこわい。",
+        "questionTitle": "どこへ うごく？",
+        "question": "はなしをきくより[先|さき]に、どこへうごける？",
+        "choices": [
+          {
+            "label": "[人|ひと]のいるお[店|みせ]",
+            "feedback": "[店|みせ]の[人|ひと]に「たすけて」と[伝|つた]えよう。"
+          },
+          {
+            "label": "そばのたよれる[大人|おとな]",
+            "feedback": "[相手|あいて]から[離|はな]れて、[助|たす]けをたのもう。"
+          },
+          {
+            "label": "まだ、わからない",
+            "feedback": "いま[決|き]めなくても、だいじょうぶ。いっしょに[考|かんが]えても、パスしてもいいよ。"
+          }
+        ],
+        "insightTitle": "[近|ちか]づかず、はなれていい。",
+        "insightBody": "[車|くるま]に[近|ちか]づかず、[助|たす]けをたのむ。",
+        "revealLabel": "ためしてみる",
+        "beforeLabel": "どうしよう。",
+        "afterLabel": "いっしょに。",
+        "parentQuestion": "[車|くるま]からはなれられる[道|みち]を、いっしょに[見|み]ている？",
+        "childPromise": "[車|くるま]に[近|ちか]づかず、[助|たす]けをたのむ。",
+        "adultPromise": "[子|こ]どもと[道|みち]を[歩|ある]き、たよれる[場所|ばしょ]をたしかめる。",
+        "practice": "[安全|あんぜん]な[部屋|へや]で、[助|たす]けをたのみにいく[方向|ほうこう]を[指|ゆび]でさそう。",
+        "revisitQuestions": [
+          "「[道|みち]をおしえて」とたのまれたときは、どうしよう？"
+        ]
+      }
+    },
+    {
+      "id": "safe-place",
+      "practiceId": "safe-place",
+      "caseIds": [
+        "hyogo-2019-follow-home",
+        "miyagi-2016-following",
+        "hiroshima-2005-school-route"
+      ],
+      "caseId": "hyogo-2019-follow-home",
+      "referenceCaseIds": [],
+      "category": "outside",
+      "categoryLabel": "[外|そと]と[帰|かえ]り[道|みち]",
+      "title": "たすけて、といえる場所。",
+      "shortTitle": "たすけて、といえる場所。",
+      "description": "助けをたのめる場所を、ふたつ思いうかべる。",
+      "kicker": "たよれる場所を、ふたつ。",
+      "color": "yellow",
+      "art": "hand",
+      "ageLabel": "小学生から・安心できる大人と",
+      "ageGroup": "elementary",
+      "scenario": "帰り道、うしろの人がついてくる気がする。家はもうすぐだけど、こわい。",
+      "question": "こわいとき、家のほかにたよれる場所は？",
+      "answerIdeas": [
+        "あいているお店",
+        "子ども110番の家",
+        "まだ、わからない"
+      ],
+      "hints": [
+        "こわいときは、人のいる場所で助けをたのむ。",
+        "帰り道の場所と開いている時間をたしかめる。"
+      ],
+      "parentQuestion": "いつもの道で、人のいる場所をいくつ知っている？",
+      "parentNote": "危険を感じたら自宅へそのまま入ることに固執せず、店や子ども110番の家などに助けを求めます。正確な住所や通学路をこのサイトに入力・公開させません。",
+      "childPromise": "こわいときは、人のいる場所で助けをたのむ。",
+      "adultPromise": "帰り道の場所と開いている時間をたしかめる。",
+      "revisitQuestions": [
+        "いつものお店が閉まっていたら、どうする？"
+      ],
+      "practice": "「ついてくる人がいてこわい。たすけて」と言ってみよう。",
+      "contentNote": "子ども用の場面は、話し合うために組み立てたものです。特定事件の再現ではありません。実際の事件の概要と出典は、大人向けの欄で確認できます。 大人向けの関連事件には、子どもが亡くなった事例を含みます。詳しい被害の描写は掲載していません。",
+      "contentType": "safety-practice",
+      "child": {
+        "title": "たすけて、といえる[場所|ばしょ]。",
+        "coverLines": [
+          "たすけて、と",
+          "いえる[場所|ばしょ]。"
+        ],
+        "description": "[助|たす]けをたのめる[場所|ばしょ]を、ふたつ[思|おも]いうかべる。",
+        "introTitle": "たすけて、といえる[場所|ばしょ]。",
+        "intro": "[帰|かえ]り[道|みち]、うしろの[人|ひと]がついてくる[気|き]がする。[家|いえ]はもうすぐだけど、こわい。",
+        "questionTitle": "たよれる[場所|ばしょ]を えらぼう",
+        "question": "こわいとき、[家|いえ]のほかにたよれる[場所|ばしょ]は？",
+        "choices": [
+          {
+            "label": "あいているお[店|みせ]",
+            "feedback": "[店|みせ]の[人|ひと]に、こまっていることをはなそう。"
+          },
+          {
+            "label": "[子|こ]ども110[番|ばん]の[家|いえ]",
+            "feedback": "[地域|ちいき]のマークと[場所|ばしょ]を、[大人|おとな]とたしかめよう。"
+          },
+          {
+            "label": "まだ、わからない",
+            "feedback": "いま[決|き]めなくても、だいじょうぶ。いっしょに[考|かんが]えても、パスしてもいいよ。"
+          }
+        ],
+        "insightTitle": "たよれる[場所|ばしょ]を、ふたつ。",
+        "insightBody": "こわいときは、[人|ひと]のいる[場所|ばしょ]で[助|たす]けをたのむ。",
+        "revealLabel": "ためしてみる",
+        "beforeLabel": "どうしよう。",
+        "afterLabel": "いっしょに。",
+        "parentQuestion": "いつもの[道|みち]で、[人|ひと]のいる[場所|ばしょ]をいくつ[知|し]っている？",
+        "childPromise": "こわいときは、[人|ひと]のいる[場所|ばしょ]で[助|たす]けをたのむ。",
+        "adultPromise": "[帰|かえ]り[道|みち]の[場所|ばしょ]と[開|あ]いている[時間|じかん]をたしかめる。",
+        "practice": "「ついてくる[人|ひと]がいてこわい。たすけて」と[言|い]ってみよう。",
+        "revisitQuestions": [
+          "いつものお[店|みせ]が[閉|し]まっていたら、どうする？"
+        ]
+      }
+    },
+    {
+      "id": "help-voice",
+      "practiceId": "help-voice",
+      "caseIds": [
+        "miyagi-2016-following"
+      ],
+      "caseId": "miyagi-2016-following",
+      "referenceCaseIds": [],
+      "category": "outside",
+      "categoryLabel": "[外|そと]と[帰|かえ]り[道|みち]",
+      "title": "声とブザーを、ためそう。",
+      "shortTitle": "声とブザーを、ためそう。",
+      "description": "声・音・画面など、じぶんに使える方法をためす。",
+      "kicker": "声がでなくても、いい。",
+      "color": "yellow",
+      "art": "hand",
+      "ageLabel": "小学生から・安心できる大人と",
+      "ageGroup": "elementary",
+      "scenario": "こわくて、ことばがでないかもしれない。そんなとき、音でしらせられるかな。",
+      "question": "声がでないときも、たすけをよべる方法は？",
+      "answerIdeas": [
+        "「たすけて」と言う",
+        "ブザーに手をのばす",
+        "まだ、わからない"
+      ],
+      "hints": [
+        "声がでなくても、助けをたのんでいい。",
+        "子どもが使えるしらせ方を用意する。"
+      ],
+      "parentQuestion": "ブザーの場所と電池を、さいきんたしかめた？",
+      "parentNote": "突然大声を出させたり、驚かせたりしません。ブザーを鳴らす場合は周囲に伝え、耳元を避けて大人が確認します。発声・動作の難しい子には本人に合う伝達方法を一緒に用意します。",
+      "childPromise": "声がでなくても、助けをたのんでいい。",
+      "adultPromise": "子どもが使えるしらせ方を用意する。",
+      "revisitQuestions": [
+        "ブザーを持っていない日は、どの方法を使う？"
+      ],
+      "practice": "声にするか、ブザーの鳴らすところに手をのばそう。",
+      "contentNote": "子ども用の場面は、話し合うために組み立てたものです。特定事件の再現ではありません。実際の事件の概要と出典は、大人向けの欄で確認できます。",
+      "contentType": "safety-practice",
+      "child": {
+        "title": "[声|こえ]とブザーを、ためそう。",
+        "coverLines": [
+          "[声|こえ]とブザーを、",
+          "ためそう。"
+        ],
+        "description": "[声|こえ]・[音|おと]・[画面|がめん]など、じぶんに[使|つか]える[方法|ほうほう]をためす。",
+        "introTitle": "[声|こえ]とブザーを、ためそう。",
+        "intro": "こわくて、ことばがでないかもしれない。そんなとき、[音|おと]でしらせられるかな。",
+        "questionTitle": "ためす[方法|ほうほう]を えらぼう",
+        "question": "[声|こえ]がでないときも、たすけをよべる[方法|ほうほう]は？",
+        "choices": [
+          {
+            "label": "「たすけて」と[言|い]う",
+            "feedback": "いまは[小|ちい]さな[声|こえ]でも、ことばを[選|えら]ぶだけでもいいよ。"
+          },
+          {
+            "label": "ブザーに[手|て]をのばす",
+            "feedback": "[鳴|な]らすところに、[手|て]がとどくかたしかめよう。"
+          },
+          {
+            "label": "まだ、わからない",
+            "feedback": "いま[決|き]めなくても、だいじょうぶ。いっしょに[考|かんが]えても、パスしてもいいよ。"
+          }
+        ],
+        "insightTitle": "[声|こえ]がでなくても、いい。",
+        "insightBody": "[声|こえ]がでなくても、[助|たす]けをたのんでいい。",
+        "revealLabel": "ためしてみる",
+        "beforeLabel": "どうしよう。",
+        "afterLabel": "いっしょに。",
+        "parentQuestion": "ブザーの[場所|ばしょ]と[電池|でんち]を、さいきんたしかめた？",
+        "childPromise": "[声|こえ]がでなくても、[助|たす]けをたのんでいい。",
+        "adultPromise": "[子|こ]どもが[使|つか]えるしらせ[方|かた]を[用意|ようい]する。",
+        "practice": "[声|こえ]にするか、ブザーの[鳴|な]らすところに[手|て]をのばそう。",
+        "revisitQuestions": [
+          "ブザーを[持|も]っていない[日|ひ]は、どの[方法|ほうほう]を[使|つか]う？"
+        ]
+      }
+    },
+    {
+      "id": "before-home",
+      "practiceId": "before-home",
+      "caseIds": [
+        "hyogo-2019-follow-home"
+      ],
+      "caseId": "hyogo-2019-follow-home",
+      "referenceCaseIds": [],
+      "category": "outside",
+      "categoryLabel": "[外|そと]と[帰|かえ]り[道|みち]",
+      "title": "かぎを開ける、その前に。",
+      "shortTitle": "かぎを開ける、その前に。",
+      "description": "家に入る前の確認と、たすけをたのむ先をきめる。",
+      "kicker": "入る前にも、たすけを。",
+      "color": "yellow",
+      "art": "hand",
+      "ageLabel": "小学生から・安心できる大人と",
+      "ageGroup": "elementary",
+      "scenario": "家の前まできたけれど、うしろの人が気になる。",
+      "question": "すぐにかぎを開けるより、たすけをたのめる場所は？",
+      "answerIdeas": [
+        "人のいるお店",
+        "たよれる大人に連絡",
+        "まだ、わからない"
+      ],
+      "hints": [
+        "こわいときは、入る前に助けをたのむ。",
+        "玄関や共用の場所を大人が点検する。"
+      ],
+      "parentQuestion": "帰宅の連絡と、こわいときの行き先をきめている？",
+      "parentNote": "玄関で実際に待ち伏せを再現しません。住まい周辺の死角や共用部、見守り・連絡手段は大人が点検し、子どもの注意力だけに責任を負わせません。",
+      "childPromise": "こわいときは、入る前に助けをたのむ。",
+      "adultPromise": "玄関や共用の場所を大人が点検する。",
+      "revisitQuestions": [
+        "連絡がつかないときは、どこへ行こう？"
+      ],
+      "practice": "部屋で「まわりをみる、こわければたすけをよぶ」とはなそう。",
+      "contentNote": "子ども用の場面は、話し合うために組み立てたものです。特定事件の再現ではありません。実際の事件の概要と出典は、大人向けの欄で確認できます。",
+      "contentType": "safety-practice",
+      "child": {
+        "title": "かぎを[開|あ]ける、その[前|まえ]に。",
+        "coverLines": [
+          "かぎを[開|あ]ける、",
+          "その[前|まえ]に。"
+        ],
+        "description": "[家|いえ]に[入|はい]る[前|まえ]の[確認|かくにん]と、たすけをたのむ[先|さき]をきめる。",
+        "introTitle": "かぎを[開|あ]ける、その[前|まえ]に。",
+        "intro": "[家|いえ]の[前|まえ]まできたけれど、うしろの[人|ひと]が[気|き]になる。",
+        "questionTitle": "こわいときの [行|い]き[先|さき]",
+        "question": "すぐにかぎを[開|あ]けるより、たすけをたのめる[場所|ばしょ]は？",
+        "choices": [
+          {
+            "label": "[人|ひと]のいるお[店|みせ]",
+            "feedback": "[店|みせ]の[人|ひと]にたすけをたのめるよ。"
+          },
+          {
+            "label": "たよれる[大人|おとな]に[連絡|れんらく]",
+            "feedback": "ひとりで[判断|はんだん]せず、[助|たす]けをたのもう。"
+          },
+          {
+            "label": "まだ、わからない",
+            "feedback": "いま[決|き]めなくても、だいじょうぶ。いっしょに[考|かんが]えても、パスしてもいいよ。"
+          }
+        ],
+        "insightTitle": "[入|はい]る[前|まえ]にも、たすけを。",
+        "insightBody": "こわいときは、[入|はい]る[前|まえ]に[助|たす]けをたのむ。",
+        "revealLabel": "ためしてみる",
+        "beforeLabel": "どうしよう。",
+        "afterLabel": "いっしょに。",
+        "parentQuestion": "[帰宅|きたく]の[連絡|れんらく]と、こわいときの[行|い]き[先|さき]をきめている？",
+        "childPromise": "こわいときは、[入|はい]る[前|まえ]に[助|たす]けをたのむ。",
+        "adultPromise": "[玄関|げんかん]や[共用|きょうよう]の[場所|ばしょ]を[大人|おとな]が[点検|てんけん]する。",
+        "practice": "[部屋|へや]で「まわりをみる、こわければたすけをよぶ」とはなそう。",
+        "revisitQuestions": [
+          "[連絡|れんらく]がつかないときは、どこへ[行|い]こう？"
+        ]
+      }
+    },
+    {
+      "id": "waiting-place",
+      "practiceId": "waiting-place",
+      "caseIds": [],
+      "caseId": null,
+      "referenceCaseIds": [],
+      "category": "outside",
+      "categoryLabel": "[外|そと]と[帰|かえ]り[道|みち]",
+      "title": "はぐれたら、だれに？",
+      "shortTitle": "はぐれたら、だれに？",
+      "description": "店員や係の人に、はぐれたことを伝える。",
+      "kicker": "ひとりで、さがさなくていい。",
+      "color": "yellow",
+      "art": "hand",
+      "ageLabel": "小学生から・安心できる大人と",
+      "ageGroup": "elementary",
+      "scenario": "お店で、いっしょにきた人がみつからない。だれにたのもう。",
+      "question": "ひとりでさがし回る前に、たすけをたのめる人は？",
+      "answerIdeas": [
+        "レジの人",
+        "案内所の人",
+        "まだ、わからない"
+      ],
+      "hints": [
+        "店や施設の人に、たすけをたのむ。",
+        "はぐれたときの待ち方を、場所ごとに伝える。"
+      ],
+      "parentQuestion": "はぐれたときの待ち方を、出かける前に伝えている？",
+      "parentNote": "迷子そのものを犯罪として扱いません。誘い出しを防ぐための補助練習です。施設の案内に従う助け方を決め、子どもをわざと置き去りにする練習は行いません。",
+      "childPromise": "店や施設の人に、たすけをたのむ。",
+      "adultPromise": "はぐれたときの待ち方を、場所ごとに伝える。",
+      "revisitQuestions": [
+        "スマホを持っていなかったら、どの人にたのむ？"
+      ],
+      "practice": "「いっしょにきた人と、はぐれました」と言ってみよう。",
+      "contentNote": "公的な安全資料に基づく練習。特定事件の再現ではありません。 迷子そのものを犯罪として扱うものではありません。",
+      "contentType": "supporting-skill",
+      "child": {
+        "title": "はぐれたら、だれに？",
+        "coverLines": [
+          "はぐれたら、",
+          "だれに？"
+        ],
+        "description": "[店員|てんいん]や[係|かかり]の[人|ひと]に、はぐれたことを[伝|つた]える。",
+        "introTitle": "はぐれたら、だれに？",
+        "intro": "お[店|みせ]で、いっしょにきた[人|ひと]がみつからない。だれにたのもう。",
+        "questionTitle": "たすけを たのむ[人|ひと]",
+        "question": "ひとりでさがし[回|まわ]る[前|まえ]に、たすけをたのめる[人|ひと]は？",
+        "choices": [
+          {
+            "label": "レジの[人|ひと]",
+            "feedback": "そのお[店|みせ]の[人|ひと]に、[家|いえ]の[人|ひと]をよんでもらおう。"
+          },
+          {
+            "label": "[案内所|あんないじょ]の[人|ひと]",
+            "feedback": "[案内所|あんないじょ]があれば、[係|かかり]の[人|ひと]にたのめるよ。"
+          },
+          {
+            "label": "まだ、わからない",
+            "feedback": "いま[決|き]めなくても、だいじょうぶ。いっしょに[考|かんが]えても、パスしてもいいよ。"
+          }
+        ],
+        "insightTitle": "ひとりで、さがさなくていい。",
+        "insightBody": "[店|みせ]や[施設|しせつ]の[人|ひと]に、たすけをたのむ。",
+        "revealLabel": "ためしてみる",
+        "beforeLabel": "どうしよう。",
+        "afterLabel": "いっしょに。",
+        "parentQuestion": "はぐれたときの[待|ま]ち[方|かた]を、[出|で]かける[前|まえ]に[伝|つた]えている？",
+        "childPromise": "[店|みせ]や[施設|しせつ]の[人|ひと]に、たすけをたのむ。",
+        "adultPromise": "はぐれたときの[待|ま]ち[方|かた]を、[場所|ばしょ]ごとに[伝|つた]える。",
+        "practice": "「いっしょにきた[人|ひと]と、はぐれました」と[言|い]ってみよう。",
+        "revisitQuestions": [
+          "スマホを[持|も]っていなかったら、どの[人|ひと]にたのむ？"
+        ]
+      }
+    },
+    {
+      "id": "door-closed",
+      "practiceId": "door-closed",
+      "caseIds": [],
+      "caseId": null,
+      "referenceCaseIds": [],
+      "category": "home",
+      "categoryLabel": "[家|いえ]と るすばん",
+      "title": "ドアは、閉めたまま。",
+      "shortTitle": "ドアは、閉めたまま。",
+      "description": "ドアを開けず、きめた連絡先をたよる。",
+      "kicker": "閉めたままで、いい。",
+      "color": "yellow",
+      "art": "hand",
+      "ageLabel": "小学生から・安心できる大人と",
+      "ageGroup": "elementary",
+      "scenario": "るすばん中に、チャイムがなった。荷物がきたみたい。",
+      "question": "ドアを開けずに、どう大人にしらせよう？",
+      "answerIdeas": [
+        "家の大人に連絡する",
+        "応答せず、あとでしらせる",
+        "まだ、わからない"
+      ],
+      "hints": [
+        "るすばん中は、ドアを開けない。",
+        "子どもが応対しなくていいよう、配達などを調整する。"
+      ],
+      "parentQuestion": "るすばん中に荷物を受け取らなくていい準備は？",
+      "parentNote": "宅配や知人を名乗っても開けない運用を家庭で決めます。いま危険が迫る場合は110番などへ助けを求めます。留守番の可否は年齢だけで決めず、本人と環境を踏まえて大人が判断してください。",
+      "childPromise": "るすばん中は、ドアを開けない。",
+      "adultPromise": "子どもが応対しなくていいよう、配達などを調整する。",
+      "revisitQuestions": [
+        "知っている人の名前を言われたときは、どうする？"
+      ],
+      "practice": "ドアを開けずに、大人へ連絡するものを指でさそう。",
+      "contentNote": "公的な安全資料に基づく練習。特定事件の再現ではありません。",
+      "contentType": "safety-practice",
+      "child": {
+        "title": "ドアは、[閉|し]めたまま。",
+        "coverLines": [
+          "ドアは、",
+          "[閉|し]めたまま。"
+        ],
+        "description": "ドアを[開|あ]けず、きめた[連絡先|れんらくさき]をたよる。",
+        "introTitle": "ドアは、[閉|し]めたまま。",
+        "intro": "るすばん[中|ちゅう]に、チャイムがなった。[荷物|にもつ]がきたみたい。",
+        "questionTitle": "ドアを[開|あ]けずに できること",
+        "question": "ドアを[開|あ]けずに、どう[大人|おとな]にしらせよう？",
+        "choices": [
+          {
+            "label": "[家|いえ]の[大人|おとな]に[連絡|れんらく]する",
+            "feedback": "[相手|あいて]に[家|いえ]のようすを[話|はな]さず、[大人|おとな]にしらせよう。"
+          },
+          {
+            "label": "[応答|おうとう]せず、あとでしらせる",
+            "feedback": "[出|で]ないやくそくなら、そのまま[大人|おとな]にしらせていいよ。"
+          },
+          {
+            "label": "まだ、わからない",
+            "feedback": "いま[決|き]めなくても、だいじょうぶ。いっしょに[考|かんが]えても、パスしてもいいよ。"
+          }
+        ],
+        "insightTitle": "[閉|し]めたままで、いい。",
+        "insightBody": "るすばん[中|ちゅう]は、ドアを[開|あ]けない。",
+        "revealLabel": "ためしてみる",
+        "beforeLabel": "どうしよう。",
+        "afterLabel": "いっしょに。",
+        "parentQuestion": "るすばん[中|ちゅう]に[荷物|にもつ]を[受|う]け[取|と]らなくていい[準備|じゅんび]は？",
+        "childPromise": "るすばん[中|ちゅう]は、ドアを[開|あ]けない。",
+        "adultPromise": "[子|こ]どもが[応対|おうたい]しなくていいよう、[配達|はいたつ]などを[調整|ちょうせい]する。",
+        "practice": "ドアを[開|あ]けずに、[大人|おとな]へ[連絡|れんらく]するものを[指|ゆび]でさそう。",
+        "revisitQuestions": [
+          "[知|し]っている[人|ひと]の[名前|なまえ]を[言|い]われたときは、どうする？"
+        ]
+      }
+    },
+    {
+      "id": "public-transport",
+      "practiceId": "public-transport",
+      "caseIds": [
+        "miyagi-2008-train-filming",
+        "chiba-2010-train-touching"
+      ],
+      "caseId": "miyagi-2008-train-filming",
+      "referenceCaseIds": [],
+      "category": "public",
+      "categoryLabel": "[電車|でんしゃ]や[施設|しせつ]",
+      "title": "電車で、たすけをよぶ。",
+      "shortTitle": "電車で、たすけをよぶ。",
+      "description": "周りの人や駅員に、助けをたのむ方法を選ぶ。",
+      "kicker": "あとからでも、たのんでいい。",
+      "color": "yellow",
+      "art": "hand",
+      "ageLabel": "小学生から・安心できる大人と",
+      "ageGroup": "elementary",
+      "scenario": "電車の中で、いやなことをされた。声がでない。",
+      "question": "声がでなくても、どう助けをたのもう？",
+      "answerIdeas": [
+        "「たすけて」と伝える",
+        "メモや画面を見せる",
+        "まだ、わからない"
+      ],
+      "hints": [
+        "いやなことがあったら、周りに助けをたのむ。",
+        "その場で言えなくても、子どもの話をきく。"
+      ],
+      "parentQuestion": "降りた駅で、どの人につなげる？",
+      "parentNote": "身体を触る再現練習や犯人を捕まえる練習は行いません。安全確保を優先し、周囲・駅員・警察へつなぎます。声を出せなかったことは被害者の責任ではありません。",
+      "childPromise": "いやなことがあったら、周りに助けをたのむ。",
+      "adultPromise": "その場で言えなくても、子どもの話をきく。",
+      "revisitQuestions": [
+        "時間がたってからでも、だれにはなせる？"
+      ],
+      "practice": "「こまっています。たすけてください」を読むか、指でさそう。",
+      "contentNote": "子ども用の場面は、話し合うために組み立てたものです。特定事件の再現ではありません。実際の事件の概要と出典は、大人向けの欄で確認できます。",
+      "contentType": "safety-practice",
+      "child": {
+        "title": "[電車|でんしゃ]で、たすけをよぶ。",
+        "coverLines": [
+          "[電車|でんしゃ]で、",
+          "たすけをよぶ。"
+        ],
+        "description": "[周|まわ]りの[人|ひと]や[駅員|えきいん]に、[助|たす]けをたのむ[方法|ほうほう]を[選|えら]ぶ。",
+        "introTitle": "[電車|でんしゃ]で、たすけをよぶ。",
+        "intro": "[電車|でんしゃ]の[中|なか]で、いやなことをされた。[声|こえ]がでない。",
+        "questionTitle": "しらせる [方法|ほうほう]",
+        "question": "[声|こえ]がでなくても、どう[助|たす]けをたのもう？",
+        "choices": [
+          {
+            "label": "「たすけて」と[伝|つた]える",
+            "feedback": "[近|ちか]くの[人|ひと]や[駅員|えきいん]にたのんでいいよ。"
+          },
+          {
+            "label": "メモや[画面|がめん]を[見|み]せる",
+            "feedback": "[声|こえ]にしにくければ、[文字|もじ]でも[伝|つた]えられるよ。"
+          },
+          {
+            "label": "まだ、わからない",
+            "feedback": "いま[決|き]めなくても、だいじょうぶ。いっしょに[考|かんが]えても、パスしてもいいよ。"
+          }
+        ],
+        "insightTitle": "あとからでも、たのんでいい。",
+        "insightBody": "いやなことがあったら、[周|まわ]りに[助|たす]けをたのむ。",
+        "revealLabel": "ためしてみる",
+        "beforeLabel": "どうしよう。",
+        "afterLabel": "いっしょに。",
+        "parentQuestion": "[降|お]りた[駅|えき]で、どの[人|ひと]につなげる？",
+        "childPromise": "いやなことがあったら、[周|まわ]りに[助|たす]けをたのむ。",
+        "adultPromise": "その[場|ば]で[言|い]えなくても、[子|こ]どもの[話|はなし]をきく。",
+        "practice": "「こまっています。たすけてください」を[読|よ]むか、[指|ゆび]でさそう。",
+        "revisitQuestions": [
+          "[時間|じかん]がたってからでも、だれにはなせる？"
+        ]
+      }
+    },
+    {
+      "id": "privacy-space",
+      "practiceId": "privacy-space",
+      "caseIds": [
+        "npa-training-changing-room",
+        "npa-training-swimming-volunteer"
+      ],
+      "caseId": "npa-training-changing-room",
+      "referenceCaseIds": [],
+      "category": "public",
+      "categoryLabel": "[電車|でんしゃ]や[施設|しせつ]",
+      "title": "着がえる場所の、いやだな。",
+      "shortTitle": "着がえる場所の、いやだな。",
+      "description": "じぶんで調べず、離れて大人にしらせる。",
+      "kicker": "はっきりわからなくても、いい。",
+      "color": "yellow",
+      "art": "hand",
+      "ageLabel": "小学生から・安心できる大人と",
+      "ageGroup": "elementary",
+      "scenario": "着がえる場所で、のぞかれたような気がした。はっきりとはわからない。",
+      "question": "はっきりわからなくても、だれにしらせていい？",
+      "answerIdeas": [
+        "施設の係の人",
+        "いっしょにいる大人",
+        "まだ、わからない"
+      ],
+      "hints": [
+        "はっきりわからなくても、こまったらはなす。",
+        "子どもに証拠さがしをさせず、安全を確保する。"
+      ],
+      "parentQuestion": "確かな証拠がなくても、話を受けとめられる？",
+      "parentNote": "疑わしい物や人物の探索・撮影・追跡を子どもにさせません。大人が施設管理者や警察に相談し、子どもの安全とプライバシーを守ります。",
+      "childPromise": "はっきりわからなくても、こまったらはなす。",
+      "adultPromise": "子どもに証拠さがしをさせず、安全を確保する。",
+      "revisitQuestions": [
+        "あとから気になったら、だれに伝えよう？"
+      ],
+      "practice": "「のぞかれた気がする。いっしょにきて」と言ってみよう。",
+      "contentNote": "子ども用の場面は、話し合うために組み立てたものです。特定事件の再現ではありません。実際の事件の概要と出典は、大人向けの欄で確認できます。",
+      "contentType": "safety-practice",
+      "child": {
+        "title": "[着|き]がえる[場所|ばしょ]の、いやだな。",
+        "coverLines": [
+          "[着|き]がえる[場所|ばしょ]の、",
+          "いやだな。"
+        ],
+        "description": "じぶんで[調|しら]べず、[離|はな]れて[大人|おとな]にしらせる。",
+        "introTitle": "[着|き]がえる[場所|ばしょ]の、いやだな。",
+        "intro": "[着|き]がえる[場所|ばしょ]で、のぞかれたような[気|き]がした。はっきりとはわからない。",
+        "questionTitle": "まず だれに？",
+        "question": "はっきりわからなくても、だれにしらせていい？",
+        "choices": [
+          {
+            "label": "[施設|しせつ]の[係|かかり]の[人|ひと]",
+            "feedback": "[場所|ばしょ]と、[気|き]になったことを[伝|つた]えよう。"
+          },
+          {
+            "label": "いっしょにいる[大人|おとな]",
+            "feedback": "はっきりわからなくても、はなしていいよ。"
+          },
+          {
+            "label": "まだ、わからない",
+            "feedback": "いま[決|き]めなくても、だいじょうぶ。いっしょに[考|かんが]えても、パスしてもいいよ。"
+          }
+        ],
+        "insightTitle": "はっきりわからなくても、いい。",
+        "insightBody": "はっきりわからなくても、こまったらはなす。",
+        "revealLabel": "ためしてみる",
+        "beforeLabel": "どうしよう。",
+        "afterLabel": "いっしょに。",
+        "parentQuestion": "[確|たし]かな[証拠|しょうこ]がなくても、[話|はなし]を[受|う]けとめられる？",
+        "childPromise": "はっきりわからなくても、こまったらはなす。",
+        "adultPromise": "[子|こ]どもに[証拠|しょうこ]さがしをさせず、[安全|あんぜん]を[確保|かくほ]する。",
+        "practice": "「のぞかれた[気|き]がする。いっしょにきて」と[言|い]ってみよう。",
+        "revisitQuestions": [
+          "あとから[気|き]になったら、だれに[伝|つた]えよう？"
+        ]
+      }
+    },
+    {
+      "id": "trusted-person",
+      "category": "body",
+      "categoryLabel": "からだと[気持|きも]ち",
+      "title": "その「いやだな」、だいじ。",
+      "shortTitle": "その「いやだな」、だいじ。",
+      "description": "自分の気持ちをたいせつにし、べつの大人をたよる。",
+      "kicker": "あとからでも、いい。",
+      "color": "mint",
+      "art": "hand",
+      "lifescenes": [
+        "school",
+        "lessons"
+      ],
+      "ageLabel": "小学生から・安心できる大人と",
+      "caseId": "matsudo-2017",
+      "scenario": "知っている大人に、いやなことをたのまれた。「言うことをきいて」と言われた。",
+      "question": "知っている人にも、いやと思っていい？",
+      "answerIdeas": [
+        "「いやです」",
+        "「べつの人にはなしたい」",
+        "まだ、わからない"
+      ],
+      "hints": [
+        "いやなことは、あとからでもはなしていい。",
+        "知っている相手でも、子どもの話を否定しない。"
+      ],
+      "parentQuestion": "相手が知人でも、子どもの気持ちを聞ける？",
+      "parentNote": "身体接触や加害場面を再現しません。拒否できることは選択肢の一つで、拒否できなかった子どもに責任はありません。相手が家族・指導者などでも外部の相談先につなぎます。",
+      "childPromise": "いやなことは、あとからでもはなしていい。",
+      "adultPromise": "知っている相手でも、子どもの話を否定しない。",
+      "revisitQuestions": [
+        "ことわれなかったときも、だれにはなせる？"
+      ],
+      "practice": "えらんだことばを言うか、画面を指でさしてみよう。",
+      "contentNote": "子ども用の場面は、話し合うために組み立てたものです。特定事件の再現ではありません。実際の事件の概要と出典は、大人向けの欄で確認できます。 大人向けの関連事件には、子どもが亡くなった事例を含みます。詳しい被害の描写は掲載していません。",
+      "child": {
+        "title": "その「いやだな」、だいじ。",
+        "coverLines": [
+          "その「いやだな」、",
+          "だいじ。"
+        ],
+        "description": "[自分|じぶん]の[気持|きも]ちをたいせつにし、べつの[大人|おとな]をたよる。",
+        "introTitle": "その「いやだな」、だいじ。",
+        "intro": "[知|し]っている[大人|おとな]に、いやなことをたのまれた。「[言|い]うことをきいて」と[言|い]われた。",
+        "questionTitle": "ためすことばを えらぼう",
+        "question": "[知|し]っている[人|ひと]にも、いやと[思|おも]っていい？",
+        "choices": [
+          {
+            "label": "「いやです」",
+            "feedback": "その[場|ば]で[言|い]えなくても、あとからはなしていいよ。"
+          },
+          {
+            "label": "「べつの[人|ひと]にはなしたい」",
+            "feedback": "[相手|あいて]とはべつの[大人|おとな]に、[相談|そうだん]していいよ。"
+          },
+          {
+            "label": "まだ、わからない",
+            "feedback": "いま[決|き]めなくても、だいじょうぶ。いっしょに[考|かんが]えても、パスしてもいいよ。"
+          }
+        ],
+        "insightTitle": "あとからでも、いい。",
+        "insightBody": "その[場|ば]で[言|い]えなくても、あなたのせいじゃない。あとから[話|はな]しても、だいじょうぶ。",
+        "revealLabel": "つたえてみる",
+        "beforeLabel": "どうしよう。",
+        "afterLabel": "いっしょに。",
+        "parentQuestion": "[相手|あいて]が[知人|ちじん]でも、[子|こ]どもの[気持|きも]ちを[聞|き]ける？",
+        "childPromise": "いやなことは、あとからでもはなしていい。",
+        "adultPromise": "[知|し]っている[相手|あいて]でも、[子|こ]どもの[話|はなし]を[否定|ひてい]しない。",
+        "practice": "えらんだことばを[言|い]うか、[画面|がめん]を[指|ゆび]でさしてみよう。",
+        "revisitQuestions": [
+          "ことわれなかったときも、だれにはなせる？"
+        ]
+      },
+      "practiceId": "body-boundaries",
+      "caseIds": [
+        "matsudo-2017",
+        "osaka-2016-disguised-job",
+        "npa-training-position-pressure",
+        "kumamoto-2021-exploitation"
+      ],
+      "referenceCaseIds": [],
+      "ageGroup": "elementary",
+      "contentType": "safety-practice"
+    },
+    {
+      "id": "peer-pressure",
+      "practiceId": "peer-pressure",
+      "caseIds": [
+        "aichi-2000-peer-extortion"
+      ],
+      "caseId": "aichi-2000-peer-extortion",
+      "referenceCaseIds": [],
+      "category": "school",
+      "categoryLabel": "[学校|がっこう]と[友だち|ともだち]",
+      "title": "「お金をもってきて」と言われた。",
+      "shortTitle": "「お金をもってきて」と言われた。",
+      "description": "要求をひとりでかかえず、学校や相談先につなぐ。",
+      "kicker": "わたしたあとでも、相談できる。",
+      "color": "yellow",
+      "art": "hand",
+      "ageLabel": "小学生から・安心できる大人と",
+      "ageGroup": "elementary",
+      "scenario": "友だちや先輩に、お金やものをもってくるよう言われた。ことわるのがこわい。",
+      "question": "じぶんだけで何とかする前に、だれと考える？",
+      "answerIdeas": [
+        "学校のたよれる大人",
+        "家の大人や相談先",
+        "まだ、わからない"
+      ],
+      "hints": [
+        "お金をわたしたあとでも、助けをたのむ。",
+        "子どもだけで解決させず、安全を確保する。"
+      ],
+      "parentQuestion": "子どもだけで相手と話し合わせずに守れる？",
+      "parentNote": "学校への相談とともに、脅迫や暴力・恐喝などが疑われる場合は警察等にも相談します。子ども同士の話し合いだけで終わらせず、登下校や次の登校時の安全を大人が具体的に確保してください。",
+      "childPromise": "お金をわたしたあとでも、助けをたのむ。",
+      "adultPromise": "子どもだけで解決させず、安全を確保する。",
+      "revisitQuestions": [
+        "はじめの大人に助けてもらえなかったら、つぎはだれ？"
+      ],
+      "practice": "「お金をもってきてと言われて、こわい」と伝えてみよう。",
+      "contentNote": "子ども用の場面は、話し合うために組み立てたものです。特定事件の再現ではありません。実際の事件の概要と出典は、大人向けの欄で確認できます。",
+      "contentType": "safety-practice",
+      "child": {
+        "title": "「お[金|かね]をもってきて」と[言|い]われた。",
+        "coverLines": [
+          "「お[金|かね]をもってきて」",
+          "と[言|い]われた。"
+        ],
+        "description": "[要求|ようきゅう]をひとりでかかえず、[学校|がっこう]や[相談先|そうだんさき]につなぐ。",
+        "introTitle": "「お[金|かね]をもってきて」と[言|い]われた。",
+        "intro": "[友だち|ともだち]や[先輩|せんぱい]に、お[金|かね]やものをもってくるよう[言|い]われた。ことわるのがこわい。",
+        "questionTitle": "はなせる [相手|あいて]",
+        "question": "じぶんだけで[何|なん]とかする[前|まえ]に、だれと[考|かんが]える？",
+        "choices": [
+          {
+            "label": "[学校|がっこう]のたよれる[大人|おとな]",
+            "feedback": "いつ、どこでこまっているか、[話|はな]せることからでいいよ。"
+          },
+          {
+            "label": "[家|いえ]の[大人|おとな]や[相談先|そうだんさき]",
+            "feedback": "[学校|がっこう]では[言|い]いづらいことも、はなしていいよ。"
+          },
+          {
+            "label": "まだ、わからない",
+            "feedback": "いま[決|き]めなくても、だいじょうぶ。いっしょに[考|かんが]えても、パスしてもいいよ。"
+          }
+        ],
+        "insightTitle": "わたしたあとでも、[相談|そうだん]できる。",
+        "insightBody": "お[金|かね]をわたしたあとでも、[助|たす]けをたのむ。",
+        "revealLabel": "ためしてみる",
+        "beforeLabel": "どうしよう。",
+        "afterLabel": "いっしょに。",
+        "parentQuestion": "[子|こ]どもだけで[相手|あいて]と[話|はな]し[合|あ]わせずに[守|まも]れる？",
+        "childPromise": "お[金|かね]をわたしたあとでも、[助|たす]けをたのむ。",
+        "adultPromise": "[子|こ]どもだけで[解決|かいけつ]させず、[安全|あんぜん]を[確保|かくほ]する。",
+        "practice": "「お[金|かね]をもってきてと[言|い]われて、こわい」と[伝|つた]えてみよう。",
+        "revisitQuestions": [
+          "はじめの[大人|おとな]に[助|たす]けてもらえなかったら、つぎはだれ？"
+        ]
+      }
+    },
+    {
+      "id": "help-friend",
+      "practiceId": "help-friend",
+      "caseIds": [
+        "hyogo-2013-bullying-assault",
+        "hokkaido-2025-altered-images"
+      ],
+      "caseId": "hyogo-2013-bullying-assault",
+      "referenceCaseIds": [],
+      "category": "school",
+      "categoryLabel": "[学校|がっこう]と[友だち|ともだち]",
+      "title": "友だちの「こまった」。",
+      "shortTitle": "友だちの「こまった」。",
+      "description": "友だちをせめずに聞き、大人につなぐ。",
+      "kicker": "おとなに、つなごう。",
+      "color": "yellow",
+      "art": "hand",
+      "ageLabel": "小学生から・安心できる大人と",
+      "ageGroup": "elementary",
+      "scenario": "友だちが「いやなことをされている」とはなしてくれた。じぶんもどうしたらいいかわからない。",
+      "question": "ひとりで助けようとするより、だれにつなげる？",
+      "answerIdeas": [
+        "「はなしてくれて、ありがとう」",
+        "「いっしょに大人にはなそう」",
+        "まだ、わからない"
+      ],
+      "hints": [
+        "友だちのこまった話を、大人につなぐ。",
+        "話した子も、聞いた子も守る。"
+      ],
+      "parentQuestion": "相談を聞いた子どもも、いっしょに守れる？",
+      "parentNote": "子どもに加害者への対決や仲裁を任せません。被害画像やうわさを友人間で転送しないよう伝え、必要な大人への相談を手伝います。相談者の話を本人に不利益な形で広めないでください。",
+      "childPromise": "友だちのこまった話を、大人につなぐ。",
+      "adultPromise": "話した子も、聞いた子も守る。",
+      "revisitQuestions": [
+        "グループでいやな画像がきたら、だれにしらせよう？"
+      ],
+      "practice": "えらんだことばを読むか、画面を指でさしてみよう。",
+      "contentNote": "子ども用の場面は、話し合うために組み立てたものです。特定事件の再現ではありません。実際の事件の概要と出典は、大人向けの欄で確認できます。",
+      "contentType": "safety-practice",
+      "child": {
+        "title": "[友だち|ともだち]の「こまった」。",
+        "coverLines": [
+          "[友だち|ともだち]の",
+          "「こまった」。"
+        ],
+        "description": "[友だち|ともだち]をせめずに[聞|き]き、[大人|おとな]につなぐ。",
+        "introTitle": "[友だち|ともだち]の「こまった」。",
+        "intro": "[友だち|ともだち]が「いやなことをされている」とはなしてくれた。じぶんもどうしたらいいかわからない。",
+        "questionTitle": "[返|かえ]す ことば",
+        "question": "ひとりで[助|たす]けようとするより、だれにつなげる？",
+        "choices": [
+          {
+            "label": "「はなしてくれて、ありがとう」",
+            "feedback": "[友だち|ともだち]の[話|はなし]を、うたがったりせめたりしなくていいよ。"
+          },
+          {
+            "label": "「いっしょに[大人|おとな]にはなそう」",
+            "feedback": "じぶんだけで[解決|かいけつ]しようとしなくていいよ。"
+          },
+          {
+            "label": "まだ、わからない",
+            "feedback": "いま[決|き]めなくても、だいじょうぶ。いっしょに[考|かんが]えても、パスしてもいいよ。"
+          }
+        ],
+        "insightTitle": "おとなに、つなごう。",
+        "insightBody": "[友だち|ともだち]のこまった[話|はなし]を、[大人|おとな]につなぐ。",
+        "revealLabel": "ためしてみる",
+        "beforeLabel": "どうしよう。",
+        "afterLabel": "いっしょに。",
+        "parentQuestion": "[相談|そうだん]を[聞|き]いた[子|こ]どもも、いっしょに[守|まも]れる？",
+        "childPromise": "[友だち|ともだち]のこまった[話|はなし]を、[大人|おとな]につなぐ。",
+        "adultPromise": "[話|はな]した[子|こ]も、[聞|き]いた[子|こ]も[守|まも]る。",
+        "practice": "えらんだことばを[読|よ]むか、[画面|がめん]を[指|ゆび]でさしてみよう。",
+        "revisitQuestions": [
+          "グループでいやな[画像|がぞう]がきたら、だれにしらせよう？"
+        ]
+      }
+    },
+    {
+      "id": "tell-another",
+      "practiceId": "tell-another",
+      "caseIds": [
+        "matsudo-2017",
+        "miyagi-2008-train-filming",
+        "chiba-2010-train-touching",
+        "aichi-2000-peer-extortion",
+        "hyogo-2013-bullying-assault",
+        "fukuoka-2019-family-abuse",
+        "kanagawa-2016-runaway-exploitation",
+        "osaka-2016-disguised-job",
+        "npa-training-changing-room",
+        "npa-training-position-pressure",
+        "shiga-2022-shelter-lure",
+        "kumamoto-2021-exploitation",
+        "us-2008-foster-identity"
+      ],
+      "caseId": "matsudo-2017",
+      "referenceCaseIds": [],
+      "category": "support",
+      "categoryLabel": "たすけのたのみ[方|かた]",
+      "title": "つぎの人に、はなしていい。",
+      "shortTitle": "つぎの人に、はなしていい。",
+      "description": "べつの大人と外の相談先を思いうかべる。",
+      "kicker": "つぎの人に、はなしていい。",
+      "color": "yellow",
+      "art": "hand",
+      "ageLabel": "小学生から・ひとりでも確認できます",
+      "ageGroup": "elementary",
+      "scenario": "こまったことを大人にはなしたけれど、聞いてもらえなかった。まだこまっている。",
+      "question": "さいしょの人が助けてくれなかったら、つぎは？",
+      "answerIdeas": [
+        "べつの先生や保健室の人",
+        "学校の外の相談先",
+        "まだ、わからない"
+      ],
+      "hints": [
+        "たすけがいるときは、べつの人にもはなしていい。",
+        "家や学校の外の相談先も教える。"
+      ],
+      "parentQuestion": "自分だけを相談先にしない準備はある？",
+      "parentNote": "相談先へのアクセスを保護者の許可だけに依存させないでください。子ども本人が使える外部窓口を示し、今すぐ危険がある場合は緊急の助けにつなぎます。",
+      "childPromise": "たすけがいるときは、べつの人にもはなしていい。",
+      "adultPromise": "家や学校の外の相談先も教える。",
+      "revisitQuestions": [
+        "はなしにくいときは、文字や画面でどう伝える？"
+      ],
+      "practice": "「まだこまっている。たすけてほしい」と言ってみよう。",
+      "contentNote": "子ども用の場面は、話し合うために組み立てたものです。特定事件の再現ではありません。実際の事件の概要と出典は、大人向けの欄で確認できます。 大人向けの関連事件には、子どもが亡くなった事例を含みます。詳しい被害の描写は掲載していません。",
+      "contentType": "safety-practice",
+      "child": {
+        "title": "つぎの[人|ひと]に、はなしていい。",
+        "coverLines": [
+          "つぎの[人|ひと]に、",
+          "はなしていい。"
+        ],
+        "description": "べつの[大人|おとな]と[外|そと]の[相談先|そうだんさき]を[思|おも]いうかべる。",
+        "introTitle": "つぎの[人|ひと]に、はなしていい。",
+        "intro": "こまったことを[大人|おとな]にはなしたけれど、[聞|き]いてもらえなかった。まだこまっている。",
+        "questionTitle": "つぎの [相談先|そうだんさき]",
+        "question": "さいしょの[人|ひと]が[助|たす]けてくれなかったら、つぎは？",
+        "choices": [
+          {
+            "label": "べつの[先生|せんせい]や[保健室|ほけんしつ]の[人|ひと]",
+            "feedback": "さいしょとちがう[人|ひと]に、[何度|なんど]はなしてもいいよ。"
+          },
+          {
+            "label": "[学校|がっこう]の[外|そと]の[相談先|そうだんさき]",
+            "feedback": "[電話|でんわ]で[話|はなし]をきいてもらう[方法|ほうほう]もあるよ。"
+          },
+          {
+            "label": "まだ、わからない",
+            "feedback": "いま[決|き]めなくても、だいじょうぶ。いっしょに[考|かんが]えても、パスしてもいいよ。"
+          }
+        ],
+        "insightTitle": "つぎの[人|ひと]に、はなしていい。",
+        "insightBody": "たすけがいるときは、べつの[人|ひと]にもはなしていい。",
+        "revealLabel": "ためしてみる",
+        "beforeLabel": "どうしよう。",
+        "afterLabel": "いっしょに。",
+        "parentQuestion": "[自分|じぶん]だけを[相談先|そうだんさき]にしない[準備|じゅんび]はある？",
+        "childPromise": "たすけがいるときは、べつの[人|ひと]にもはなしていい。",
+        "adultPromise": "[家|いえ]や[学校|がっこう]の[外|そと]の[相談先|そうだんさき]も[教|おし]える。",
+        "practice": "「まだこまっている。たすけてほしい」と[言|い]ってみよう。",
+        "revisitQuestions": [
+          "はなしにくいときは、[文字|もじ]や[画面|がめん]でどう[伝|つた]える？"
+        ]
+      }
+    },
+    {
+      "id": "home-help",
+      "practiceId": "home-help",
+      "caseIds": [
+        "fukuoka-2019-family-abuse",
+        "kanagawa-2016-runaway-exploitation",
+        "shiga-2022-shelter-lure"
+      ],
+      "caseId": "fukuoka-2019-family-abuse",
+      "referenceCaseIds": [],
+      "category": "support",
+      "categoryLabel": "たすけのたのみ[方|かた]",
+      "title": "家のことも、はなしていい。",
+      "shortTitle": "家のことも、はなしていい。",
+      "description": "家の外の相談先につながる方法を知る。",
+      "kicker": "家の外にも、たよれる人。",
+      "color": "yellow",
+      "art": "hand",
+      "ageLabel": "小学生から・ひとりでも確認できます",
+      "ageGroup": "elementary",
+      "scenario": "家でこわいことがあった。家の人には、はなしにくい。",
+      "question": "家の外で、話をきいてくれる人は？",
+      "answerIdeas": [
+        "学校の先生や保健室の人",
+        "児童相談所などの相談先",
+        "まだ、わからない"
+      ],
+      "hints": [
+        "家のことでも、こわいときははなしていい。",
+        "子どもが安全にはなせる人や場所につなぐ。"
+      ],
+      "parentQuestion": "家のことでも、子どもが外へ相談できる？",
+      "parentNote": "怖い相手と一緒に練習する必要はありません。信頼できる大人や専門機関と安全な環境で行います。児童相談所の189は虐待に関する通告・相談窓口で、今すぐ危険がある場合は110番等の緊急対応を優先します。",
+      "childPromise": "家のことでも、こわいときははなしていい。",
+      "adultPromise": "子どもが安全にはなせる人や場所につなぐ。",
+      "revisitQuestions": [
+        "学校がお休みの日は、どこに相談できる？"
+      ],
+      "practice": "「家でこわいことがある。はなしをきいて」を指でさそう。",
+      "contentNote": "子ども用の場面は、話し合うために組み立てたものです。特定事件の再現ではありません。実際の事件の概要と出典は、大人向けの欄で確認できます。",
+      "contentType": "safety-practice",
+      "child": {
+        "title": "[家|いえ]のことも、はなしていい。",
+        "coverLines": [
+          "[家|いえ]のことも、",
+          "はなしていい。"
+        ],
+        "description": "[家|いえ]の[外|そと]の[相談先|そうだんさき]につながる[方法|ほうほう]を[知|し]る。",
+        "introTitle": "[家|いえ]のことも、はなしていい。",
+        "intro": "[家|いえ]でこわいことがあった。[家|いえ]の[人|ひと]には、はなしにくい。",
+        "questionTitle": "[家|いえ]の[外|そと]で たよる[人|ひと]",
+        "question": "[家|いえ]の[外|そと]で、[話|はなし]をきいてくれる[人|ひと]は？",
+        "choices": [
+          {
+            "label": "[学校|がっこう]の[先生|せんせい]や[保健室|ほけんしつ]の[人|ひと]",
+            "feedback": "[家|いえ]では[言|い]えないことも、はなしていいよ。"
+          },
+          {
+            "label": "[児童相談所|じどうそうだんじょ]などの[相談先|そうだんさき]",
+            "feedback": "[家|いえ]の[大人|おとな]に[話|はな]すのがこわいときも、[相談|そうだん]できるよ。"
+          },
+          {
+            "label": "まだ、わからない",
+            "feedback": "いま[決|き]めなくても、だいじょうぶ。いっしょに[考|かんが]えても、パスしてもいいよ。"
+          }
+        ],
+        "insightTitle": "[家|いえ]の[外|そと]にも、たよれる[人|ひと]。",
+        "insightBody": "[家|いえ]のことでも、こわいときははなしていい。",
+        "revealLabel": "ためしてみる",
+        "beforeLabel": "どうしよう。",
+        "afterLabel": "いっしょに。",
+        "parentQuestion": "[家|いえ]のことでも、[子|こ]どもが[外|そと]へ[相談|そうだん]できる？",
+        "childPromise": "[家|いえ]のことでも、こわいときははなしていい。",
+        "adultPromise": "[子|こ]どもが[安全|あんぜん]にはなせる[人|ひと]や[場所|ばしょ]につなぐ。",
+        "practice": "「[家|いえ]でこわいことがある。はなしをきいて」を[指|ゆび]でさそう。",
+        "revisitQuestions": [
+          "[学校|がっこう]がお[休|やす]みの[日|ひ]は、どこに[相談|そうだん]できる？"
+        ]
+      }
+    },
+    {
+      "id": "recruitment-check",
+      "practiceId": "recruitment-check",
+      "caseIds": [
+        "osaka-2023-cosplay",
+        "myanmar-2024-job-coercion"
+      ],
+      "caseId": "osaka-2023-cosplay",
+      "referenceCaseIds": [
+        "japan-undated-job-threat-rescue"
+      ],
+      "category": "teens",
+      "categoryLabel": "[中高生|ちゅうこうせい]へ",
+      "title": "その仕事、ひとりで決めない。",
+      "shortTitle": "その仕事、ひとりで決めない。",
+      "description": "仕事の募集をたしかめ、脅されたらすぐ警察に相談する。",
+      "kicker": "応募したあとも、相談できる。",
+      "color": "yellow",
+      "art": "phone",
+      "ageLabel": "中高生から・安心できる大人と",
+      "ageGroup": "teen",
+      "scenario": "SNSで「かんたん・高収入」という仕事をみつけた。身分証や家族の情報を求められた。",
+      "question": "応募の前も、応募したあとも、だれに相談できる？",
+      "answerIdeas": [
+        "たよれる大人に募集を見せる",
+        "警察に相談する",
+        "まだ、わからない"
+      ],
+      "hints": [
+        "応募したあとでも、すぐに助けをたのむ。",
+        "子どもをひとりで交渉させず、警察に相談する。"
+      ],
+      "parentQuestion": "応募したと聞いたら、せめるより先に相談につなげる？",
+      "parentNote": "中高生向けです。金銭や身分証を渡した後でも警察へ相談します。仕事内容が不明なのに著しく高い報酬を示す募集や、海外へ誘導する募集にも注意します。安全確保・保護の判断は警察につなぎ、子どもや保護者だけで相手と交渉しません。 #9110の相談受付時間は地域で異なります。今すぐ警察官に来てほしい場合は110番です。",
+      "childPromise": "応募したあとでも、すぐに助けをたのむ。",
+      "adultPromise": "子どもをひとりで交渉させず、警察に相談する。",
+      "revisitQuestions": [
+        "知りあいからの紹介でも、どこをたしかめる？"
+      ],
+      "practice": "「応募したら、こわくなった。いっしょに相談したい」とはなそう。",
+      "contentNote": "子ども用の場面は、話し合うために組み立てたものです。特定事件の再現ではありません。実際の事件の概要と出典は、大人向けの欄で確認できます。",
+      "contentType": "safety-practice",
+      "child": {
+        "title": "その[仕事|しごと]、ひとりで[決|き]めない。",
+        "coverLines": [
+          "その[仕事|しごと]、",
+          "ひとりで[決|き]めない。"
+        ],
+        "description": "[仕事|しごと]の[募集|ぼしゅう]をたしかめ、[脅|おど]されたらすぐ[警察|けいさつ]に[相談|そうだん]する。",
+        "introTitle": "その[仕事|しごと]、ひとりで[決|き]めない。",
+        "intro": "SNSで「かんたん・[高収入|こうしゅうにゅう]」という[仕事|しごと]をみつけた。[身分証|みぶんしょう]や[家族|かぞく]の[情報|じょうほう]を[求|もと]められた。",
+        "questionTitle": "いま たのむ[先|さき]",
+        "question": "[応募|おうぼ]の[前|まえ]も、[応募|おうぼ]したあとも、だれに[相談|そうだん]できる？",
+        "choices": [
+          {
+            "label": "たよれる[大人|おとな]に[募集|ぼしゅう]を[見|み]せる",
+            "feedback": "[高|たか]い[報酬|ほうしゅう]だけで[決|き]めず、[内容|ないよう]をたしかめよう。"
+          },
+          {
+            "label": "[警察|けいさつ]に[相談|そうだん]する",
+            "feedback": "[応募|おうぼ]したあとや、[脅|おど]されているときも[相談|そうだん]していいよ。"
+          },
+          {
+            "label": "まだ、わからない",
+            "feedback": "いま[決|き]めなくても、だいじょうぶ。いっしょに[考|かんが]えても、パスしてもいいよ。"
+          }
+        ],
+        "insightTitle": "[応募|おうぼ]したあとも、[相談|そうだん]できる。",
+        "insightBody": "[応募|おうぼ]したあとでも、すぐに[助|たす]けをたのむ。",
+        "revealLabel": "ためしてみる",
+        "beforeLabel": "どうしよう。",
+        "afterLabel": "いっしょに。",
+        "parentQuestion": "[応募|おうぼ]したと[聞|き]いたら、せめるより[先|さき]に[相談|そうだん]につなげる？",
+        "childPromise": "[応募|おうぼ]したあとでも、すぐに[助|たす]けをたのむ。",
+        "adultPromise": "[子|こ]どもをひとりで[交渉|こうしょう]させず、[警察|けいさつ]に[相談|そうだん]する。",
+        "practice": "「[応募|おうぼ]したら、こわくなった。いっしょに[相談|そうだん]したい」とはなそう。",
+        "revisitQuestions": [
+          "[知|し]りあいからの[紹介|しょうかい]でも、どこをたしかめる？"
+        ]
+      }
+    },
+    {
+      "id": "emergency-call",
+      "practiceId": "emergency-call",
+      "caseIds": [
+        "fukuoka-2013-child-left-car"
+      ],
+      "caseId": "fukuoka-2013-child-left-car",
+      "referenceCaseIds": [],
+      "category": "support",
+      "categoryLabel": "たすけのたのみ[方|かた]",
+      "title": "たすけをよぶ、はじめの言葉。",
+      "shortTitle": "たすけをよぶ、はじめの言葉。",
+      "description": "助けの種類と場所を、わかる範囲で伝える。",
+      "kicker": "わかることから、はなそう。",
+      "color": "yellow",
+      "art": "hand",
+      "ageLabel": "小学生から・安心できる大人と",
+      "ageGroup": "elementary",
+      "scenario": "すぐにたすけてほしいことがあった。電話では、なにをはなせばいいのかな。",
+      "question": "住所がわからなくても、場所を伝える方法は？",
+      "answerIdeas": [
+        "警察に、すぐきてほしい",
+        "救急車や消防車がほしい",
+        "まだ、わからない"
+      ],
+      "hints": [
+        "わかることから、たすけてほしいと伝える。",
+        "子どもが使える連絡の方法を用意する。"
+      ],
+      "parentQuestion": "子どもが使える連絡の方法を用意している？",
+      "parentNote": "練習で110番や119番へ実際に電話しません。警察官にすぐ来てほしい事件等は110番、救急車・消防車が必要な場合は119番です。住所が不明でも店舗や建物などの目印を伝え、係員の質問にわかる範囲で答えます。追跡や撮影のために危険な場所へ戻らせません。乳幼児の放置などは大人が予防し対応する問題であり、子どもがこの練習をできれば防げるとは扱いません。",
+      "childPromise": "わかることから、たすけてほしいと伝える。",
+      "adultPromise": "子どもが使える連絡の方法を用意する。",
+      "revisitQuestions": [
+        "じぶんの電話がつながらないときは、だれにたのもう？"
+      ],
+      "practice": "電話をかけずに「○○にいます」と、場所の伝え方をためそう。",
+      "contentNote": "子ども用の場面は、話し合うために組み立てたものです。特定事件の再現ではありません。実際の事件の概要と出典は、大人向けの欄で確認できます。 練習で110番や119番へ実際に電話はかけません。乳幼児の放置を防ぐ責任は大人にあります。",
+      "contentType": "safety-practice",
+      "child": {
+        "title": "たすけをよぶ、はじめの[言葉|ことば]。",
+        "coverLines": [
+          "たすけをよぶ、",
+          "はじめの[言葉|ことば]。"
+        ],
+        "description": "[助|たす]けの[種類|しゅるい]と[場所|ばしょ]を、わかる[範囲|はんい]で[伝|つた]える。",
+        "introTitle": "たすけをよぶ、はじめの[言葉|ことば]。",
+        "intro": "すぐにたすけてほしいことがあった。[電話|でんわ]では、なにをはなせばいいのかな。",
+        "questionTitle": "どの[助|たす]けを よぶ？",
+        "question": "[住所|じゅうしょ]がわからなくても、[場所|ばしょ]を[伝|つた]える[方法|ほうほう]は？",
+        "choices": [
+          {
+            "label": "[警察|けいさつ]に、すぐきてほしい",
+            "feedback": "[警察|けいさつ]の[助|たす]けをいそぐときは110[番|ばん]。[何|なに]があったか、わかることから[伝|つた]えよう。"
+          },
+          {
+            "label": "[救急車|きゅうきゅうしゃ]や[消防車|しょうぼうしゃ]がほしい",
+            "feedback": "[救急車|きゅうきゅうしゃ]や[消防車|しょうぼうしゃ]がいるときは119[番|ばん]。[今|いま]の[場所|ばしょ]と[様子|ようす]を[伝|つた]えよう。"
+          },
+          {
+            "label": "まだ、わからない",
+            "feedback": "いま[決|き]めなくても、だいじょうぶ。いっしょに[考|かんが]えても、パスしてもいいよ。"
+          }
+        ],
+        "insightTitle": "わかることから、はなそう。",
+        "insightBody": "わかることから、たすけてほしいと[伝|つた]える。",
+        "revealLabel": "ためしてみる",
+        "beforeLabel": "どうしよう。",
+        "afterLabel": "いっしょに。",
+        "parentQuestion": "[子|こ]どもが[使|つか]える[連絡|れんらく]の[方法|ほうほう]を[用意|ようい]している？",
+        "childPromise": "わかることから、たすけてほしいと[伝|つた]える。",
+        "adultPromise": "[子|こ]どもが[使|つか]える[連絡|れんらく]の[方法|ほうほう]を[用意|ようい]する。",
+        "practice": "[電話|でんわ]をかけずに「○○にいます」と、[場所|ばしょ]の[伝|つた]え[方|かた]をためそう。",
+        "revisitQuestions": [
+          "じぶんの[電話|でんわ]がつながらないときは、だれにたのもう？"
+        ]
+      }
+    }
+  ]
+}

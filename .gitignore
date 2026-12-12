@@ -1,0 +1,4 @@
+launch-dist/
+launch-dist-*/
+dist/__qa*
+.DS_Store

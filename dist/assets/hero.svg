@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="650" height="480" viewBox="0 0 650 480" fill="none" role="img" aria-labelledby="hero-title">
+  <title id="hero-title">テーブルを囲んで会話カードについて話す親子</title>
+  <path d="M114 129C148 74 221 67 277 84C333 101 376 72 438 86C518 105 565 173 563 245C560 328 510 388 421 408C336 427 257 408 187 404C105 400 64 343 67 272C70 210 80 183 114 129Z" fill="#F1DF83" fill-opacity=".28"/>
+  <path d="M104 326C88 280 103 222 142 204" stroke="#CBDCC8" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 11"/>
+  <path d="M532 210C548 231 552 253 545 274" stroke="#D6C9EF" stroke-width="3" stroke-linecap="round"/>
+  <g stroke="#24463E" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M112 77C110 53 131 41 158 39L224 42C251 43 265 57 262 79C260 98 242 108 220 108L208 127L196 107L153 109C127 108 113 97 112 77Z" fill="#D6C9EF"/>
+    <path d="M151 75C163 65 179 68 187 81C196 66 212 67 222 75" stroke-width="3.7"/>
+    <path d="M327 58C347 43 387 44 423 47C452 49 468 62 467 86C466 110 449 124 423 126L391 128L367 150L366 126C336 125 315 111 315 88C315 75 319 65 327 58Z" fill="#FDFCF7"/>
+    <path d="M353 82L367 97L392 71" stroke-width="4.5"/>
+    <path d="M410 79H434M410 93H428" stroke-width="3"/>
+  </g>
+  <path d="M153 293C153 269 164 247 186 237L235 236C264 245 283 265 287 299L290 365L147 369L153 293Z" fill="#CBDCC8" stroke="#24463E" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M198 223L198 245C207 257 223 257 232 244L230 218" fill="#EFC6A8" stroke="#24463E" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M177 167C184 146 211 137 235 148C255 158 263 179 257 200C254 212 247 231 231 239C212 248 190 235 181 221C171 205 169 187 177 167Z" fill="#EFC6A8" stroke="#24463E" stroke-width="3.5"/>
+  <path d="M181 197C170 195 166 186 170 173C174 151 193 139 212 139C236 136 254 148 258 169C244 175 225 168 213 158C208 177 194 185 181 184V197Z" fill="#24463E"/>
+  <path d="M178 199C170 194 166 201 170 209C172 214 177 216 183 214" fill="#EFC6A8" stroke="#24463E" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="239" cy="193" r="2.7" fill="#24463E"/>
+  <path d="M241 214C234 217 227 215 223 211" stroke="#24463E" stroke-width="2.7" stroke-linecap="round"/>
+  <path d="M393 311C395 290 412 277 439 278C464 275 488 291 494 317L507 367L385 368L393 311Z" fill="#F1DF83" stroke="#24463E" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M433 265L431 286C438 295 452 295 460 285L457 263" fill="#DFAB8F" stroke="#24463E" stroke-width="3.2"/>
+  <path d="M416 209C427 194 449 190 466 204C484 220 486 239 478 256C469 275 448 283 430 271C413 260 405 228 416 209Z" fill="#DFAB8F" stroke="#24463E" stroke-width="3.5"/>
+  <path d="M409 231C399 216 408 198 425 192C444 181 470 189 481 205C488 215 487 228 482 237L471 236C469 224 466 217 458 212C451 221 435 222 422 218L417 235L409 231Z" fill="#24463E"/>
+  <path d="M475 238C482 232 487 239 484 247C482 252 479 253 474 252" fill="#DFAB8F" stroke="#24463E" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="429" cy="241" r="2.6" fill="#24463E"/>
+  <path d="M429 259C436 262 442 258 444 254" stroke="#24463E" stroke-width="2.7" stroke-linecap="round"/>
+  <path d="M143 357L124 447H145L176 363M482 360L508 447H530L516 353" fill="#B98D63" stroke="#24463E" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M88 336C120 309 210 294 321 299C441 294 545 313 563 338L561 358C531 387 437 399 324 395C209 400 110 380 87 354L88 336Z" fill="#BE9068" stroke="#24463E" stroke-width="3.5"/>
+  <path d="M88 336C117 305 220 292 326 299C438 294 535 309 563 338C557 364 458 383 325 379C211 384 111 362 88 336Z" fill="#E9B994" stroke="#24463E" stroke-width="3.5"/>
+  <path d="M139 349C164 354 190 357 212 357M460 352L497 345" stroke="#B98D63" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M185 280C185 300 195 321 216 332C231 341 256 345 282 346L290 329L235 309L228 281" fill="#CBDCC8" stroke="#24463E" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M281 329C288 326 299 326 306 331L319 335C323 339 320 343 316 343L301 340C316 347 311 353 304 351L286 347L280 344" fill="#EFC6A8" stroke="#24463E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M460 309C458 325 442 340 422 341L391 339L388 323L424 319L428 303" fill="#F1DF83" stroke="#24463E" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M391 323L380 319L366 322C359 324 360 329 366 330L375 329L367 334C363 338 367 342 373 340L390 339" fill="#DFAB8F" stroke="#24463E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M298 344L345 334L367 356L320 367L298 344Z" fill="#D6C9EF" stroke="#24463E" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M302 339L348 329L370 350L323 361L302 339Z" fill="#FDFCF7" stroke="#24463E" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M323 342L331 348L347 338" stroke="#24463E" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M120 292L127 321C134 326 149 326 155 320L161 292" fill="#E8947C" stroke="#24463E" stroke-width="3" stroke-linejoin="round"/>
+  <ellipse cx="140" cy="291" rx="21" ry="6" fill="#F3C4AD" stroke="#24463E" stroke-width="3"/>
+  <path d="M140 289V255M140 271C125 271 116 259 119 247C132 247 141 256 140 271ZM141 261C142 247 152 239 164 242C163 254 154 262 141 261Z" fill="#CBDCC8" stroke="#24463E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M518 125L522 136L533 140L522 144L518 155L514 144L503 140L514 136L518 125Z" fill="#E8947C"/>
+  <circle cx="93" cy="184" r="5" fill="#E8947C"/>
+  <circle cx="555" cy="305" r="4" fill="#24463E"/>
+</svg>

@@ -1,0 +1,58 @@
+name: Publish mosimo to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: read
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v6
+      - name: Set up Node
+        uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Read Pages configuration
+        if: github.event.repository.private == false
+        id: pages
+        uses: actions/configure-pages@v5
+      - name: Check content and routes
+        run: node scripts/check-content.mjs
+      - name: Build static launch pages
+        env:
+          BASE_URL: ${{ steps.pages.outputs.base_url || 'https://djnaoyaman.github.io/mosimo/' }}
+        run: node scripts/build-launch.mjs
+      - name: Check launch output
+        run: node scripts/check-launch.mjs
+      - name: Upload static pages
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: launch-dist
+  deploy:
+    if: github.event.repository.private == false
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="200" viewBox="0 0 300 200" fill="none" role="img" aria-labelledby="phone-title">
+  <title id="phone-title">スマートフォンと会話の吹き出し</title>
+  <path d="M79 33C112 19 142 32 169 28C206 22 241 50 246 89C252 130 230 170 192 180C159 189 130 172 100 174C63 175 39 145 43 111C45 81 50 46 79 33Z" fill="#D6C9EF" fill-opacity=".6"/>
+  <g transform="rotate(-10 128 103)" stroke="#24463E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="87" y="34" width="82" height="133" rx="13" fill="#24463E"/>
+    <rect x="94" y="43" width="68" height="108" rx="7" fill="#FCFBF6"/>
+    <path d="M115 43H141L137 49H119L115 43Z" fill="#24463E" stroke-width="2"/>
+    <path d="M121 158H136" stroke="#FCFBF6"/>
+    <path d="M107 69H149M107 79H135" stroke="#CBDCC8" stroke-width="5"/>
+    <path d="M105 96H147V128H105V96Z" fill="#F1DF83" stroke-width="2.4"/>
+    <path d="M110 121L120 111L129 118L138 107L144 121" stroke-width="2.4"/>
+    <circle cx="117" cy="104" r="3" fill="#24463E" stroke="none"/>
+  </g>
+  <path d="M171 52C179 43 200 42 216 45C231 46 241 56 239 70C238 84 225 92 210 91L195 90L180 104L179 89C165 86 158 76 161 66C162 59 165 56 171 52Z" fill="#F1DF83" stroke="#24463E" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="183" cy="67" r="3" fill="#24463E"/>
+  <circle cx="199" cy="67" r="3" fill="#24463E"/>
+  <circle cx="215" cy="67" r="3" fill="#24463E"/>
+  <path d="M210 127L215 138L227 141L215 145L210 157L206 145L195 141L206 138L210 127Z" fill="#E8947C"/>
+  <path d="M59 72L68 75M66 56L73 62" stroke="#24463E" stroke-width="3" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="200" viewBox="0 0 300 200" fill="none" role="img" aria-labelledby="car-title">
+  <title id="car-title">車と確認を表す吹き出し</title>
+  <path d="M73 46C104 26 137 36 168 30C205 22 246 44 251 84C255 119 236 163 201 176C164 189 139 172 109 175C68 179 43 149 44 116C45 85 49 61 73 46Z" fill="#F1DF83" fill-opacity=".55"/>
+  <path d="M51 153H253" stroke="#24463E" stroke-width="3" stroke-linecap="round"/>
+  <path d="M69 121L80 94C83 87 90 83 101 83L153 85C163 86 169 90 175 99L186 116L217 125C225 127 231 133 230 143L226 151H66L61 143V130C61 126 64 123 69 121Z" fill="#E8947C" stroke="#24463E" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M84 115L92 95L120 96V116L84 115ZM128 96L151 97C155 98 159 100 162 105L169 118L128 117V96Z" fill="#FDFCF7" stroke="#24463E" stroke-width="2.6" stroke-linejoin="round"/>
+  <path d="M127 125H138M67 130H76M219 131L227 134" stroke="#24463E" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="93" cy="147" r="15" fill="#24463E"/>
+  <circle cx="93" cy="147" r="7" fill="#FDFCF7"/>
+  <circle cx="199" cy="147" r="15" fill="#24463E"/>
+  <circle cx="199" cy="147" r="7" fill="#FDFCF7"/>
+  <path d="M190 31C206 28 224 31 233 40C244 52 239 68 228 75C218 81 207 81 199 78L186 90L184 76C171 72 165 61 169 48C172 38 180 33 190 31Z" fill="#CBDCC8" stroke="#24463E" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M187 54L198 64L218 45" stroke="#24463E" stroke-width="3.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M60 63L65 73L76 76L65 80L60 91L56 80L45 76L56 73L60 63Z" fill="#D6C9EF"/>
+  <path d="M112 44L117 50M128 41L129 48" stroke="#24463E" stroke-width="2.6" stroke-linecap="round"/>
+</svg>

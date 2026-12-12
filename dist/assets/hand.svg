@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="200" viewBox="0 0 300 200" fill="none" role="img" aria-labelledby="hand-title">
+  <title id="hand-title">気持ちを伝える手のひらと吹き出し</title>
+  <path d="M69 45C96 25 129 30 158 28C194 24 239 46 245 80C252 118 234 159 204 176C174 190 144 172 116 178C82 183 53 164 48 135C43 102 44 65 69 45Z" fill="#CBDCC8" fill-opacity=".6"/>
+  <g stroke="#24463E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M115 165L108 143C101 133 91 121 83 110C78 103 80 96 85 94C92 92 97 99 105 107L109 110L100 68C98 60 102 55 108 54C114 54 117 59 119 66L126 95L124 49C124 41 128 37 134 38C141 38 143 44 143 50L144 92L149 54C150 47 155 43 161 45C167 46 169 51 167 59L162 99L171 75C174 69 179 67 184 70C188 73 189 78 187 84L174 128C171 139 161 149 157 155L154 168L115 165Z" fill="#EFC6A8"/>
+    <path d="M116 162L158 166L155 181L111 178L116 162Z" fill="#D6C9EF"/>
+    <path d="M124 116C134 110 147 113 152 123" stroke-width="2.5"/>
+    <path d="M211 48C226 47 239 54 240 67C241 79 231 89 217 90L210 89L197 100L195 86C184 82 181 72 184 62C188 52 198 48 211 48Z" fill="#FDFCF7"/>
+    <path d="M201 68C205 63 210 65 212 69C215 64 221 64 224 68C228 73 221 79 213 82C204 77 198 73 201 68Z" fill="#E8947C" stroke-width="2"/>
+  </g>
+  <path d="M76 53L79 62L89 65L79 68L76 78L72 68L63 65L72 62L76 53Z" fill="#F1DF83"/>
+  <path d="M202 131L210 126M207 143L218 144" stroke="#24463E" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="61" cy="133" r="4" fill="#E8947C"/>
+</svg>

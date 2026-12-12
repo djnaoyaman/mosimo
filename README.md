@@ -15,7 +15,11 @@
 
 ## ローンチ版
 
+公開サイトは [もしもの話](https://djnaoyaman.github.io/mosimo/)、ソースは [djnaoyaman/mosimo](https://github.com/djnaoyaman/mosimo) で公開しています。
+
 制作クレジットは **MINA**。「つくったきっかけ」にエッセイ「『気をつけてね』の中身。」を掲載しています。
+
+フッターの制作クレジットとエッセイの署名から、[MINA総合サイト](https://djnaoyaman.github.io/)へ戻れます。
 
 `dist/` はSites確認用のソースです。`node scripts/build-launch.mjs` で、GitHub Pages向けの89ページを `launch-dist/` に生成します。実URLごとのHTML、OGP、Twitterカード、canonical、構造化データ、サイトマップ、robots、404、ホーム画面用アイコンを出力します。追加パッケージは不要です。手順は [公開・運用ガイド](docs/launch.md) を参照してください。
 
@@ -69,6 +73,6 @@ node scripts/check-launch.mjs
 
 会員登録、子どもの氏名・住所・学校・被害体験の入力、録音、位置情報、広告、アクセス解析はありません。練習の回答と確認状況はJavaScriptのメモリだけで保持し、端末への永続保存・サーバーへの送信はしません。再読み込みするとリセットされます。印刷物に個人情報や回答を埋め込みません。
 
-配信サービスのログイン・アクセスログとブラウザー履歴は別です。確認用Sitesの閲覧範囲はオーナー限定です。新規リポジトリ `djnaoyaman/mosimo` は非公開で準備しており、ソースと公開資料に基づく事例データの一般公開は承認後に切り替えます。GitHub Pagesの公開URLはまだ有効化していません。
+配信サービスのログイン・アクセスログとブラウザー履歴は別です。確認用Sitesの閲覧範囲はオーナー限定です。リポジトリ `djnaoyaman/mosimo` では、ソースと公開資料に基づく事例データを一般公開しています。サイトはGitHub Pagesの公開URLから閲覧できます。
 
 静的ページの生成物に含まれる `index, follow` は一般公開用の設定です。確認用Sitesは `noindex` とし、GitHub Actionsは非公開リポジトリからPagesへのデプロイを実行しません。

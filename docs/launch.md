@@ -2,7 +2,9 @@
 
 公開用ファイルを、編集元の `dist/` から `launch-dist/` に生成します。追加パッケージのインストールは不要です。Node.js 22以降で動作し、GitHub ActionsではNode.js 24を使います。
 
-リポジトリ `djnaoyaman/mosimo` は非公開で新規作成しています。GitHub Pagesの予定URLは `https://djnaoyaman.github.io/mosimo/` です。この文書の追加時点ではGitHub Pagesへ公開していません。ソースと事例データの一般公開は承認後に進めます。現時点の表示確認には、既存の確認用Siteを使います。
+2026年12月12日にGitHub Pagesで一般公開しました。公開サイトは [もしもの話](https://djnaoyaman.github.io/mosimo/)、ソースと事例データは公開リポジトリ [djnaoyaman/mosimo](https://github.com/djnaoyaman/mosimo) にあります。確認用Siteは、オーナー限定の確認環境として引き続き使います。
+
+フッターの制作クレジットとエッセイの署名には、[MINA総合サイト](https://djnaoyaman.github.io/)への戻りリンクを掲載しています。
 
 ## 生成するもの
 
@@ -14,7 +16,7 @@
 | 構造化データ | WebSite、WebPage、制作者MINAのPersonをJSON-LDで記載 |
 | 端末のアイコン | SVG、ICO、32 px PNG、Apple用180 px、ホーム画面用192 pxと512 px |
 | 配信用ファイル | `site.webmanifest`、`sitemap.xml`、`robots.txt`、`404.html`、`.nojekyll` |
-| 継続公開 | `main`の更新を検証するActions。非公開リポジトリでは公開処理を省き、公開承認とPages設定後に配信 |
+| 継続公開 | `main`の更新をActionsで検証し、通過したものをGitHub Pagesに自動配信 |
 
 現在のデータでは89ページを生成します。数は内容から計算するため、おはなし・練習・事例を足すと増えます。本文と主要リンクはHTML自体に含まれ、JavaScriptの実行前にも読めます。ページ操作は既存のJavaScriptが引き継ぎます。
 
@@ -44,17 +46,17 @@ python3 -m http.server 4173 --directory launch-dist-preview
 
 ブラウザーで `http://localhost:4173/` を開きます。`file://`での直接表示には対応しません。
 
-## GitHub Pagesの初回公開
+## GitHub Pagesの公開設定
 
-ソースと事例データの一般公開の承認を受けた後に、以下を行います。
+初回公開は完了しています。現在は次の設定と手順で運用します。
 
-1. `djnaoyaman/mosimo`の公開範囲を変更し、このプロジェクトのソースが`main`ブランチにあることを確認します。生成物の`launch-dist/`は登録しません。
+1. 公開リポジトリ `djnaoyaman/mosimo` の`main`ブランチでソースを管理します。生成物の`launch-dist/`は登録しません。
 2. リポジトリのSettings → Pages → Build and deployment → Sourceで`GitHub Actions`を選びます。
-3. Actionsの`Publish mosimo to GitHub Pages`を実行します。設定前の初回pushで実行に失敗していた場合も、設定後に再実行できます。
+3. `main`へのpushで、Actionsの`Publish mosimo to GitHub Pages`が実行されます。手動で配信するときは`Run workflow`を使います。
 4. `build`と`deploy`の完了を確認し、実行結果の`github-pages`環境に表示されたURLを開きます。
 5. トップページ、カードや練習の直接URL、共有画像、404の表示を公開先で確認します。
 
-ワークフローはGitHub公式のActionsのみを使います。非公開リポジトリでは内容確認・生成・出力検証まで実行し、Pagesの設定取得と公開ジョブは実行しません。公開後はPages設定が返す公開URLからcanonicalや共有画像URLを生成します。公開設定とActionsの実行権限が必要です。Pagesを使えるリポジトリの公開範囲は契約プランによって異なります。
+ワークフローはGitHub公式のActionsのみを使い、Pages設定が返す公開URLからcanonicalや共有画像URLを生成します。リポジトリを非公開に変更した場合は、内容確認・生成・出力検証まで実行し、Pagesの設定取得と公開ジョブを省く構成です。公開設定とActionsの実行権限が必要です。Pagesを使えるリポジトリの公開範囲は契約プランによって異なります。
 
 独自ドメインを使う場合は、GitHub Pages側でドメインとDNSを設定し、設定後に再実行してください。ソースにCNAMEを書くだけでは公開設定の代わりになりません。
 
@@ -101,7 +103,7 @@ SNSのプレビューには各サービス側の取得やキャッシュが影�
 
 事例の追加、事実関係や出典の更新、練習の見直しは`docs/editorial.md`と`dist/content.json`を中心に行います。`updatedAt`は内容を確認して更新した日に合わせます。自動の事例収集や自動監修は行いません。
 
-`main`へ更新すると、内容の検証、静的HTML生成、生成物の検証を実行します。公開承認とPages設定が済んだ公開リポジトリでは、検証に通ったものを配信します。失敗した場合はActionsのログを確認し、修正後に更新します。過去の状態へ戻す場合は、Gitの変更をrevertして同じ検証と公開を通します。
+`main`へ更新すると、内容の検証、静的HTML生成、生成物の検証を実行し、通過したものをGitHub Pagesへ配信します。失敗した場合はActionsのログを確認し、修正後に更新します。過去の状態へ戻す場合は、Gitの変更をrevertして同じ検証と公開を通します。
 
 公開先を変更するときは、新しいURLで再生成してください。生成物をそのまま別のパスへ移すだけでは、canonicalや画像URL、ホーム画面の起動先が前のURLのまま残ります。
 

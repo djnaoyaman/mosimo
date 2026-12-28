@@ -34,6 +34,29 @@ jobs:
         env:
           BASE_SHA: ${{ github.event.pull_request.base.sha || github.event.before }}
         run: python3 .mina/release.py
+      - name: Validate routing output against the release and both commits
+        env:
+          LEVEL: ${{ steps.risk.outputs.level }}
+          BASE_SHA: ${{ github.event.pull_request.base.sha || github.event.before }}
+        run: |
+          python3 - <<'PY'
+          import json, os, subprocess
+          from pathlib import Path
+          base, head = os.environ['BASE_SHA'], os.environ['GITHUB_SHA']
+          plan = json.loads((Path(os.environ['RUNNER_TEMP']) / 'mina-risk.json').read_text())
+          level = plan['level']
+          if type(level) is not int or not 1 <= level <= 4 or os.environ['LEVEL'] != str(level):
+              raise SystemExit('Missing or inconsistent routing output')
+          if (plan['base'], plan['head']) != (base, head) or plan['errors'] != []:
+              raise SystemExit('Wrong comparison or unresolved publication errors')
+          reasons = plan['reasons']
+          if not isinstance(reasons, dict) or any(type(x) is not int or not 1 <= x <= level for x in reasons.values()):
+              raise SystemExit('Invalid or downgraded risk level')
+          paths = subprocess.check_output(['git', 'diff', '--no-renames', '--name-only', '-z', base, head])
+          if sorted(os.fsdecode(p) for p in paths.split(b'\0') if p) != plan['source_changes']:
+              raise SystemExit('Routing did not cover the exact source changes')
+          print('Validated release routing', level, base, head)
+          PY
       - name: Regression and failure injection
         if: steps.risk.outputs.level == '4'
         run: |
@@ -48,6 +71,10 @@ jobs:
           python3 -m playwright install-deps chromium webkit
           python3 -m playwright install chromium webkit
           python3 .mina/browser.py
+      - name: Recheck production and PR parents after QA
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 .mina/production.py
       - name: Save audit evidence
         if: always()
         uses: actions/upload-artifact@v4

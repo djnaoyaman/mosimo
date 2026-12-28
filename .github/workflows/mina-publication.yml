@@ -1,0 +1,77 @@
+name: MINA publication guard
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+permissions:
+  contents: read
+  actions: read
+  pull-requests: read
+concurrency:
+  group: mina-guard-${{ github.event.pull_request.number || github.sha }}
+  cancel-in-progress: true
+jobs:
+  publication-contract:
+    name: MINA publication contract
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Verify live deployment and exact PR parents
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 .mina/production.py
+      - run: python3 -m pip install Pillow
+      - name: Compare actual releases, exercise native QA and enforce search-only
+        id: risk
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha || github.event.before }}
+        run: python3 .mina/release.py
+      - name: Regression and failure injection
+        if: steps.risk.outputs.level == '4'
+        run: |
+          python3 .mina/test_risk.py
+          python3 .mina/publish_guard.py --self-test
+      - name: Chromium and WebKit
+        if: steps.risk.outputs.level == '3' || steps.risk.outputs.level == '4'
+        run: |
+          python3 -m pip install playwright==1.62.0
+          python3 -m playwright install --with-deps chromium webkit
+          python3 .mina/browser.py
+      - name: Save audit evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: mina-publication-report
+          path: |
+            ${{ runner.temp }}/mina-publication-report.json
+            ${{ runner.temp }}/mina-risk.json
+          if-no-files-found: warn
+          retention-days: 30
+  verify-public:
+    name: Compare public files after push
+    if: github.event_name == 'push'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Recreate the deployed artifact and verify public bytes
+        env:
+          BASE_URL: https://djnaoyaman.github.io/mosimo/
+        run: |
+          node scripts/check-content.mjs
+          node scripts/build-launch.mjs
+          node scripts/check-launch.mjs
+          python3 .mina/live.py

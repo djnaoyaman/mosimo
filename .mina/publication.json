@@ -1,0 +1,51 @@
+{
+  "version": "2.1.0",
+  "site_url": "https://djnaoyaman.github.io/mosimo/",
+  "source_mode": "generated",
+  "source": [
+    "dist/",
+    "scripts/"
+  ],
+  "public_root": "launch-dist",
+  "analytics_mode": "search-only",
+  "build_commands": [
+    [
+      "node",
+      "scripts/check-content.mjs"
+    ],
+    [
+      "node",
+      "scripts/build-launch.mjs"
+    ],
+    [
+      "node",
+      "scripts/check-launch.mjs"
+    ]
+  ],
+  "exclude": [],
+  "required_files": [
+    "index.html",
+    "sitemap.xml",
+    "robots.txt",
+    "404.html"
+  ],
+  "required_repo_files": [
+    ".github/workflows/pages.yml",
+    "scripts/check-content.mjs",
+    "scripts/build-launch.mjs",
+    "scripts/check-launch.mjs"
+  ],
+  "live_samples": [
+    "about/index.html",
+    "practice/index.html",
+    "sources/index.html",
+    "app.js",
+    "content.json",
+    "styles.css"
+  ],
+  "samples": [
+    "about/index.html",
+    "practice/index.html",
+    "sources/index.html"
+  ]
+}

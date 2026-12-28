@@ -43,7 +43,10 @@ jobs:
         if: steps.risk.outputs.level == '3' || steps.risk.outputs.level == '4'
         run: |
           python3 -m pip install playwright==1.62.0
-          python3 -m playwright install --with-deps chromium webkit
+          for attempt in 1 2; do
+            if timeout 180 python3 -m playwright install --with-deps chromium webkit; then break; fi
+            if [ "$attempt" = 2 ]; then echo 'Browser installation failed'; exit 1; fi
+          done
           python3 .mina/browser.py
       - name: Save audit evidence
         if: always()

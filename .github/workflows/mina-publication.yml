@@ -43,10 +43,10 @@ jobs:
         if: steps.risk.outputs.level == '3' || steps.risk.outputs.level == '4'
         run: |
           python3 -m pip install playwright==1.62.0
-          for attempt in 1 2; do
-            if timeout 180 python3 -m playwright install --with-deps chromium webkit; then break; fi
-            if [ "$attempt" = 2 ]; then echo 'Browser installation failed'; exit 1; fi
-          done
+          # Let apt finish before the browser download starts. Never interrupt dpkg and retry concurrently.
+          echo 'Acquire::Retries "3"; Acquire::http::Timeout "30"; DPkg::Lock::Timeout "90";' | sudo tee /etc/apt/apt.conf.d/90mina-retry
+          python3 -m playwright install-deps chromium webkit
+          python3 -m playwright install chromium webkit
           python3 .mina/browser.py
       - name: Save audit evidence
         if: always()

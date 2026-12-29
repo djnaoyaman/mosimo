@@ -5,8 +5,11 @@
   const site='mosimo', stream='G-H8FLV1B8H1', container='GTM-5C8NB8QH';
   const routes=new Set(/*MINA_ROUTES*/[]);
   const consent='mina:consent:mosimo:v1', preview='mina:mosimo:exclude', disable='ga-disable-'+stream;
-  const denyKeys=['mina:production','mina:opt-out','mina_internal','mina_analytics_disabled','mina.kpp.internal','kpp_internal','mina.kikizake.internal','buncho.analytics.qa','mina:preview','mina_no_track'];
-  const on=x=>/^(1|true|yes|on)$/i.test(x||'');
+  const denyKeys=new Set(['mina:production','mina:opt-out','mina_internal','mina_analytics_disabled','mina.kpp.internal','kpp_internal','mina.kikizake.internal','buncho.analytics.qa','mina:preview','mina_no_track','sanrei_analytics_debug']);
+  const on=x=>/^(1|true|yes|on)$/i.test(String(x??'').trim());
+  const denied=x=>String(x??'').trim().toLowerCase()==='denied';
+  const isInternal=k=>denyKeys.has(k)||/^mina[:_](?:production|preview|internal|opt[-_]?out|no[-_]?track|analytics[-_]?disabled|qa|test|debug)$/i.test(k);
+  const isProduction=k=>isInternal(k)&&!/(?:opt[-_]?out|no[-_]?track|disabled)/i.test(k);
   const norm=()=>location.pathname.replace(/\/index\.html$/,'/');
   const robot=()=>document.querySelector('meta[name="robots" i][content*="noindex" i]');
   const canonical=()=>document.querySelector('link[rel="canonical"]')?.getAttribute('href');
@@ -15,25 +18,48 @@
   let locked=false,ready=false,last='',started=false,stopped=false,failed=false;
   const fields=Object.freeze({site_id:site,site_category:'education',content_group:'site',page_location:origin+root,page_title:'MINA / mosimo',page_referrer:''});
   const privacy={ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',personalization_storage:'denied'};
+  // Check every legacy marker even when another marker blocks measurement already.
+  // Production/test flags persist for the tab when SPA navigation or reload removes them.
+  function forbidden(k,v){
+    k=String(k).trim().toLowerCase();
+    if(isInternal(k)&&on(v)){if(isProduction(k))locked=true;return true;}
+    return k==='analytics_consent'&&denied(v);
+  }
+  function storageBlocked(storage){
+    let blocked=false;
+    for(let i=0;i<storage.length;i++){
+      const k=storage.key(i);
+      if(k!==null&&forbidden(k,storage.getItem(k)))blocked=true;
+    }
+    return blocked;
+  }
+  function cookieBlocked(){
+    let blocked=false;
+    for(const pair of document.cookie.split(';')){
+      const i=pair.indexOf('=');
+      if(i>=0&&forbidden(pair.slice(0,i),pair.slice(i+1)))blocked=true;
+    }
+    return blocked;
+  }
   function observe(){
     try{
       const hash=location.hash||'', params=[new URLSearchParams(location.search),new URLSearchParams(hash.includes('?')?hash.slice(hash.indexOf('?')+1):hash.slice(1))];
-      if(params.some(q=>[...q].some(([k,v])=>/^(qa|debug|preview|test|analytics|release|mina_preview|mina_internal|mina_no_track|gtm|gtag)(?:$|[-_])/i.test(k)||(/^via$/i.test(k)&&/^test$/i.test(v))))||/^#(?:preview|debug|qa|test|gtm_)/i.test(hash))locked=true;
-      if(params.some(q=>[...q].some(([k,v])=>/^(mina_internal|mina_no_track)$/i.test(k)&&v==='1'))) {locked=true;localStorage.setItem('mina:production','1');}
+      if(params.some(q=>[...q].some(([k,v])=>/^(?:qa|debug|preview|test|gtm_)/i.test(k)||/^(qa|debug|preview|test|analytics|release|mina_preview|mina_internal|mina_no_track|gtm|gtag)(?:$|[-_])/i.test(k)||(/^via$/i.test(k)&&/^test$/i.test(v))))||/^#(?:preview|debug|qa|test|gtm_)/i.test(hash))locked=true;
+      if(params.some(q=>[...q].some(([k,v])=>/^(mina_internal|mina_no_track)$/i.test(k)&&on(v)))) {locked=true;localStorage.setItem('mina:production','1');}
       // The public routes do not require a query. Reject any query, even after SPA normalization.
-      if(location.search||hash.includes('?')||sessionStorage.getItem(preview)==='1')locked=true;
+      if(location.search||hash.includes('?')||on(sessionStorage.getItem(preview))||window.__MINA_INTERNAL__)locked=true;
+      const localDeny=storageBlocked(localStorage),sessionDeny=storageBlocked(sessionStorage),cookieDeny=cookieBlocked();
       if(locked)sessionStorage.setItem(preview,'1');
-    }catch{locked=true;}
+      return localDeny||sessionDeny||cookieDeny;
+    }catch{locked=true;return true;}
   }
   function choice(){
-    observe();
+    const legacyDeny=observe();
     try {
-      if(locked||failed||location.origin!==origin||robot()||!routes.has(norm())||canonical()!==origin+norm()||
+      if(locked||legacyDeny||failed||location.origin!==origin||robot()||!routes.has(norm())||canonical()!==origin+norm()||
         window.top!==window.self||navigator.webdriver||/Codex|ChatGPT|Headless|Playwright|Googlebot|Google-InspectionTool|bingbot|crawler|spider/i.test(navigator.userAgent||'')||
-        navigator.globalPrivacyControl||navigator.doNotTrack==='1'||window.doNotTrack==='1'||window.minaOptOut||window.__MINA_INTERNAL__||
-        (window[disable]&&!stopped)||Object.keys(window).some(k=>k.startsWith('ga-disable-')&&k!==disable&&window[k])||
-        [localStorage,sessionStorage].some(s=>denyKeys.some(k=>on(s.getItem(k)))||s.getItem('analytics_consent')==='denied')||
-        document.cookie.split(';').some(pair=>{const [k,v]=pair.trim().split('=');return (denyKeys.includes(k)&&on(v))||(k==='analytics_consent'&&v==='denied');}))return 'blocked';
+        navigator.globalPrivacyControl||on(navigator.doNotTrack)||on(window.doNotTrack)||window.minaOptOut||window.__MINA_INTERNAL__||
+        (window[disable]&&!stopped)||Object.keys(window).some(k=>/^ga-disable-/i.test(k)&&k!==disable&&window[k]))return 'blocked';
       return localStorage.getItem(consent)==='guardian-granted'?'granted':'denied';
     }catch{return 'blocked';}
   }
@@ -74,13 +100,14 @@
   button.addEventListener('click',()=>{refresh();dialog.showModal();});
   dialog.querySelector('[data-mina-close]').addEventListener('click',()=>dialog.close());
   dialog.addEventListener('close',()=>button.focus({preventScroll:true}));
+  function monitor(){if(observe()||locked)stop();}
   window.__minaMosimo=Object.freeze({
-    before:()=>observe(),
+    before:monitor,
     rendered:()=>{ready=true;refresh();},
     invalid:()=>{ready=false;last='';stop();refresh();}
   });
   ['pageshow','storage'].forEach(e=>window.addEventListener(e,refresh));
-  ['hashchange','popstate'].forEach(e=>window.addEventListener(e,observe));
+  ['hashchange','popstate'].forEach(e=>window.addEventListener(e,monitor));
   ['visibilitychange','prerenderingchange'].forEach(e=>document.addEventListener(e,refresh));
   observe();
 })();

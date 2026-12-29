@@ -7,7 +7,7 @@
     "scripts/"
   ],
   "public_root": "launch-dist",
-  "analytics_mode": "search-only",
+  "analytics_mode": "consent",
   "build_commands": [
     [
       "node",

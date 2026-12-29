@@ -1,0 +1,84 @@
+"""Offline-only browser acceptance of the guardian consent contract."""
+from pathlib import Path
+from urllib.parse import urlsplit,unquote
+from playwright.sync_api import sync_playwright
+import json,os,re
+root=Path('launch-dist').resolve()
+manifest=json.loads((root/'.launch-manifest.json').read_text())
+origin='https://djnaoyaman.github.io'
+prefix='/mosimo/'
+allowed={prefix+x['path'] for x in manifest['pages']}
+field={'site_id':'mosimo','site_category':'education','content_group':'site','page_location':origin+prefix,'page_title':'MINA / mosimo','page_referrer':'','send_to':'G-H8FLV1B8H1'}
+def pv(page):
+    return page.evaluate("() => (window.dataLayer||[]).map(a=>Array.from(a)).filter(a=>a[0]==='event').map(a=>[a[1],a[2]])")
+def init(ctx,grant=False,extra=''):
+    # Never use a live request. The origin is virtual and all network is fulfilled or aborted.
+    ctx.add_init_script("Object.defineProperty(navigator,'webdriver',{get:()=>false,configurable:true});"+("localStorage.setItem('mina:consent:mosimo:v1','guardian-granted');" if grant else '')+extra)
+def suite(engine,width):
+    launch={'executable_path':'/tmp/chromium','args':['--no-sandbox']} if engine.name=='chromium' and os.environ.get('MINA_LOCAL_CHROMIUM') else {}
+    br=engine.launch(**launch)
+    def context(grant=False,extra=''):
+        ctx=br.new_context(viewport={'width':width,'height':840},user_agent='Mozilla/5.0 MINA isolated browser',service_workers='block',reduced_motion='reduce')
+        requests=[]
+        def serve(route):
+            u=urlsplit(route.request.url)
+            if u.netloc=='www.googletagmanager.com':
+                requests.append(route.request.url)
+                return route.fulfill(status=200,content_type='application/javascript',body='/* offline simulated GTM */')
+            if u.netloc!='djnaoyaman.github.io' or not u.path.startswith(prefix):
+                requests.append(route.request.url); return route.abort()
+            path=(root/unquote(u.path[len(prefix):])).resolve()
+            if path.is_dir():path=path/'index.html'
+            if not path.is_relative_to(root) or not path.is_file():return route.fulfill(status=404,body='Missing')
+            return route.fulfill(path=path)
+        ctx.route('**/*',serve);init(ctx,grant,extra);return ctx,requests
+    def go(page,path):
+        page.goto(origin+path,wait_until='load',timeout=15000)
+        page.wait_for_function("() => !!window.__minaMosimo && !document.querySelector('main .loading')",timeout=8000)
+        page.wait_for_timeout(50)
+    ctx,requests=context()
+    page=ctx.new_page()
+    go(page,prefix)
+    assert not pv(page) and not requests
+    page.locator('[data-mina-settings]').click()
+    page.locator('[data-mina-yes]').click()
+    page.wait_for_function("() => window.dataLayer && window.dataLayer.some(x => x[0]==='event')")
+    assert pv(page)==[['page_view',field]]
+    page.wait_for_timeout(100);assert len(requests)==1
+    page.evaluate("location.hash='#/sources'")
+    page.wait_for_function("() => location.pathname.endsWith('/sources/')")
+    page.wait_for_timeout(100)
+    assert pv(page)==[['page_view',field],['page_view',field]]
+    page.locator('#record-search').fill('private-synthetic-token')
+    assert len(pv(page))==2
+    page.locator('[data-mina-settings]').click();page.locator('[data-mina-no]').click()
+    assert page.evaluate("localStorage.getItem('mina:consent:mosimo:v1')")=='denied'
+    assert page.evaluate("window['ga-disable-G-H8FLV1B8H1']") is True
+    page.locator('[data-mina-settings]').click();page.locator('[data-mina-yes]').click()
+    assert len(pv(page))==2 and len(requests)==1
+    go(page,prefix)
+    assert pv(page)==[['page_view',field]]
+    ctx.close()
+    # Reload every canonical document with guardian grant; metadata must remain generic.
+    ctx,requests=context(True);page=ctx.new_page()
+    for path in sorted(allowed):
+        go(page,path)
+        assert pv(page)==[['page_view',field]],path
+    ctx.close()
+    # Precise exclusions, including case-insensitive debug flags after SPA erases query.
+    cases=[('?PREVIEW=1',''),('?gtm_preview=1',''),('?gtm_auth=1',''),('?q=private-synthetic-token',''),('#/sources?preview=1',''),('','localStorage.setItem("mina:production","1")'),('','localStorage.setItem("analytics_consent","denied")'),('','Object.defineProperty(navigator,"globalPrivacyControl",{get:()=>true})'),('','Object.defineProperty(navigator,"doNotTrack",{get:()=>"1"})'),('','Object.defineProperty(navigator,"webdriver",{get:()=>true})')]
+    for suffix,extra in cases:
+        ctx,requests=context(True,extra);page=ctx.new_page()
+        page.goto(origin+prefix+suffix,wait_until='load');page.wait_for_timeout(350)
+        assert not pv(page) and not requests,(suffix,extra)
+        page.evaluate("location.hash='#/about'");page.wait_for_timeout(250)
+        assert not pv(page) and not requests,(suffix,extra)
+        ctx.close()
+    ctx,requests=context(True);page=ctx.new_page();page.goto(origin+prefix+'404.html')
+    assert not pv(page) and not requests and page.locator('[data-mina-settings]').count()==0
+    ctx.close()
+    br.close();print(engine.name,width,'89 canonical views, 10 persistent exclusions, 404, withdrawal/regrant, generic PV only PASS',flush=True)
+with sync_playwright() as pw:
+    mode=os.environ.get('MINA_ENGINE','both')
+    if mode in ('chromium','both'):suite(pw.chromium,1366)
+    if mode in ('webkit','both'):suite(pw.webkit,390)

@@ -43,7 +43,11 @@
   }
   function observe(){
     try{
-      const hash=location.hash||'', params=[new URLSearchParams(location.search),new URLSearchParams(hash.includes('?')?hash.slice(hash.indexOf('?')+1):hash.slice(1))];
+      const hash=location.hash||'', fragment=decodeURIComponent(hash.slice(1)).replace(/^\/+/, '');
+      const params=[new URLSearchParams(location.search),new URLSearchParams(hash.includes('?')?hash.slice(hash.indexOf('?')+1):hash.slice(1)),new URLSearchParams(fragment)];
+      // A legacy hash path can begin with a slash or contain encoded query markers.
+      // Observe them before the app normalizes the URL; never unlock in this tab.
+      if(/[?=]/.test(fragment)||/^(?:preview|debug|qa|test|gtm_)/i.test(fragment))locked=true;
       if(params.some(q=>[...q].some(([k,v])=>/^(?:qa|debug|preview|test|gtm_)/i.test(k)||/^(qa|debug|preview|test|analytics|release|mina_preview|mina_internal|mina_no_track|gtm|gtag)(?:$|[-_])/i.test(k)||(/^via$/i.test(k)&&/^test$/i.test(v))))||/^#(?:preview|debug|qa|test|gtm_)/i.test(hash))locked=true;
       if(params.some(q=>[...q].some(([k,v])=>/^(mina_internal|mina_no_track)$/i.test(k)&&on(v)))) {locked=true;localStorage.setItem('mina:production','1');}
       // The public routes do not require a query. Reject any query, even after SPA normalization.
@@ -51,7 +55,7 @@
       const localDeny=storageBlocked(localStorage),sessionDeny=storageBlocked(sessionStorage),cookieDeny=cookieBlocked();
       if(locked)sessionStorage.setItem(preview,'1');
       return localDeny||sessionDeny||cookieDeny;
-    }catch{locked=true;return true;}
+    }catch{locked=true;try{sessionStorage.setItem(preview,'1');}catch{}return true;}
   }
   function choice(){
     const legacyDeny=observe();

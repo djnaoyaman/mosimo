@@ -111,7 +111,7 @@ def suite(engine,width):
         page.locator('[data-mina-settings]').click()
         assert page.locator('[data-mina-yes]').is_disabled(),extra
         ctx.close()
-    for suffix in ('#release=preview','#analytics=0','#previewabc','#/about&previewabc','#/about&testfoo'):
+    for suffix in ('#release=preview','#analytics=0','#previewabc','#/about&previewabc','#/about&testfoo','#/PREVIEW','#/test','#/qa','#release%3Dpreview','#/%70review','#%broken','#/sources%3Fpreview%3D1'):
         ctx,requests=context(True);page=ctx.new_page()
         page.goto(origin+prefix+suffix,wait_until='load');page.wait_for_timeout(250)
         assert not pv(page) and not requests,suffix
@@ -124,7 +124,7 @@ def suite(engine,width):
     ctx,requests=context(True);page=ctx.new_page();page.goto(origin+prefix+'404.html')
     assert not pv(page) and not requests and page.locator('[data-mina-settings]').count()==0
     ctx.close()
-    br.close();print(engine.name,width,'89 canonical views, 29 exclusion cases (including 12 new remove/reload), 404, withdrawal/regrant, generic PV only PASS',flush=True)
+    br.close();print(engine.name,width,'89 canonical views, 36 exclusion cases (including 19 remove/reload), 404, withdrawal/regrant, generic PV only PASS',flush=True)
 with sync_playwright() as pw:
     mode=os.environ.get('MINA_ENGINE','both')
     if mode in ('chromium','both'):suite(pw.chromium,1366)

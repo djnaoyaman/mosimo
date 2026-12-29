@@ -29,7 +29,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: python3 .mina/production.py
       - run: python3 -m pip install Pillow
-      - name: Compare actual releases, exercise native QA and enforce search-only
+      - name: Compare actual releases, exercise native QA and enforce privacy contract
         id: risk
         env:
           BASE_SHA: ${{ github.event.pull_request.base.sha || github.event.before }}
@@ -62,6 +62,7 @@ jobs:
         run: |
           python3 .mina/test_risk.py
           python3 .mina/publish_guard.py --self-test
+          python3 .mina/test_consent_policy.py
       - name: Prepare pinned Playwright 1.62.0 on Ubuntu 24.04
         if: steps.risk.outputs.level == '3' || steps.risk.outputs.level == '4'
         env:
@@ -105,6 +106,18 @@ jobs:
             -e HOME=/tmp -e PYTHONDONTWRITEBYTECODE=1 -e PYTHONPATH=/deps -e RUNNER_TEMP=/tmp \
             -v "$GITHUB_WORKSPACE:/work:ro" -w /work -v "$RUNNER_TEMP/pwdeps:/deps:ro" \
             -v "$RUNNER_TEMP/mina-risk.json:/tmp/mina-risk.json:ro" "$MINA_PW_IMAGE" python3 .mina/browser.py
+      - name: Exercise guardian consent in both isolated browsers
+        if: steps.risk.outputs.level == '3' || steps.risk.outputs.level == '4'
+        run: |
+          set -euo pipefail
+          MODE=$(python3 -c 'import json; print(json.load(open(".mina/publication.json"))["analytics_mode"])')
+          if [ "$MODE" = consent ]; then
+            docker run --rm --pull=never --network none --init --shm-size=1g \
+              --user "$(id -u):$(id -g)" --cap-drop=ALL --security-opt=no-new-privileges \
+              -e HOME=/tmp -e PYTHONDONTWRITEBYTECODE=1 -e PYTHONPATH=/deps \
+              -v "$GITHUB_WORKSPACE:/work:ro" -w /work -v "$RUNNER_TEMP/pwdeps:/deps:ro" \
+              "$MINA_PW_IMAGE" python3 .mina/consent-browser.py
+          fi
       - name: Recheck production and PR parents after QA
         env:
           GH_TOKEN: ${{ github.token }}

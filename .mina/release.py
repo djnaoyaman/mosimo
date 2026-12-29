@@ -3,6 +3,7 @@ from pathlib import Path
 import os, re, json, hashlib, subprocess, tempfile, shutil
 from risk import scan, tree, read, RASTER, HTML, TRACK, CODE, git
 from publish_guard import compare
+from consent_policy import transition, consent_output, POLICY, SOURCE, BROWSER
 here=Path(__file__).resolve().parent
 cfg=json.loads((here/'publication.json').read_text())
 base=os.environ['BASE_SHA']
@@ -10,8 +11,9 @@ head=git('rev-parse','HEAD').decode().strip()
 assert re.fullmatch('[0-9a-f]{40}',base) and int(base,16)
 before,after=tree(base),tree(head)
 delta=sorted(p for p in before.keys()|after.keys() if before.get(p)!=after.get(p))
-for p in ['.github/workflows/pages.yml','.mina/publication.json']:
+for p in ['.github/workflows/pages.yml']:
     if p in before:assert before[p]==after.get(p), 'Review changes in the publication contract separately: '+p
+transition(before,after,lambda side,p:read(base if side=='base' else head,p))
 for p in cfg['required_repo_files']:assert p in after,p
 assert not (before.keys()-after.keys()),'Removed source, archive or QA file'
 for p in delta:
@@ -65,8 +67,11 @@ with tempfile.TemporaryDirectory(prefix='mina-release-') as temp:
             ext=Path(p).suffix.lower()
             if ext in CODE|HTML|{'.json','.xml','.webmanifest'}:
                 data=(current/p).read_text(encoding='utf-8-sig')
-                if TRACK.search(data) or re.search(r'adsbygoogle|googlesyndication|doubleclick[.]net|googleadservices|connect[.]facebook[.]net',data,re.I):
+                if (TRACK.search(data) and not (cfg['analytics_mode']=='consent' and p=='mina.js')) or re.search(r'adsbygoogle|googlesyndication|doubleclick[.]net|googleadservices|connect[.]facebook[.]net',data,re.I):
                     raise ValueError('Tracking or advertising detected: '+p)
+        if cfg['analytics_mode']=='consent':
+            count=consent_output(current,read(head,SOURCE),read(head,POLICY),read(head,BROWSER))
+            print('Reviewed guardian consent:',count,'canonical routes')
         relcfg={**cfg,'public_root':'.','required_repo_files':[],'source_mode':'static'}
         report=compare(relcfg,baseline,candidate,lambda side,p:((old if side=='base' else current)/p).read_bytes())
         assert not report['errors'],report['errors']
@@ -99,7 +104,7 @@ with tempfile.TemporaryDirectory(prefix='mina-release-') as temp:
             with Image.open(p) as image:image.load()
         for name,obj in [('mina-risk',plan),('mina-publication-report',report)]:
             (Path(os.environ['RUNNER_TEMP'])/(name+'.json')).write_text(json.dumps(obj,ensure_ascii=False,indent=2))
-        print('Search-only L',level,'published',len(baseline),'candidate',len(candidate),'clean builds identical')
+        print(cfg['analytics_mode'],'L',level,'published',len(baseline),'candidate',len(candidate),'clean builds identical')
         with open(os.environ['GITHUB_OUTPUT'],'a') as f:print('level='+str(level),file=f)
-        with open(os.environ['GITHUB_STEP_SUMMARY'],'a') as f:print(f"L{level}  {base} → {head}  {len(candidate)} files, no analytics or advertising",file=f)
+        with open(os.environ['GITHUB_STEP_SUMMARY'],'a') as f:print(f"L{level}  {base} → {head}  {len(candidate)} files, validated {cfg['analytics_mode']} policy, no advertising",file=f)
     finally:git('worktree','remove','--force',str(deployed))

@@ -7,9 +7,9 @@
     "README.md": "78fb35c0abf76623a571c4f2e11a1319d43c270d6cc77b552cd7a5c9874077aa",
     "dist/app.js": "3ff8d2a7618ea69f4739f0047fbee36df07bb2d9eb883416e83be1c22c750c79",
     "dist/styles.css": "53b16468bf89656aef882abd87659cbd5f8ee271319968b9eb3d6cd077d31177",
-    "dist/mina.js": "4d748be80c0a55acaa24040f1350e0bfafe8c217b6216260351b13b273d3134c",
+    "dist/mina.js": "cfd55498c3e11d96abb599965101dfaf0fbb295a5c80c907ea54b9a55e4c80f2",
     "scripts/build-launch.mjs": "5aa6f95760bcd9ae8e84c07f80012a29ef4270d6c391518097b0e2449fd4f2dd"
   },
-  "browser_test_sha256": "55f8a3245c1a488486bf0eaa888ffb4b15ba387ea5cf5618cd0ef1d280586822",
+  "browser_test_sha256": "b77c57c198baf5f71b33e90d1a747be0f1d7f6900fd590ab75659bcfda1464d0",
   "new_config_sha256": "8433e5ddddf5d6d8ab9d65e102d19d50891257a38bf1939bb1e2adabb13c205c"
 }

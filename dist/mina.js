@@ -20,9 +20,19 @@
   const privacy={ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',personalization_storage:'denied'};
   // Check every legacy marker even when another marker blocks measurement already.
   // Production/test flags persist for the tab when SPA navigation or reload removes them.
+  // Only explicit production/QA markers propagate across MINA paths in the same tab.
+  // Ordinary query/hash exclusion and refusal remain separate from shared production state.
+  const explicitProduction=k=>isProduction(String(k).trim().toLowerCase())||/^(?:qa|debug|preview|test|gtm_)/i.test(k)||
+    /^(?:analytics|release|mina_preview|mina_internal|gtm|gtag)(?:$|[-_])/i.test(k);
+  const productionParams=q=>[...q].some(([k,v])=>explicitProduction(k)||(/^via$/i.test(k)&&/^test$/i.test(v)));
+  function shareProduction(){
+    locked=true;
+    sessionStorage.setItem('mina:preview','1');
+    sessionStorage.setItem('mina:production','1');
+  }
   function forbidden(k,v){
     k=String(k).trim().toLowerCase();
-    if(isInternal(k)&&on(v)){if(isProduction(k))locked=true;return true;}
+    if(isInternal(k)&&on(v)){if(isProduction(k))shareProduction();return true;}
     return k==='analytics_consent'&&denied(v);
   }
   function storageBlocked(storage){
@@ -43,16 +53,20 @@
   }
   function observe(){
     try{
+      const searchParams=new URLSearchParams(location.search);
+      if(productionParams(searchParams)||window.__MINA_INTERNAL__)shareProduction();
+      const localDeny=storageBlocked(localStorage),sessionDeny=storageBlocked(sessionStorage),cookieDeny=cookieBlocked();
       const hash=location.hash||'', fragment=decodeURIComponent(hash.slice(1)).replace(/^\/+/, '');
-      const params=[new URLSearchParams(location.search),new URLSearchParams(hash.includes('?')?hash.slice(hash.indexOf('?')+1):hash.slice(1)),new URLSearchParams(fragment)];
+      const decodedQuery=fragment.includes('?')?fragment.slice(fragment.indexOf('?')+1):fragment;
+      const params=[searchParams,new URLSearchParams(hash.includes('?')?hash.slice(hash.indexOf('?')+1):hash.slice(1)),new URLSearchParams(fragment),new URLSearchParams(decodedQuery)];
+      if(params.some(productionParams)||explicitProduction(fragment.split(/[?=&]/,1)[0]))shareProduction();
       // A legacy hash path can begin with a slash or contain encoded query markers.
       // Observe them before the app normalizes the URL; never unlock in this tab.
       if(/[?=]/.test(fragment)||/^(?:preview|debug|qa|test|gtm_)/i.test(fragment))locked=true;
       if(params.some(q=>[...q].some(([k,v])=>/^(?:qa|debug|preview|test|gtm_)/i.test(k)||/^(qa|debug|preview|test|analytics|release|mina_preview|mina_internal|mina_no_track|gtm|gtag)(?:$|[-_])/i.test(k)||(/^via$/i.test(k)&&/^test$/i.test(v))))||/^#(?:preview|debug|qa|test|gtm_)/i.test(hash))locked=true;
-      if(params.some(q=>[...q].some(([k,v])=>/^(mina_internal|mina_no_track)$/i.test(k)&&on(v)))) {locked=true;localStorage.setItem('mina:production','1');}
+      if(params.some(q=>[...q].some(([k,v])=>/^(mina_internal|mina_no_track)$/i.test(k)&&on(v))))locked=true;
       // The public routes do not require a query. Reject any query, even after SPA normalization.
       if(location.search||hash.includes('?')||on(sessionStorage.getItem(preview))||window.__MINA_INTERNAL__)locked=true;
-      const localDeny=storageBlocked(localStorage),sessionDeny=storageBlocked(sessionStorage),cookieDeny=cookieBlocked();
       if(locked)sessionStorage.setItem(preview,'1');
       return localDeny||sessionDeny||cookieDeny;
     }catch{locked=true;try{sessionStorage.setItem(preview,'1');}catch{}return true;}

@@ -74,10 +74,57 @@ def suite(engine,width):
         page.evaluate("location.hash='#/about'");page.wait_for_timeout(250)
         assert not pv(page) and not requests,(suffix,extra)
         ctx.close()
+    # Case-insensitive/trimmed old flags, and persistence after a transient production
+    # marker is removed. Set the marker on the first real page only, not after reload.
+    extra_cases=[
+        ('localStorage.setItem("MINA:PRODUCTION"," TRUE ")','localStorage.removeItem("MINA:PRODUCTION")'),
+        ('sessionStorage.setItem("MINA:PREVIEW","yes")','sessionStorage.removeItem("MINA:PREVIEW")'),
+        ('localStorage.setItem("mina.kikizake.internal","on")','localStorage.removeItem("mina.kikizake.internal")'),
+        ('localStorage.setItem("SANREI_ANALYTICS_DEBUG","1")','localStorage.removeItem("SANREI_ANALYTICS_DEBUG")'),
+        ('document.cookie="MINA:PREVIEW=TRUE;path=/mosimo/"','document.cookie="MINA:PREVIEW=;Max-Age=0;path=/mosimo/"'),
+        ('window.__MINA_INTERNAL__=true','delete window.__MINA_INTERNAL__'),
+        # Do not short-circuit the production marker when the refusal is also present.
+        ('localStorage.setItem("ANALYTICS_CONSENT"," DENIED ");sessionStorage.setItem("MINA_TEST","TRUE")',
+         'localStorage.removeItem("ANALYTICS_CONSENT");sessionStorage.removeItem("MINA_TEST")'),
+    ]
+    for setup,clear in extra_cases:
+        extra='if(!sessionStorage.getItem("mina:synthetic-fixture-once")){'+setup+';sessionStorage.setItem("mina:synthetic-fixture-once","1")}'
+        ctx,requests=context(True,extra);page=ctx.new_page()
+        go(page,prefix)
+        assert not pv(page) and not requests,setup
+        assert page.evaluate('sessionStorage.getItem("mina:mosimo:exclude")')=='1',setup
+        page.evaluate(clear)
+        page.evaluate("location.hash='#/about'");page.wait_for_timeout(250)
+        assert not pv(page) and not requests,setup
+        page.reload(wait_until='load');page.wait_for_timeout(350)
+        assert not pv(page) and not requests,setup
+        ctx.close()
+    for extra in ('localStorage.setItem("ANALYTICS_CONSENT"," DENIED ")',
+                  'sessionStorage.setItem("MINA:OPT-OUT"," YES ")',
+                  'document.cookie="MINA_NO_TRACK=TRUE;path=/mosimo/"',
+                  'window["GA-DISABLE-G-LEGACY"]=true',
+                  'Object.defineProperty(navigator,"doNotTrack",{get:()=>"TRUE"})',
+                  'Object.defineProperty(navigator,"userAgent",{get:()=>"ChatGPT-User"})',
+                  'Object.defineProperty(navigator,"userAgent",{get:()=>"Google-InspectionTool"})'):
+        ctx,requests=context(True,extra);page=ctx.new_page();go(page,prefix)
+        assert not pv(page) and not requests,extra
+        page.locator('[data-mina-settings]').click()
+        assert page.locator('[data-mina-yes]').is_disabled(),extra
+        ctx.close()
+    for suffix in ('#release=preview','#analytics=0','#previewabc','#/about&previewabc','#/about&testfoo'):
+        ctx,requests=context(True);page=ctx.new_page()
+        page.goto(origin+prefix+suffix,wait_until='load');page.wait_for_timeout(250)
+        assert not pv(page) and not requests,suffix
+        assert page.evaluate('sessionStorage.getItem("mina:mosimo:exclude")')=='1',suffix
+        page.evaluate("location.hash='#/about'");page.wait_for_timeout(250)
+        assert not pv(page) and not requests,suffix
+        page.reload(wait_until='load');page.wait_for_timeout(350)
+        assert not pv(page) and not requests,suffix
+        ctx.close()
     ctx,requests=context(True);page=ctx.new_page();page.goto(origin+prefix+'404.html')
     assert not pv(page) and not requests and page.locator('[data-mina-settings]').count()==0
     ctx.close()
-    br.close();print(engine.name,width,'89 canonical views, 10 persistent exclusions, 404, withdrawal/regrant, generic PV only PASS',flush=True)
+    br.close();print(engine.name,width,'89 canonical views, 29 exclusion cases (including 12 new remove/reload), 404, withdrawal/regrant, generic PV only PASS',flush=True)
 with sync_playwright() as pw:
     mode=os.environ.get('MINA_ENGINE','both')
     if mode in ('chromium','both'):suite(pw.chromium,1366)

@@ -11,6 +11,15 @@ allowed={prefix+x['path'] for x in manifest['pages']}
 field={'site_id':'mosimo','site_category':'education','content_group':'site','page_location':origin+prefix,'page_title':'MINA / mosimo','page_referrer':'','send_to':'G-H8FLV1B8H1'}
 def pv(page):
     return page.evaluate("() => (window.dataLayer||[]).map(a=>Array.from(a)).filter(a=>a[0]==='event').map(a=>[a[1],a[2]])")
+def assert_shared(page,expected,case):
+    # The common keys are tab-wide across MINA's same-origin public paths.
+    # Ordinary input/query exclusion and refusals must not become production state.
+    found=page.evaluate('''() => [sessionStorage.getItem("mina:preview"),
+      sessionStorage.getItem("mina:production"),localStorage.getItem("mina:production")]''')
+    assert found[:2]==(['1','1'] if expected else [None,None]),(case,found)
+    # Only an explicitly pre-existing durable marker may remain. No new one is written by the loader.
+    if case not in ('localStorage.setItem("mina:production","1")',):
+        assert found[2] is None,(case,found)
 def init(ctx,grant=False,extra=''):
     # Never use a live request. The origin is virtual and all network is fulfilled or aborted.
     ctx.add_init_script("Object.defineProperty(navigator,'webdriver',{get:()=>false,configurable:true});"+("localStorage.setItem('mina:consent:mosimo:v1','guardian-granted');" if grant else '')+extra)
@@ -40,6 +49,7 @@ def suite(engine,width):
     page=ctx.new_page()
     go(page,prefix)
     assert not pv(page) and not requests
+    assert_shared(page,False,'before guardian consent')
     page.locator('[data-mina-settings]').click()
     page.locator('[data-mina-yes]').click()
     page.wait_for_function("() => window.dataLayer && window.dataLayer.some(x => x[0]==='event')")
@@ -51,8 +61,10 @@ def suite(engine,width):
     assert pv(page)==[['page_view',field],['page_view',field]]
     page.locator('#record-search').fill('private-synthetic-token')
     assert len(pv(page))==2
+    assert_shared(page,False,'ordinary input and SPA')
     page.locator('[data-mina-settings]').click();page.locator('[data-mina-no]').click()
     assert page.evaluate("localStorage.getItem('mina:consent:mosimo:v1')")=='denied'
+    assert_shared(page,False,'guardian refusal')
     assert page.evaluate("window['ga-disable-G-H8FLV1B8H1']") is True
     page.locator('[data-mina-settings]').click();page.locator('[data-mina-yes]').click()
     assert len(pv(page))==2 and len(requests)==1
@@ -66,13 +78,28 @@ def suite(engine,width):
         assert pv(page)==[['page_view',field]],path
     ctx.close()
     # Precise exclusions, including case-insensitive debug flags after SPA erases query.
-    cases=[('?PREVIEW=1',''),('?gtm_preview=1',''),('?gtm_auth=1',''),('?q=private-synthetic-token',''),('#/sources?preview=1',''),('','localStorage.setItem("mina:production","1")'),('','localStorage.setItem("analytics_consent","denied")'),('','Object.defineProperty(navigator,"globalPrivacyControl",{get:()=>true})'),('','Object.defineProperty(navigator,"doNotTrack",{get:()=>"1"})'),('','Object.defineProperty(navigator,"webdriver",{get:()=>true})')]
-    for suffix,extra in cases:
+    cases=[
+      ('?PREVIEW=1','',True),('?gtm_preview=1','',True),('?gtm_auth=1','',True),
+      ('?q=private-synthetic-token','',False),('#/sources?preview=1','',True),
+      ('','localStorage.setItem("mina:production","1")',True),
+      ('','localStorage.setItem("analytics_consent","denied")',False),
+      ('','Object.defineProperty(navigator,"globalPrivacyControl",{get:()=>true})',False),
+      ('','Object.defineProperty(navigator,"doNotTrack",{get:()=>"1"})',False),
+      ('','Object.defineProperty(navigator,"webdriver",{get:()=>true})',False),
+      ('?via=test','',True),('?MINA_INTERNAL=1','',True),('?MINA%3APRODUCTION=1','',True),
+      ('?preview=1#%broken','',True),
+      ('?mina_no_track=1','',False),('#/sources%3Fmina_no_track%3D1','',False),
+      ('?search=private-synthetic-token','',False),('?via=visitor','',False),
+      ('#/sources%3Fq%3Dprivate-synthetic-token','',False),
+    ]
+    for suffix,extra,shared in cases:
         ctx,requests=context(True,extra);page=ctx.new_page()
         page.goto(origin+prefix+suffix,wait_until='load');page.wait_for_timeout(350)
         assert not pv(page) and not requests,(suffix,extra)
+        assert_shared(page,shared,extra or suffix)
         page.evaluate("location.hash='#/about'");page.wait_for_timeout(250)
         assert not pv(page) and not requests,(suffix,extra)
+        assert_shared(page,shared,extra or suffix)
         ctx.close()
     # Case-insensitive/trimmed old flags, and persistence after a transient production
     # marker is removed. Set the marker on the first real page only, not after reload.
@@ -93,11 +120,13 @@ def suite(engine,width):
         go(page,prefix)
         assert not pv(page) and not requests,setup
         assert page.evaluate('sessionStorage.getItem("mina:mosimo:exclude")')=='1',setup
+        assert_shared(page,True,setup)
         page.evaluate(clear)
         page.evaluate("location.hash='#/about'");page.wait_for_timeout(250)
         assert not pv(page) and not requests,setup
         page.reload(wait_until='load');page.wait_for_timeout(350)
         assert not pv(page) and not requests,setup
+        assert_shared(page,True,setup)
         ctx.close()
     for extra in ('localStorage.setItem("ANALYTICS_CONSENT"," DENIED ")',
                   'sessionStorage.setItem("MINA:OPT-OUT"," YES ")',
@@ -110,21 +139,24 @@ def suite(engine,width):
         assert not pv(page) and not requests,extra
         page.locator('[data-mina-settings]').click()
         assert page.locator('[data-mina-yes]').is_disabled(),extra
+        assert_shared(page,False,extra)
         ctx.close()
     for suffix in ('#release=preview','#analytics=0','#previewabc','#/about&previewabc','#/about&testfoo','#/PREVIEW','#/test','#/qa','#release%3Dpreview','#/%70review','#%broken','#/sources%3Fpreview%3D1'):
         ctx,requests=context(True);page=ctx.new_page()
         page.goto(origin+prefix+suffix,wait_until='load');page.wait_for_timeout(250)
         assert not pv(page) and not requests,suffix
         assert page.evaluate('sessionStorage.getItem("mina:mosimo:exclude")')=='1',suffix
+        assert_shared(page,suffix!='#%broken',suffix)
         page.evaluate("location.hash='#/about'");page.wait_for_timeout(250)
         assert not pv(page) and not requests,suffix
         page.reload(wait_until='load');page.wait_for_timeout(350)
         assert not pv(page) and not requests,suffix
+        assert_shared(page,suffix!='#%broken',suffix)
         ctx.close()
     ctx,requests=context(True);page=ctx.new_page();page.goto(origin+prefix+'404.html')
     assert not pv(page) and not requests and page.locator('[data-mina-settings]').count()==0
     ctx.close()
-    br.close();print(engine.name,width,'89 canonical views, 36 exclusion cases (including 19 remove/reload), 404, withdrawal/regrant, generic PV only PASS',flush=True)
+    br.close();print(engine.name,width,'89 canonical views, 45 exclusion cases (including 19 remove/reload), shared-session production vs ordinary/refusal separation, 404, withdrawal/regrant, generic PV only PASS',flush=True)
 with sync_playwright() as pw:
     mode=os.environ.get('MINA_ENGINE','both')
     if mode in ('chromium','both'):suite(pw.chromium,1366)

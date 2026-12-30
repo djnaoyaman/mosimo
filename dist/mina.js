@@ -51,18 +51,31 @@
     }
     return blocked;
   }
+  // Parse raw fragment structure before decoding: an encoded value must not
+  // impersonate an independent preview parameter. A wholly encoded legacy
+  // fragment is unwrapped once; decode individual keys, not ordinary values.
+  function fragmentInfo(hash){
+    let fragment=String(hash||'').replace(/^#/,'').replace(/^\/+/, '');
+    let malformed=false;
+    const decode=value=>{try{return decodeURIComponent(value);}catch{malformed=true;return value;}};
+    if(!/[?=&]/.test(fragment))fragment=decode(fragment).replace(/^\/+/, '');
+    const question=fragment.indexOf('?');
+    const before=question>=0?fragment.slice(0,question):fragment;
+    const query=question>=0&&!/[=&]/.test(before)?fragment.slice(question+1):fragment;
+    const key=decode(before.split(/[=&]/,1)[0]);
+    return {fragment,query,key,malformed};
+  }
   function observe(){
     try{
       const searchParams=new URLSearchParams(location.search);
       if(productionParams(searchParams)||window.__MINA_INTERNAL__)shareProduction();
       const localDeny=storageBlocked(localStorage),sessionDeny=storageBlocked(sessionStorage),cookieDeny=cookieBlocked();
-      const hash=location.hash||'', fragment=decodeURIComponent(hash.slice(1)).replace(/^\/+/, '');
-      const decodedQuery=fragment.includes('?')?fragment.slice(fragment.indexOf('?')+1):fragment;
-      const params=[searchParams,new URLSearchParams(hash.includes('?')?hash.slice(hash.indexOf('?')+1):hash.slice(1)),new URLSearchParams(fragment),new URLSearchParams(decodedQuery)];
-      if(params.some(productionParams)||explicitProduction(fragment.split(/[?=&]/,1)[0]))shareProduction();
+      const hash=location.hash||'', info=fragmentInfo(hash), fragment=info.fragment;
+      const params=[searchParams,new URLSearchParams(info.query),new URLSearchParams(fragment)];
+      if(params.some(productionParams)||explicitProduction(info.key))shareProduction();
       // A legacy hash path can begin with a slash or contain encoded query markers.
       // Observe them before the app normalizes the URL; never unlock in this tab.
-      if(/[?=]/.test(fragment)||/^(?:preview|debug|qa|test|gtm_)/i.test(fragment))locked=true;
+      if(info.malformed||/[?=]/.test(fragment)||/^(?:preview|debug|qa|test|gtm_)/i.test(info.key))locked=true;
       if(params.some(q=>[...q].some(([k,v])=>/^(?:qa|debug|preview|test|gtm_)/i.test(k)||/^(qa|debug|preview|test|analytics|release|mina_preview|mina_internal|mina_no_track|gtm|gtag)(?:$|[-_])/i.test(k)||(/^via$/i.test(k)&&/^test$/i.test(v))))||/^#(?:preview|debug|qa|test|gtm_)/i.test(hash))locked=true;
       if(params.some(q=>[...q].some(([k,v])=>/^(mina_internal|mina_no_track)$/i.test(k)&&on(v))))locked=true;
       // The public routes do not require a query. Reject any query, even after SPA normalization.

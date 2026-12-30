@@ -91,6 +91,9 @@ def suite(engine,width):
       ('?mina_no_track=1','',False),('#/sources%3Fmina_no_track%3D1','',False),
       ('?search=private-synthetic-token','',False),('?via=visitor','',False),
       ('#/sources%3Fq%3Dprivate-synthetic-token','',False),
+      ('?analytics_consent=denied','',False),('#/sources?analytics_consent=denied','',False),
+      ('?mina%3Apreview=1','',True),('#/sources?MINA%3APRODUCTION=1','',True),
+      ('#mina:preview','',True),('#mina:opt-out','',False),
     ]
     for suffix,extra,shared in cases:
         ctx,requests=context(True,extra);page=ctx.new_page()
@@ -159,7 +162,8 @@ def suite(engine,width):
         ('#%70review?x=1',True),('#%broken?preview=1',True),
         ('?preview=1#%broken',True),('#q=foo%26preview%3D1',False),
         ('#q=foo%3Fpreview%3D1',False),('#q=foo?preview=1',False),
-        ('#art-stars?keyword=qa',False)):
+        ('#art-stars?keyword=qa',False),('#/sources%3Fmina%3Apreview%3D1',True),
+        ('#/sources%3Fanalytics_consent%3Ddenied',False),('#%6dina%3Apreview%3D1',True)):
         ctx,requests=context(True);page=ctx.new_page()
         page.goto(origin+prefix+suffix,wait_until='load');page.wait_for_timeout(350)
         assert not pv(page) and not requests,suffix
@@ -174,7 +178,7 @@ def suite(engine,width):
     ctx,requests=context(True);page=ctx.new_page();page.goto(origin+prefix+'404.html')
     assert not pv(page) and not requests and page.locator('[data-mina-settings]').count()==0
     ctx.close()
-    br.close();print(engine.name,width,'89 canonical views, 52 exclusion cases (including 26 remove/reload), shared-session production vs ordinary/refusal separation, 404, withdrawal/regrant, generic PV only PASS',flush=True)
+    br.close();print(engine.name,width,'89 canonical views, 61 exclusion cases (including 29 remove/reload), shared-session production vs ordinary/refusal separation, 404, withdrawal/regrant, generic PV only PASS',flush=True)
 with sync_playwright() as pw:
     mode=os.environ.get('MINA_ENGINE','both')
     if mode in ('chromium','both'):suite(pw.chromium,1366)

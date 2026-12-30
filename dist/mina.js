@@ -8,8 +8,8 @@
   const denyKeys=new Set(['mina:production','mina:opt-out','mina_internal','mina_analytics_disabled','mina.kpp.internal','kpp_internal','mina.kikizake.internal','buncho.analytics.qa','mina:preview','mina_no_track','sanrei_analytics_debug']);
   const on=x=>/^(1|true|yes|on)$/i.test(String(x??'').trim());
   const denied=x=>String(x??'').trim().toLowerCase()==='denied';
-  const isInternal=k=>denyKeys.has(k)||/^mina[:_](?:production|preview|internal|opt[-_]?out|no[-_]?track|analytics[-_]?disabled|qa|test|debug)$/i.test(k);
-  const isProduction=k=>isInternal(k)&&!/(?:opt[-_]?out|no[-_]?track|disabled)/i.test(k);
+  const isInternal=k=>denyKeys.has(k)||/^mina[:_](?:production|preview|internal|opt[-_]?out|no[-_]?track|analytics[-_]?disabled|qa|test|debug)(?:$|[:_-])/i.test(k);
+  const isProduction=k=>isInternal(k)&&!/^mina[:_](?:opt[-_]?out|no[-_]?track|analytics[-_]?disabled)(?:$|[:_-])/i.test(k);
   const norm=()=>location.pathname.replace(/\/index\.html$/,'/');
   const robot=()=>document.querySelector('meta[name="robots" i][content*="noindex" i]');
   const canonical=()=>document.querySelector('link[rel="canonical"]')?.getAttribute('href');
@@ -22,9 +22,10 @@
   // Production/test flags persist for the tab when SPA navigation or reload removes them.
   // Only explicit production/QA markers propagate across MINA paths in the same tab.
   // Ordinary query/hash exclusion and refusal remain separate from shared production state.
-  const refusalParam=k=>/^(?:analytics_consent|mina[:_](?:opt[-_]?out|no[-_]?track|analytics[-_]?disabled))(?:$|[-_])/i.test(k);
+  const refusalParam=k=>/^(?:analytics[:_-]consent|mina[:_](?:opt[-_]?out|no[-_]?track|analytics[-_]?disabled))(?:$|[:_-])/i.test(k);
   const explicitProduction=k=>!refusalParam(k)&&(isProduction(String(k).trim().toLowerCase())||/^(?:qa|debug|preview|test|gtm_)/i.test(k)||
-    /^(?:analytics|release|mina_preview|mina_internal|gtm|gtag)(?:$|[-_])/i.test(k));
+    /^(?:analytics|release|gtm|gtag)(?:$|[:_-])/i.test(k)||
+    /^mina[:_](?:production|preview|internal|qa|test|debug)(?:$|[:_-])/i.test(k));
   const productionParams=q=>[...q].some(([k,v])=>explicitProduction(k)||(/^via$/i.test(k)&&/^test$/i.test(v)));
   function shareProduction(){
     locked=true;
@@ -34,7 +35,7 @@
   function forbidden(k,v){
     k=String(k).trim().toLowerCase();
     if(isInternal(k)&&on(v)){if(isProduction(k))shareProduction();return true;}
-    return k==='analytics_consent'&&denied(v);
+    return /^analytics[:_-]consent(?:$|[:_-])/i.test(k)&&denied(v);
   }
   function storageBlocked(storage){
     let blocked=false;
@@ -59,7 +60,20 @@
     let fragment=String(hash||'').replace(/^#/,'').replace(/^\/+/, '');
     let malformed=false;
     const decode=value=>{try{return decodeURIComponent(value);}catch{malformed=true;return value;}};
+    // A wholly encoded legacy fragment is unwrapped once, as before. Mixed
+    // encodings never turn escaped reader values into independent keys.
     if(!/[?=&]/.test(fragment))fragment=decode(fragment).replace(/^\/+/, '');
+    else {
+      const encodedQuestion=fragment.search(/%3f/i), boundary=fragment.search(/[?=&]|%3d|%26/i);
+      if(encodedQuestion>=0&&(boundary<0||encodedQuestion<boundary)){
+        const tail=fragment.slice(encodedQuestion+3).split('&').map(part=>{
+          const encodedEquals=part.search(/%3d/i), rawEquals=part.indexOf('=');
+          return encodedEquals>=0&&(rawEquals<0||encodedEquals<rawEquals)
+            ?part.slice(0,encodedEquals)+'='+part.slice(encodedEquals+3):part;
+        }).join('&');
+        fragment=fragment.slice(0,encodedQuestion)+'?'+tail;
+      }
+    }
     const question=fragment.indexOf('?');
     const before=question>=0?fragment.slice(0,question):fragment;
     const query=question>=0&&!/[=&]/.test(before)?fragment.slice(question+1):fragment;

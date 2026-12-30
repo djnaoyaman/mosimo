@@ -153,10 +153,28 @@ def suite(engine,width):
         assert not pv(page) and not requests,suffix
         assert_shared(page,suffix!='#%broken',suffix)
         ctx.close()
+    # An escaped reader value is still one value; it must not become a production flag.
+    # Conversely, valid explicit keys must survive even with partially escaped/malformed fragments.
+    for suffix,shared in (
+        ('#%70review?x=1',True),('#%broken?preview=1',True),
+        ('?preview=1#%broken',True),('#q=foo%26preview%3D1',False),
+        ('#q=foo%3Fpreview%3D1',False),('#q=foo?preview=1',False),
+        ('#art-stars?keyword=qa',False)):
+        ctx,requests=context(True);page=ctx.new_page()
+        page.goto(origin+prefix+suffix,wait_until='load');page.wait_for_timeout(350)
+        assert not pv(page) and not requests,suffix
+        assert_shared(page,shared,suffix)
+        page.evaluate("location.hash='#/about'");page.wait_for_timeout(250)
+        if shared:
+            page.evaluate('sessionStorage.removeItem("mina:mosimo:exclude")')
+        go(page,prefix)
+        assert not pv(page) and not requests,suffix
+        assert_shared(page,shared,suffix)
+        ctx.close()
     ctx,requests=context(True);page=ctx.new_page();page.goto(origin+prefix+'404.html')
     assert not pv(page) and not requests and page.locator('[data-mina-settings]').count()==0
     ctx.close()
-    br.close();print(engine.name,width,'89 canonical views, 45 exclusion cases (including 19 remove/reload), shared-session production vs ordinary/refusal separation, 404, withdrawal/regrant, generic PV only PASS',flush=True)
+    br.close();print(engine.name,width,'89 canonical views, 52 exclusion cases (including 26 remove/reload), shared-session production vs ordinary/refusal separation, 404, withdrawal/regrant, generic PV only PASS',flush=True)
 with sync_playwright() as pw:
     mode=os.environ.get('MINA_ENGINE','both')
     if mode in ('chromium','both'):suite(pw.chromium,1366)

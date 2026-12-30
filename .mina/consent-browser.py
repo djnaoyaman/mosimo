@@ -109,6 +109,7 @@ def suite(engine,width):
     extra_cases=[
         ('localStorage.setItem("MINA:PRODUCTION"," TRUE ")','localStorage.removeItem("MINA:PRODUCTION")'),
         ('sessionStorage.setItem("MINA:PREVIEW","yes")','sessionStorage.removeItem("MINA:PREVIEW")'),
+        ('sessionStorage.setItem("MINA:PREVIEW:ONE","yes")','sessionStorage.removeItem("MINA:PREVIEW:ONE")'),
         ('localStorage.setItem("mina.kikizake.internal","on")','localStorage.removeItem("mina.kikizake.internal")'),
         ('localStorage.setItem("SANREI_ANALYTICS_DEBUG","1")','localStorage.removeItem("SANREI_ANALYTICS_DEBUG")'),
         ('document.cookie="MINA:PREVIEW=TRUE;path=/mosimo/"','document.cookie="MINA:PREVIEW=;Max-Age=0;path=/mosimo/"'),
@@ -133,6 +134,8 @@ def suite(engine,width):
         ctx.close()
     for extra in ('localStorage.setItem("ANALYTICS_CONSENT"," DENIED ")',
                   'sessionStorage.setItem("MINA:OPT-OUT"," YES ")',
+                  'localStorage.setItem("ANALYTICS:CONSENT"," DENIED ")',
+                  'sessionStorage.setItem("MINA:OPT-OUT:ONE"," YES ")',
                   'document.cookie="MINA_NO_TRACK=TRUE;path=/mosimo/"',
                   'window["GA-DISABLE-G-LEGACY"]=true',
                   'Object.defineProperty(navigator,"doNotTrack",{get:()=>"TRUE"})',
@@ -162,6 +165,19 @@ def suite(engine,width):
         ('#%70review?x=1',True),('#%broken?preview=1',True),
         ('?preview=1#%broken',True),('#q=foo%26preview%3D1',False),
         ('#q=foo%3Fpreview%3D1',False),('#q=foo?preview=1',False),
+        # Colon namespaces and a mixed encoded path separator remain shared QA
+        # state even after the local lock is deliberately removed and reloaded.
+        ('?mina:preview:one=1',True),('?MINA%3APRODUCTION%3AONE=1',True),
+        ('?mina:qa:one=1',True),('?mina:test:one=1',True),('?mina:debug:one=1',True),
+        ('?analytics:debug=1',True),('?release:preview=1',True),('?gtm:preview=1',True),
+        ('#x%3Fpreview%3Aone=1',True),('#/sources%3FMINA%3APREVIEW%3AONE=1',True),
+        ('#x%3Fpreview%3Aone%3D1',True),('#x%3Fq=foo%26preview%3D1',False),
+        ('#q=foo%3Fpreview%3Aone=1',False),('#x?q=foo%3Fpreview%3Aone=1',False),
+        ('#x%3Fq%3Dfoo%26preview%3D1&something=1',False),
+        ('#x%3Fq%3Dfoo%26preview%3D1&preview%3Aone=1',True),
+        ('#x%3Fq%3Dfoo%2526preview%253D1',False),
+        ('?analytics%3Aconsent=denied',False),('?mina%3Aopt-out%3Aone=1',False),
+        ('#x%3Fanalytics%3Aconsent=denied',False),('#x%3Fmina%3Aopt-out%3Aone=1',False),
         ('#art-stars?keyword=qa',False),('#/sources%3Fmina%3Apreview%3D1',True),
         ('#/sources%3Fanalytics_consent%3Ddenied',False),('#%6dina%3Apreview%3D1',True)):
         ctx,requests=context(True);page=ctx.new_page()
@@ -178,7 +194,7 @@ def suite(engine,width):
     ctx,requests=context(True);page=ctx.new_page();page.goto(origin+prefix+'404.html')
     assert not pv(page) and not requests and page.locator('[data-mina-settings]').count()==0
     ctx.close()
-    br.close();print(engine.name,width,'89 canonical views, 61 exclusion cases (including 29 remove/reload), shared-session production vs ordinary/refusal separation, 404, withdrawal/regrant, generic PV only PASS',flush=True)
+    br.close();print(engine.name,width,'89 canonical views, 85 exclusion cases (including 51 remove/reload), shared-session production vs ordinary/refusal separation, 404, withdrawal/regrant, generic PV only PASS',flush=True)
 with sync_playwright() as pw:
     mode=os.environ.get('MINA_ENGINE','both')
     if mode in ('chromium','both'):suite(pw.chromium,1366)

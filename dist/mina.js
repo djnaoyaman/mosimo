@@ -22,8 +22,9 @@
   // Production/test flags persist for the tab when SPA navigation or reload removes them.
   // Only explicit production/QA markers propagate across MINA paths in the same tab.
   // Ordinary query/hash exclusion and refusal remain separate from shared production state.
-  const explicitProduction=k=>isProduction(String(k).trim().toLowerCase())||/^(?:qa|debug|preview|test|gtm_)/i.test(k)||
-    /^(?:analytics|release|mina_preview|mina_internal|gtm|gtag)(?:$|[-_])/i.test(k);
+  const refusalParam=k=>/^(?:analytics_consent|mina[:_](?:opt[-_]?out|no[-_]?track|analytics[-_]?disabled))(?:$|[-_])/i.test(k);
+  const explicitProduction=k=>!refusalParam(k)&&(isProduction(String(k).trim().toLowerCase())||/^(?:qa|debug|preview|test|gtm_)/i.test(k)||
+    /^(?:analytics|release|mina_preview|mina_internal|gtm|gtag)(?:$|[-_])/i.test(k));
   const productionParams=q=>[...q].some(([k,v])=>explicitProduction(k)||(/^via$/i.test(k)&&/^test$/i.test(v)));
   function shareProduction(){
     locked=true;
@@ -75,7 +76,7 @@
       if(params.some(productionParams)||explicitProduction(info.key))shareProduction();
       // A legacy hash path can begin with a slash or contain encoded query markers.
       // Observe them before the app normalizes the URL; never unlock in this tab.
-      if(info.malformed||/[?=]/.test(fragment)||/^(?:preview|debug|qa|test|gtm_)/i.test(info.key))locked=true;
+      if(info.malformed||refusalParam(info.key)||/[?=]/.test(fragment)||/^(?:preview|debug|qa|test|gtm_)/i.test(info.key))locked=true;
       if(params.some(q=>[...q].some(([k,v])=>/^(?:qa|debug|preview|test|gtm_)/i.test(k)||/^(qa|debug|preview|test|analytics|release|mina_preview|mina_internal|mina_no_track|gtm|gtag)(?:$|[-_])/i.test(k)||(/^via$/i.test(k)&&/^test$/i.test(v))))||/^#(?:preview|debug|qa|test|gtm_)/i.test(hash))locked=true;
       if(params.some(q=>[...q].some(([k,v])=>/^(mina_internal|mina_no_track)$/i.test(k)&&on(v))))locked=true;
       // The public routes do not require a query. Reject any query, even after SPA normalization.

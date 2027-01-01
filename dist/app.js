@@ -243,7 +243,7 @@ function originEssay() {
   </article>`;
 }
 function aboutPage() {
-  return `<div class="page-container article-narrow">${originEssay()}<div class="page-heading"><p class="eyebrow">このサイトの使い方</p><h2>話して、ためして。<br>ふたりで備える。</h2><p>「もしもの話」は、実際の記録と公的な安全資料をもとに、子どもと大人が一緒に行動を練習するサイトです。</p></div><section class="info-section"><h2>練習は、3つ。</h2><p>助け方を選び、安全な場所で言葉や指差しを試し、大人も連絡先や待ち場所などを確認します。画面の正解を当てる採点はありません。確認ボタンは、その場でやってみたことを自分で振り返るものです。</p><p>相手を脅す役や加害者役を演じたり、実際の危険な場所へ向かったりしません。通報の練習で実際に電話をかけることもありません。「いまはパス」をいつでも選べます。</p></section><section class="info-section"><h2>まず話すなら、5枚のカード。</h2><p>短い問いから始め、途中で対応する練習へ進めます。最後は子どもと大人の約束を一つずつ。読み方は、かなと語ごとのふりがなで整えています。</p></section><section class="info-section"><h2>集めた事例を、備えに結びつけます。</h2><p>現在${state.data.cases.length}事例、${state.data.practices.length}練習。生活場面だけでなく、知人・家族・指導者・同年代からの被害も対象にしています。実際の事件と、編集した練習場面は区別します。</p><p><a href="#/sources">出来事と出典</a>　<a href="#/coverage">収集範囲と追加調査</a></p></section><section class="info-section"><h2>安全を、子どもの責任にしません。</h2><p>被害の責任は加害者にあります。断れなかったり、画像を送ってしまったりしても、子どもを責めずに話を聞いてください。最初の大人が助けなかった場合も、別の大人や外部の相談先につながれるよう準備します。</p><p>話してくれたことに感謝し、詳しいことを何度も聞き出さず、必要な相談機関につなぎます。大人や施設による見守り、引き渡し手順、情報管理も備えに含めています。</p></section><section class="info-section"><h2>個人情報と体験を、入力しない。</h2><p>名前、住所、学校、被害体験、電話番号を入力する欄はありません。練習の選択や確認状況は、ページを開いている間のメモリだけで扱い、サーバー送信や端末への永続保存はしません。</p><p>録音、位置情報の取得、広告、アクセス解析はありません。配信サービスの認証・アクセスログや、ブラウザー履歴は別です。</p></section><section class="info-section"><h2>編集について</h2><p>公開資料を参照して編集したコンテンツです。専門家の監修を受けた教材ではありません。練習の完了は、防犯技能や実際の安全を保証するものではありません。詳細な事件記録には死亡・性被害の記述があるため、大人が先に確認してください。</p></section><a class="button primary" href="#/practice">いっしょに やってみる</a></div>`;
+  return `<div class="page-container article-narrow">${originEssay()}<div class="page-heading"><p class="eyebrow">このサイトの使い方</p><h2>話して、ためして。<br>ふたりで備える。</h2><p>「もしもの話」は、実際の記録と公的な安全資料をもとに、子どもと大人が一緒に行動を練習するサイトです。</p></div><section class="info-section"><h2>練習は、3つ。</h2><p>助け方を選び、安全な場所で言葉や指差しを試し、大人も連絡先や待ち場所などを確認します。画面の正解を当てる採点はありません。確認ボタンは、その場でやってみたことを自分で振り返るものです。</p><p>相手を脅す役や加害者役を演じたり、実際の危険な場所へ向かったりしません。通報の練習で実際に電話をかけることもありません。「いまはパス」をいつでも選べます。</p></section><section class="info-section"><h2>まず話すなら、5枚のカード。</h2><p>短い問いから始め、途中で対応する練習へ進めます。最後は子どもと大人の約束を一つずつ。読み方は、かなと語ごとのふりがなで整えています。</p></section><section class="info-section"><h2>集めた事例を、備えに結びつけます。</h2><p>現在${state.data.cases.length}事例、${state.data.practices.length}練習。生活場面だけでなく、知人・家族・指導者・同年代からの被害も対象にしています。実際の事件と、編集した練習場面は区別します。</p><p><a href="#/sources">出来事と出典</a>　<a href="#/coverage">収集範囲と追加調査</a></p></section><section class="info-section"><h2>安全を、子どもの責任にしません。</h2><p>被害の責任は加害者にあります。断れなかったり、画像を送ってしまったりしても、子どもを責めずに話を聞いてください。最初の大人が助けなかった場合も、別の大人や外部の相談先につながれるよう準備します。</p><p>話してくれたことに感謝し、詳しいことを何度も聞き出さず、必要な相談機関につなぎます。大人や施設による見守り、引き渡し手順、情報管理も備えに含めています。</p></section><section class="info-section"><h2>個人情報と体験を、入力しない。</h2><p>名前、住所、学校、被害体験、電話番号を入力する欄はありません。練習の選択や確認状況は、ページを開いている間のメモリだけで扱い、サーバー送信や端末への永続保存はしません。</p><p>録音、位置情報の取得、広告はありません。GitHubの公開版で保護者が明示的に許可した場合に限り、Google アナリティクスのCookieを使ってサイト全体の閲覧数を集計します。個別の事例・練習・回答・検索語・入力内容は送信しません。公開版のフッターからいつでも許可を変更できます。配信サービスの認証・アクセスログや、ブラウザー履歴は別です。</p></section><section class="info-section"><h2>編集について</h2><p>公開資料を参照して編集したコンテンツです。専門家の監修を受けた教材ではありません。練習の完了は、防犯技能や実際の安全を保証するものではありません。詳細な事件記録には死亡・性被害の記述があるため、大人が先に確認してください。</p></section><a class="button primary" href="#/practice">いっしょに やってみる</a></div>`;
 }
 function readPage(topic) {
   const c=topic.child,p=practiceForTopic(topic);
@@ -265,6 +265,7 @@ function currentRoute() {
   return document.documentElement?.dataset?.initialRoute || '#/';
 }
 function syncPageAddress(parts) {
+  window.__minaMosimo?.before();
   const root=document.documentElement?.dataset?.siteRoot;
   if(!root || !window.history?.replaceState) return;
   let path='',keepHash=false;
@@ -307,9 +308,11 @@ function route() {
     document.title=`${plain(topic.child.title)} | もしもの話`;
   } else return notFound();
   syncPageAddress(parts);
+  window.__minaMosimo?.rendered();
   window.scrollTo({top:0,behavior:'instant'}); main.focus({preventScroll:true});
 }
 function notFound() {
+  window.__minaMosimo?.invalid();
   main.innerHTML='<div class="page-container"><h1>みつからなかったよ。</h1><p>もういちど、えらんでみよう。</p><a class="button primary" href="#/practice">れんしゅうを えらぶ</a></div>'; main.focus({preventScroll:true});
 }
 let toastTimer;

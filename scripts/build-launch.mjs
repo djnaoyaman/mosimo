@@ -61,6 +61,7 @@ const pages = [
   ...data.cases.map(record => ({ path: `case/${safeId(record.id)}/`, route: `#/case/${record.id}`, description: `保護者向けの記録「${plain(record.title)}」。公表された資料で確認できる範囲と、関連する備え、出典を掲載しています。` }))
 ];
 const knownPaths = new Set(pages.map(page => page.path));
+const minaPublic = baseUrl === 'https://djnaoyaman.github.io/mosimo/';
 
 function render(route) {
   const main = { innerHTML: '', focus() {}, scrollIntoView() {} };
@@ -145,7 +146,7 @@ function head(page, noindex = false) {
   <link rel="manifest" href="${siteRoot}site.webmanifest">
   <link rel="stylesheet" href="${siteRoot}styles.css">
   <script type="application/ld+json">${jsonForHtml(graph)}</script>
-  ${noindex ? '' : `<script src="${siteRoot}app.js" defer></script>`}
+  ${!noindex && minaPublic ? `<script src="${siteRoot}mina.js" defer></script>\n  ` : ''}${noindex ? '' : `<script src="${siteRoot}app.js" defer></script>`}
 </head>`;
 }
 
@@ -156,12 +157,19 @@ function createHtml(page, mainHtml, noindex = false) {
     .replace(/(<main\b[^>]*>)[\s\S]*?(<\/main>)/i, (_, opening, closing) => `${opening}${mainHtml}${closing}`);
   html = html.replace(/href="#\/([^"]*)"/g, (_, route) => `href="${escapeHtml(staticHref(`#/${route}`))}"`);
   html = html.replace(/(src|href)="(assets\/[^"<>]+)"/g, (_, attribute, value) => `${attribute}="${siteRoot}${value}"`);
+  if (!noindex && minaPublic) html = html.replace('<p class="footer-note">', '<button type="button" data-mina-settings class="mina-settings">プライバシー設定</button><p class="footer-note">');
   if (/<div class="loading">/.test(html)) throw new Error(`Unrendered main in ${page.path}`);
   return html;
 }
 
 fs.rmSync(output, { recursive: true, force: true });
 fs.cpSync(source, output, { recursive: true, filter: file => !path.basename(file).startsWith('__qa') });
+const minaTarget=path.join(output, 'mina.js');
+if (minaPublic) {
+  const loader=fs.readFileSync(minaTarget,'utf8');
+  if (!loader.includes('/*MINA_ROUTES*/[]')) throw new Error('MINA route placeholder missing');
+  fs.writeFileSync(minaTarget,loader.replace('/*MINA_ROUTES*/[]',JSON.stringify(pages.map(page=>siteRoot+page.path))));
+} else fs.rmSync(minaTarget,{force:true});
 for (const page of pages) {
   const rendered = render(page.route);
   page.title = rendered.title;
